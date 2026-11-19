@@ -7,7 +7,7 @@ See [PRIVACY.md](PRIVACY.md).
 - Unlimited undo, hints, tap a card to send it where it fits, or drag it.
 - Finishes the game for you once nothing is left to find out, then celebrates with confetti (a plain fade with Reduce Motion).
 - Timer and move count; statistics per game and rule options (games, wins, streaks, best time, fewest moves), kept on the device.
-- Haptics, which can be turned off in Settings, like the timer.
+- Haptics and sound effects (card flips, deals, landings, a refused move, a win), which can be turned off in Settings, like the timer. Sounds follow the silent switch and never stop your music.
 - Playable with VoiceOver: every card says where it is, and the Actions rotor offers each legal move.
 - In English, Portuguese (Portugal and Brazil), Spanish, French and German.
 - The games in progress are saved on the device; the last one played comes back on the next launch.
@@ -24,8 +24,9 @@ See [PRIVACY.md](PRIVACY.md).
 | `AppUITests/` | UI tests driving the app on a simulator or iPhone, with a fixed deal |
 | `project.yml` | XcodeGen spec; `Sol.xcodeproj` is generated, not committed |
 | `Art/court/` | Source SVGs of the classic court cards (CC0); `scripts/make-court-art.py` renders them |
+| `App/Sounds/` | The sound effects (WAV), synthesized by `scripts/make-sounds.py` |
 | `Config/*.xcconfig` | Build configurations and signing |
-| `scripts/`, `Makefile` | Simulator, device, test, icon and translation tooling |
+| `scripts/`, `Makefile` | Simulator, device, test, icon, sound and translation tooling |
 | `fastlane/` | Dev IPA, TestFlight and App Store uploads |
 | `.github/workflows/` | CI tests on every push; nightly tests on other iOS versions, devices and Xcodes; release uploads on `v*` tags |
 

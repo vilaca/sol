@@ -184,6 +184,7 @@ struct SettingsView: View {
     @ObservedObject var model: GameModel
     @Environment(\.dismiss) private var dismiss
     @AppStorage(PreferenceKey.haptics) private var haptics = true
+    @AppStorage(PreferenceKey.sounds) private var sounds = true
     @AppStorage(PreferenceKey.showTimer) private var showTimer = true
 
     var body: some View {
@@ -192,6 +193,8 @@ struct SettingsView: View {
                 Section {
                     Toggle("Haptics", isOn: $haptics)
                         .accessibilityIdentifier("hapticsToggle")
+                    Toggle("Sounds", isOn: $sounds)
+                        .accessibilityIdentifier("soundsToggle")
                     Toggle("Show timer", isOn: $showTimer)
                         .accessibilityIdentifier("timerToggle")
                 }

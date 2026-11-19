@@ -83,6 +83,19 @@ final class SolUITests: XCTestCase {
         XCTAssertFalse(app.staticTexts["timer"].waitForExistence(timeout: 1))
     }
 
+    func testSettingsHaveASoundsToggleOnByDefault() {
+        XCTAssertTrue(app.staticTexts["timer"].waitForExistence(timeout: 5))
+        openMenu("settings")
+        let toggle = app.switches["soundsToggle"]
+        XCTAssertTrue(toggle.waitForExistence(timeout: 2))
+        XCTAssertEqual(toggle.value as? String, "1")
+        XCTAssertTrue(app.switches["hapticsToggle"].exists)
+        let screenshot = XCTAttachment(screenshot: app.screenshot())
+        screenshot.name = "settings"
+        screenshot.lifetime = .keepAlways
+        add(screenshot)
+    }
+
     /// Seed 42 deals the jack of spades (card 10) in column 2, the 10 of diamonds (card 35) on column 7,
     /// the 6 of spades (card 5) on column 5 and the 8 of hearts (card 20) on column 6.
     func testDraggingCards() {

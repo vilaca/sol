@@ -217,6 +217,7 @@ T = {
     # Settings
     "Settings": pt("Definições", "Ajustes", "Réglages", "Einstellungen", br="Ajustes"),
     "Haptics": pt("Resposta tátil", "Respuesta háptica", "Retour haptique", "Haptisches Feedback"),
+    "Sounds": pt("Sons", "Sonidos", "Sons", "Töne"),
     "Show timer": pt("Mostrar cronómetro", "Mostrar cronómetro", "Afficher le chrono", "Timer anzeigen", br="Mostrar cronômetro"),
     "Off": pt("Desativado", "Desactivado", "Désactivé", "Aus"),
     "On": pt("Ativado", "Activado", "Activé", "Ein"),

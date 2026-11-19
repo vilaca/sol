@@ -1,4 +1,4 @@
-.PHONY: help bootstrap project test test-core test-app test-oldest sim sim-oldest device test-device dev-ipa beta release icon clean
+.PHONY: help bootstrap project test test-core test-app test-oldest sim sim-oldest device test-device dev-ipa beta release icon sounds clean
 
 help: ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  make %-12s %s\n", $$1, $$2}'
@@ -43,6 +43,9 @@ release: ## Upload a build to App Store Connect for review (you submit it there)
 
 icon: ## Redraw the app icon
 	python3 scripts/make-icon.py
+
+sounds: ## Resynthesize the sound effects in App/Sounds
+	python3 scripts/make-sounds.py
 
 clean: ## Remove build output and the generated project
 	rm -rf .build dist Sol.xcodeproj

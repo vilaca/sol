@@ -71,16 +71,21 @@ struct GameView: View {
         .onChange(of: model.game.isWon) { won in
             guard won else { return }
             Haptics.won()
+            Sounds.won()
             Speech.announce(Speech.won)
         }
         .onChange(of: model.game) { game in
             hint = nil
             selected = nil
+            if model.isAutoCompleting { Sounds.moved() }
             warnIfStuck(game)
         }
         .onAppear { warnIfStuck(model.game) }
         .alert(Text("No moves left"), isPresented: $showsNoMoves) {
-            Button("New Game", role: .destructive) { withAnimation { model.newGame() } }
+            Button("New Game", role: .destructive) {
+                Sounds.deal()
+                withAnimation { model.newGame() }
+            }
             if model.canUndo {
                 Button("Undo") { withAnimation(.easeInOut(duration: 0.2)) { model.undo() } }
             }
@@ -275,6 +280,7 @@ struct GameView: View {
         }
         if moved {
             Haptics.moved(toFoundation: destination.isFoundation)
+            Sounds.moved()
             // The winning move is announced as "You won!" (see onChange), not cut off by this one.
             if !model.game.isWon {
                 Speech.announce(Speech.moved(source[placed.index], to: destination, before: before.base, after: model.game.base, from: placed.pile))
@@ -285,6 +291,7 @@ struct GameView: View {
 
     private func rejected() {
         Haptics.rejected()
+        Sounds.rejected()
         Speech.announce(Speech.notAllowed)
     }
 
@@ -308,7 +315,10 @@ struct GameView: View {
     private func draw() {
         guard !model.isAutoCompleting else { return }
         let drew = model.game.cards(in: .stock).isEmpty ? model.draw() : withAnimation(.easeInOut(duration: 0.2)) { model.draw() }
-        if drew { Speech.announce(Speech.drew(model.game.base)) }
+        if drew {
+            Sounds.flip()
+            Speech.announce(Speech.drew(model.game.base))
+        }
     }
 
     private func dragGesture(_ placed: PlacedCard, _ layout: BoardLayout) -> some Gesture {
@@ -355,6 +365,7 @@ struct GameView: View {
                 presenting: pendingChoice
             ) { choice in
                 Button("Abandon and Deal", role: .destructive) {
+                    Sounds.deal()
                     withAnimation { model.newGame(choice) }
                 }
                 .accessibilityIdentifier("abandon")
@@ -448,6 +459,7 @@ struct GameView: View {
         if model.abandons(choice) {
             pendingChoice = choice
         } else {
+            Sounds.deal()
             withAnimation { model.newGame(choice) }
         }
     }
