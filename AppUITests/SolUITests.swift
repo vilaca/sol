@@ -363,10 +363,9 @@ final class SolUITests: XCTestCase {
     // MARK: - Forty Thieves
 
     /// Seed 42 deals Forty Thieves with the ace of diamonds (card 26) on top of column 4.
+    /// Starts on the game with `-game`, so it does not depend on the New menu (see the next test).
     func testFortyThievesDealMoveDrawAndUndo() {
-        tapMenu("newGame")
-        scrollMenuTo("new-fortythieves")
-        app.buttons["new-fortythieves"].tap()
+        relaunch(on: "fortythieves")
         XCTAssertTrue(app.buttons["Draw card, 64 left"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["Column 4, Ace of diamonds"].exists)
         XCTAssertEqual(moves.label, "Moves: 0")
@@ -386,6 +385,14 @@ final class SolUITests: XCTestCase {
         add(screenshot)
         app.buttons["undo"].tap()
         XCTAssertEqual(moves.label, "Moves: 0")
+    }
+
+    /// Forty Thieves is the last game in the New menu, so it sits past the edge of the menu and has to be scrolled to.
+    func testNewMenuScrollsToTheLastGame() {
+        tapMenu("newGame")
+        revealInMenu("new-fortythieves")
+        app.buttons["new-fortythieves"].tap()
+        XCTAssertTrue(app.buttons["Draw card, 64 left"].waitForExistence(timeout: 5))
     }
 
     // MARK: - VoiceOver
@@ -426,18 +433,44 @@ final class SolUITests: XCTestCase {
         menu.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
     }
 
-    /// The New menu lists every game; on a small screen its last entries sit below the fold until scrolled to.
-    private func scrollMenuTo(_ identifier: String) {
+    /// Relaunches the app on another game, with the same fixed deal and clean slate as `setUpWithError`.
+    private func relaunch(on game: String) {
+        app.terminate()
+        app.launchArguments = ["-seed", "42", "-reset", "-game", game]
+        app.launch()
+    }
+
+    /// Scrolls an open menu until `identifier` can be tapped.
+    ///
+    /// The New menu is taller than the room above the toolbar, so its far entries are clipped and sit outside
+    /// the accessibility tree some of the time: `exists` alone proves nothing, and `isHittable` is what counts.
+    /// The menu opens above the toolbar with the first game nearest the button, so the clipped entries are at
+    /// the top and the content has to be dragged down; a quick swipe up closes the menu instead of scrolling it.
+    /// Drags slowly, retries a fixed number of times and fails saying what the menu showed.
+    private func revealInMenu(_ identifier: String, file: StaticString = #filePath, line: UInt = #line) {
         let item = app.buttons[identifier]
-        var swipes = 0
-        while !item.waitForExistence(timeout: 2) && swipes < 4 {
-            // Drag an entry that is on screen; which ones are visible depends on the scroll position.
-            let visible = ["new-klondike.draw-1", "new-klondike.draw-3", "new-freecell", "new-yukon"]
-                .map { app.buttons[$0] }.first { $0.exists && $0.isHittable }
-            (visible ?? app.windows.firstMatch).swipeUp()
-            swipes += 1
+        let window = app.windows.firstMatch
+        let anchors = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'new-' AND identifier != %@", identifier))
+        XCTAssertTrue(anchors.firstMatch.waitForExistence(timeout: 5), "the New menu did not open", file: file, line: line)
+        var dragDown = true
+        for _ in 0..<4 {
+            if item.exists && item.isHittable { return }
+            // Drag from an entry in the middle of the visible ones: starting at the edge of the menu closes it.
+            let onScreen = anchors.allElementsBoundByIndex.filter { $0.isHittable }
+            guard !onScreen.isEmpty else { break }
+            let anchor = onScreen[onScreen.count / 2]
+            // If the entry is known and lies below the middle of the screen, the clipped part is at the bottom.
+            if item.exists { dragDown = item.frame.midY < window.frame.midY }
+            let start = anchor.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            start.press(forDuration: 0.1, thenDragTo: start.withOffset(CGVector(dx: 0, dy: dragDown ? 200 : -200)))
+            let settled = expectation(for: NSPredicate(format: "exists == true AND hittable == true"), evaluatedWith: item)
+            _ = XCTWaiter().wait(for: [settled], timeout: 2)
+            dragDown.toggle()
         }
-        XCTAssertTrue(item.exists)
+        if item.exists && item.isHittable { return }
+        let seen = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'new-'")).allElementsBoundByIndex
+            .map { "\($0.identifier)@\(Int($0.frame.minY))\($0.isHittable ? "" : " (not hittable)")" }
+        XCTFail("\(identifier) could not be scrolled to in the New menu (exists: \(item.exists)); the menu shows: \(seen)", file: file, line: line)
     }
 
     private func openMenu(_ item: String) {
