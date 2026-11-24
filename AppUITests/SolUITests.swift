@@ -52,6 +52,17 @@ final class SolUITests: XCTestCase {
         app.buttons["done"].tap()
     }
 
+    func testHowToPlayOpensOnTheGameInPlay() {
+        XCTAssertTrue(stock.waitForExistence(timeout: 5))
+        openMenu("howToPlay")
+        XCTAssertTrue(app.staticTexts["Goal"].waitForExistence(timeout: 2))
+        XCTAssertTrue(app.buttons["howToPlayGame"].exists)
+        let screenshot = XCTAttachment(screenshot: app.screenshot())
+        screenshot.lifetime = .keepAlways
+        add(screenshot)
+        app.buttons["done"].tap()
+    }
+
     func testNewGameBeforeAnyMoveDealsAtOnce() {
         XCTAssertTrue(stock.waitForExistence(timeout: 5))
         XCTAssertEqual(moves.label, "Moves: 0")

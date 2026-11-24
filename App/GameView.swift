@@ -53,6 +53,7 @@ struct GameView: View {
             switch sheet {
             case .statistics: StatisticsView(model: model)
             case .settings: SettingsView(model: model)
+            case .howToPlay: HowToPlayView(model: model)
             case .about: AboutView()
             case .welcome: AboutView(isWelcome: true)
             }
@@ -388,6 +389,10 @@ struct GameView: View {
             .accessibilityIdentifier("undo")
 
             Menu {
+                Button { sheet = .howToPlay } label: {
+                    Label("How to Play…", systemImage: "questionmark.circle")
+                }
+                .accessibilityIdentifier("howToPlay")
                 Button { sheet = .statistics } label: {
                     Label("Statistics…", systemImage: "chart.bar")
                 }

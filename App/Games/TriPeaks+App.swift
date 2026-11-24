@@ -4,6 +4,20 @@ import SolitaireCore
 extension TriPeaks: PlayableGame {
     static var name: String { "TriPeaks" }
 
+    static var howToPlay: HowToPlay {
+        HowToPlay(
+            goal: "Clear all three peaks by moving every card to the waste.",
+            rules: [
+                "Twenty-eight cards form three overlapping peaks. One card starts the waste and the rest form the stock.",
+                "A card is free once no card overlaps it. Covered cards turn face up when the cards over them are gone.",
+                "Move a free card to the waste when it is one rank higher or lower than the waste’s top card. Suit does not matter.",
+                "When nothing fits, turn a card from the stock onto the waste.",
+                "The stock goes through once, with no redeal. You are stuck when no card fits and the stock is empty.",
+                "Wrap King and Ace is on by default, so a King and an Ace count as neighbours. Turn it off to stop that.",
+            ]
+        )
+    }
+
     static var ruleSettings: [RuleSetting] {
         [.toggle("Wrap King and Ace", \TriPeaksOptions.wrapsKingAndAce, key: "wrap")]
     }

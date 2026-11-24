@@ -8,6 +8,8 @@ protocol PlayableGame: SolitaireGame {
     /// Shown in the New menu, Settings and Statistics. Proper names stay as they are ("FreeCell");
     /// descriptive ones are translated (`String(localized: "Spider")`).
     static var name: String { get }
+    /// The rules in plain words, shown in How to Play.
+    static var howToPlay: HowToPlay { get }
     /// The rule options, shown in Settings. Each one also splits the statistics, and a variant also gets
     /// an entry per choice in the New menu. Default: none.
     static var ruleSettings: [RuleSetting] { get }
@@ -72,6 +74,15 @@ extension GameKind {
     }
 
     var name: String { type.name }
+}
+
+// MARK: - How to play
+
+/// A game's instructions: what wins it, then how a turn goes. Short sentences, one rule each, and a note
+/// for each rule option (Klondike's Draw 3, Golf's wrap). Written in English and translated like every string.
+struct HowToPlay {
+    let goal: LocalizedStringResource
+    let rules: [LocalizedStringResource]
 }
 
 // MARK: - Rule settings

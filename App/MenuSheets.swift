@@ -3,10 +3,53 @@ import SwiftUI
 
 /// The sheets opened from the toolbar's ⋯ menu.
 enum MenuSheet: String, Identifiable {
-    case statistics, settings, about
+    case statistics, settings, about, howToPlay
     /// The About page, shown once on first launch.
     case welcome
     var id: String { rawValue }
+}
+
+/// The rules of one game, picked at the top; opens on the game in play.
+struct HowToPlayView: View {
+    @ObservedObject var model: GameModel
+    @Environment(\.dismiss) private var dismiss
+    @State private var kind: GameKind
+
+    init(model: GameModel) {
+        self.model = model
+        _kind = State(initialValue: model.kind)
+    }
+
+    var body: some View {
+        let howToPlay = kind.type.howToPlay
+        NavigationStack {
+            Form {
+                Section {
+                    Picker("Game", selection: $kind) {
+                        ForEach(GameKind.allCases) { kind in
+                            Text(verbatim: kind.name).tag(kind)
+                        }
+                    }
+                    .accessibilityIdentifier("howToPlayGame")
+                }
+                Section("Goal") {
+                    Text(howToPlay.goal)
+                }
+                Section("How to play") {
+                    ForEach(Array(howToPlay.rules.enumerated()), id: \.offset) { _, rule in
+                        Text(rule)
+                    }
+                }
+            }
+            .navigationTitle("How to Play")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }.accessibilityIdentifier("done")
+                }
+            }
+        }
+    }
 }
 
 /// Statistics for one game with one set of options, picked at the top; opens on the game in play.
