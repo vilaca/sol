@@ -39,6 +39,7 @@ struct GameView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            status
             GeometryReader { geometry in
                 board(BoardLayout(size: geometry.size, board: model.game.board))
             }
@@ -361,8 +362,6 @@ struct GameView: View {
             }
 
             Spacer(minLength: 0)
-            status
-            Spacer(minLength: 0)
 
             // Once every card is face up there is nothing to hint: Finish takes the hint's place.
             if model.game.canAutoComplete {
@@ -416,13 +415,13 @@ struct GameView: View {
         .padding(.vertical, 2)
     }
 
-    /// "Moves: 42 · 3:15"
+    /// A slim strip above the board: moves on the left, time on the right.
     private var status: some View {
-        HStack(spacing: 6) {
+        HStack {
             Text("Moves: \(model.game.moveCount)")
                 .accessibilityIdentifier("moves")
+            Spacer(minLength: 8)
             if showTimer {
-                Text(verbatim: "·").accessibilityHidden(true)
                 TimelineView(.periodic(from: .now, by: 1)) { context in
                     let time = GameTime.format(model.elapsed(at: context.date))
                     Text(verbatim: time)
@@ -431,9 +430,13 @@ struct GameView: View {
                 }
             }
         }
+        .font(.footnote.weight(.medium))
+        .foregroundColor(.white.opacity(0.85))
         .monospacedDigit()
         .lineLimit(1)
         .minimumScaleFactor(0.6)
+        .padding(.horizontal, horizontalSizeClass == .regular ? 20 : 14)
+        .padding(.vertical, 4)
     }
 
     private func requestNewGame(_ choice: GameChoice) {
