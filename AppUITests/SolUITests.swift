@@ -55,7 +55,8 @@ final class SolUITests: XCTestCase {
     func testHowToPlayOpensOnTheGameInPlay() {
         XCTAssertTrue(stock.waitForExistence(timeout: 5))
         openMenu("howToPlay")
-        XCTAssertTrue(app.staticTexts["Goal"].waitForExistence(timeout: 2))
+        // Not the "Goal" header: some iOS versions expose section headers in capitals.
+        XCTAssertTrue(app.staticTexts["howToPlayGoal"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["howToPlayGame"].exists)
         let screenshot = XCTAttachment(screenshot: app.screenshot())
         screenshot.lifetime = .keepAlways

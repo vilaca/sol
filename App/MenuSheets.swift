@@ -33,7 +33,7 @@ struct HowToPlayView: View {
                     .accessibilityIdentifier("howToPlayGame")
                 }
                 Section("Goal") {
-                    Text(howToPlay.goal)
+                    Text(howToPlay.goal).accessibilityIdentifier("howToPlayGoal")
                 }
                 lines("Setup", howToPlay.layout)
                 lines("Moves", howToPlay.moves)
