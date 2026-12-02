@@ -6,15 +6,22 @@ extension TriPeaks: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Clear all three peaks by moving every card to the waste.",
-            rules: [
-                "Twenty-eight cards form three overlapping peaks. One card starts the waste and the rest form the stock.",
-                "A card is free once no card overlaps it. Covered cards turn face up when the cards over them are gone.",
-                "Move a free card to the waste when it is one rank higher or lower than the waste’s top card. Suit does not matter.",
-                "When nothing fits, turn a card from the stock onto the waste.",
-                "The stock goes through once, with no redeal. You are stuck when no card fits and the stock is empty.",
-                "Wrap King and Ace is on by default, so a King and an Ace count as neighbours. Turn it off to stop that.",
-            ]
+            goal: "Clear all three peaks by moving every card onto the waste, below them.",
+            layout: [
+                "Twenty-eight cards form three overlapping peaks across the top. Only the bottom row starts face up.",
+                "Below them, in the middle, are the stock, with the other 23 cards face down, and the waste, which starts with one card.",
+            ],
+            moves: [
+                "Tap a free card to move it onto the waste.",
+                HowToPlay.fitsOnWaste,
+                "A face-down card turns face up by itself once no card overlaps it.",
+                HowToPlay.drawWhenStuck,
+                HowToPlay.stockOnce,
+            ],
+            options: [
+                "Wrap King and Ace (in Settings): when on, a King and an Ace count as neighbours, so either can go on the other. On by default.",
+            ],
+            words: [.freeCard, .stock, .clearingWaste, .rank]
         )
     }
 

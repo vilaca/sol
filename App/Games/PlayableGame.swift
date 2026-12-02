@@ -78,11 +78,84 @@ extension GameKind {
 
 // MARK: - How to play
 
-/// A game's instructions: what wins it, then how a turn goes. Short sentences, one rule each, and a note
-/// for each rule option (Klondike's Draw 3, Golf's wrap). Written in English and translated like every string.
+/// A game's instructions, in the order How to Play shows them: what wins it, how the cards are laid out, what you
+/// can do on a turn, what each rule option changes, and the card-game words the text uses. Plain words for someone
+/// who has never played: short sentences, one idea each, and where each pile sits on screen. A column's playable
+/// card is its last one, at the bottom, so the text never says "top card" for a column. Written in English
+/// (British spelling) and translated like every string; a sentence or word several games share is defined once
+/// below, so it reads, and is translated, the same everywhere.
 struct HowToPlay {
+    /// One or two sentences: what you must do to win, in plain words, naming where on screen.
     let goal: LocalizedStringResource
-    let rules: [LocalizedStringResource]
+    /// How the cards are laid out at the start, and where each pile sits on screen.
+    let layout: [LocalizedStringResource]
+    /// What you can do on a turn.
+    let moves: [LocalizedStringResource]
+    /// One line per rule option in Settings: what each choice changes, and the default. Empty if none.
+    var options: [LocalizedStringResource] = []
+    /// The card-game words used above, each with a short meaning. Only words this game's text uses.
+    let words: [Word]
+
+    struct Word {
+        let term: LocalizedStringResource
+        let meaning: LocalizedStringResource
+    }
+}
+
+extension HowToPlay {
+    static let goalFoundationsTopRight: LocalizedStringResource =
+        "Move all 52 cards onto the four foundations at the top right, one suit on each, from Ace up to King."
+    static let dragOrTap: LocalizedStringResource = "Drag a card to move it, or tap it to send it where it fits."
+    static let alternatingColours: LocalizedStringResource =
+        "A card can go on the last card of a column if it is one rank lower and the opposite colour: a red 6 on a black 7."
+    static let sameSuit: LocalizedStringResource =
+        "A card can go on the last card of a column if it is one rank lower and the same suit: the 6 of hearts on the 7 of hearts."
+    static let anySuit: LocalizedStringResource =
+        "A card can go on the last card of a column if it is one rank lower, in any suit: any 6 on any 7."
+    static let aceToKing: LocalizedStringResource =
+        "Aces start the foundations. Each foundation then takes the next card up in its suit: the 2 of hearts on the Ace of hearts, then the 3, and so on up to the King."
+    static let oneCardAtATime: LocalizedStringResource = "Only the last card of a column can move, one card at a time."
+    static let withCardsBelow: LocalizedStringResource =
+        "You can move any face-up card together with all the cards below it, even if they are not in order."
+    static let kingsOnly: LocalizedStringResource = "Only a King can go into an empty column."
+    static let anyCardOrRun: LocalizedStringResource = "Any card or run can go into an empty column."
+    static let parkInFreeCell: LocalizedStringResource =
+        "Put the last card of a column in an empty free cell to get it out of the way. Move it back to a column or a foundation when it fits."
+    static let turnsFaceUp: LocalizedStringResource = "When you uncover a face-down card, it turns face up by itself."
+    static let fitsOnWaste: LocalizedStringResource =
+        "A card fits on the waste if it is one rank above or below the card on top, in any suit: a 7 or a 9 on an 8."
+    static let drawWhenStuck: LocalizedStringResource = "When no card fits, tap the stock to turn its next card onto the waste."
+    static let stockOnce: LocalizedStringResource =
+        "The stock goes through only once. When it is empty and no card fits, the game is over."
+}
+
+extension HowToPlay.Word {
+    static let column = Self(
+        term: "Column",
+        meaning: "A pile of cards fanned down the screen. Its last card, at the bottom, is uncovered and fully visible."
+    )
+    static let rank = Self(term: "Rank", meaning: "A card's value. From low to high: Ace, 2 to 10, Jack, Queen, King.")
+    static let run = Self(term: "Run", meaning: "Cards in a column that go down one rank at a time, such as 9, 8, 7.")
+    /// A foundation of the games won by building every suit up from Ace to King.
+    static let foundation = Self(term: "Foundation", meaning: "A pile where you collect one suit in order, from Ace up to King.")
+    /// A foundation of the games where finished runs leave by themselves (Scorpion, Spider).
+    static let runFoundation = Self(
+        term: "Foundation",
+        meaning: "A space where a finished run from King down to Ace, in one suit, is put. The app moves it there for you."
+    )
+    static let stock = Self(term: "Stock", meaning: "The face-down pile of cards not yet in play. Tap it to turn cards onto the waste.")
+    static let waste = Self(
+        term: "Waste",
+        meaning: "The face-up pile where cards from the stock land. Only the card on top, the one you can fully see, can be played."
+    )
+    /// The waste of Golf and TriPeaks, where the cards are cleared to.
+    static let clearingWaste = Self(
+        term: "Waste",
+        meaning: "The face-up pile you move cards onto to clear them. The card on top decides what fits next."
+    )
+    static let freeCell = Self(term: "Free cell", meaning: "A space that holds any one card, to keep it out of the way.")
+    /// A card of TriPeaks or Pyramid that can be played.
+    static let freeCard = Self(term: "Free card", meaning: "A card that no other card overlaps. Only free cards can be played.")
 }
 
 // MARK: - Rule settings

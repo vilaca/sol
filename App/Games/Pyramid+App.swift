@@ -6,15 +6,21 @@ extension Pyramid: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Remove all the cards from the pyramid by pairing cards that add up to 13.",
-            rules: [
-                "The pyramid has seven rows of face-up cards. A card is free once no card overlaps it from the row below.",
+            goal: "Clear the pyramid by removing cards in pairs that add up to 13. A King is worth 13, so it goes on its own.",
+            layout: [
+                "Twenty-eight cards are dealt face up in a pyramid of seven rows. Each card is partly covered by two cards of the row below.",
+                "The other 24 cards wait face down in the stock at the bottom left, next to the waste. Removed cards go to the pile at the bottom right.",
+            ],
+            moves: [
                 "Cards count by rank: Ace 1, Jack 11, Queen 12 and King 13.",
-                "Tap a free king to remove it. For any other card, drag a free card onto another free card, or onto the top card of the waste, when their ranks add up to 13.",
-                "Tap the stock to turn one card onto the waste. Only the top card of the waste can be used.",
-                "Recycle the waste: when the stock is empty, the waste can be turned over to make a new stock. You can choose never, once, twice or always.",
-                "You win when the whole pyramid is cleared.",
-            ]
+                "Tap two free cards that add up to 13 to remove them: a 6 and a 7, or a Jack and a 2. You can also drag one onto the other.",
+                "Tap a free King to remove it.",
+                "Tap the stock to turn a card onto the waste. The card on top of the waste can pair with a free card.",
+            ],
+            options: [
+                "Recycle the waste (in Settings): how many times you can turn the waste back over into a new stock once the stock is empty: Never, Once, Twice or Always. Twice is the default.",
+            ],
+            words: [.freeCard, .stock, .waste, .rank]
         )
     }
 

@@ -6,15 +6,28 @@ extension Spider: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Build ten columns down from King to Ace, and clear all eight runs of one suit.",
-            rules: [
-                "The game uses two decks of cards in ten columns. Only the last card of each column starts face up.",
-                "Suits: choose 1, 2 or 4 suits. With fewer suits the game is easier. Each choice has its own statistics.",
-                "Place a card on a card of the next higher rank, in any suit. A face-down card turns up when it is uncovered.",
-                "You can move several cards at once only when they are in the same suit and in order, going down.",
-                "An empty column accepts any card or run. A full run of one suit from King down to Ace leaves the board by itself.",
+            goal: "Build eight complete runs, each from King down to Ace in one suit. Each finished run moves to a foundation at the top right by itself.",
+            layout: [
+                "Two decks, 104 cards, in ten columns: six cards in each of the first four, five in the others. Only the last card of each column is face up.",
+                "The other 50 cards wait face down in the stock at the top left.",
+            ],
+            moves: [
+                HowToPlay.dragOrTap,
+                HowToPlay.anySuit,
+                "You can move several cards together only if they form a run in one suit: the 8, 7 and 6 of spades.",
+                HowToPlay.anyCardOrRun,
                 "Tap the stock to deal one card face up onto every column. You cannot deal while a column is empty.",
-                "You win when all eight runs have been removed.",
+                HowToPlay.turnsFaceUp,
+            ],
+            options: [
+                "1 suit, 2 suits or 4 suits (in New): how many suits the cards come in. 1 suit is all spades, 2 suits are spades and hearts. More suits are harder. 1 suit is the default.",
+            ],
+            words: [
+                .column,
+                .run,
+                HowToPlay.Word(term: "Stock", meaning: "The face-down pile of cards not yet in play. Tap it to deal a new row, one card onto every column."),
+                .runFoundation,
+                .rank,
             ]
         )
     }

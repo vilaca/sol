@@ -6,15 +6,23 @@ extension EightOff: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Move all 52 cards to the four foundations, building each up from Ace to King in one suit.",
-            rules: [
-                "Cards are dealt face up: six in each of eight columns, and four in the eight free cells.",
-                "Each free cell holds one card. Park a card there to free the card beneath it.",
-                "Build columns down in rank and in the same suit.",
-                "You can move a run of cards in the same suit together, as far as your free cells and empty columns allow.",
-                "Foundations start with an Ace and build up in the same suit.",
-                "In the Empty columns setting, Kings only lets just a King or a run led by a King into an empty column. Any card lets any card or run in.",
-            ]
+            goal: "Move all 52 cards onto the four foundations below the free cells, one suit on each, from Ace up to King.",
+            layout: [
+                "All 52 cards are dealt face up: six to each of the eight columns, and one to each of the first four free cells.",
+                "The eight free cells run along the top, above the foundations.",
+            ],
+            moves: [
+                HowToPlay.dragOrTap,
+                HowToPlay.sameSuit,
+                HowToPlay.parkInFreeCell,
+                "You can move a run in one suit together. The more empty free cells and columns you have, the longer the run can be.",
+                "By default, only a King, or a run that starts with a King, can go into an empty column.",
+                HowToPlay.aceToKing,
+            ],
+            options: [
+                "Empty columns (in Settings): Kings only, the default, or Any card, which lets any card or run into an empty column.",
+            ],
+            words: [.column, .freeCell, .run, .foundation, .rank]
         )
     }
 

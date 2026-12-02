@@ -6,15 +6,20 @@ extension BakersDozen: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Move all 52 cards to the four foundations, building each up from Ace to King in one suit.",
-            rules: [
-                "All 52 cards are dealt face up into thirteen columns of four. Kings start at the bottom of their column.",
-                "Only the top card of a column can move, one card at a time.",
-                "Build columns down in rank, in any suit. A 7 can go on any 8.",
-                "Foundations start with an Ace and build up in the same suit.",
-                "An empty column stays empty. Nothing can be placed in it.",
-                "There is no stock and no redeal, so plan ahead to free the cards you need.",
-            ]
+            goal: "Move all 52 cards onto the four foundations at the top, one suit on each, from Ace up to King.",
+            layout: [
+                "All 52 cards are dealt face up into thirteen columns of four: seven columns in the upper row and six in the lower row.",
+                "Kings are always dealt first in their column, so they never cover another card.",
+            ],
+            moves: [
+                HowToPlay.dragOrTap,
+                HowToPlay.anySuit,
+                HowToPlay.oneCardAtATime,
+                "An empty column stays empty: no card can go into it.",
+                HowToPlay.aceToKing,
+                "There is no stock, so plan ahead to free the cards you need.",
+            ],
+            words: [.column, .foundation, .rank]
         )
     }
 

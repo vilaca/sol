@@ -6,16 +6,24 @@ extension Klondike: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Move all 52 cards to the four foundations, building each up from Ace to King in one suit.",
-            rules: [
-                "Seven columns are dealt with one card in the first, two in the second, and so on. Only the top card of each column starts face up.",
-                "Build columns down in alternating colours, for example a red 6 on a black 7.",
-                "Move a face-up card, together with every card on top of it, onto another column. Turning up a face-down card is automatic.",
-                "Only a King can go into an empty column.",
-                "Tap the stock to turn cards onto the waste. Only the top waste card can be played. When the stock runs out, tap it to turn the waste over and go again, with no limit.",
-                "Deal chooses Draw 1 or Draw 3: how many cards the stock turns over at a time.",
-                "Foundations start with an Ace. Add the next card up in the same suit, one card at a time.",
-            ]
+            goal: HowToPlay.goalFoundationsTopRight,
+            layout: [
+                "Seven columns: the first has one card, the second two, and so on up to seven. Only the last card of each column is face up.",
+                "The other 24 cards wait face down in the stock at the top left. The waste is next to it.",
+            ],
+            moves: [
+                HowToPlay.dragOrTap,
+                HowToPlay.alternatingColours,
+                "You can move a face-up card together with all the cards below it.",
+                HowToPlay.kingsOnly,
+                HowToPlay.aceToKing,
+                "Tap the stock to turn cards onto the waste. When the stock is empty, tap it to turn the waste back over and go through again, as often as you like.",
+                HowToPlay.turnsFaceUp,
+            ],
+            options: [
+                "Draw 1 or Draw 3 (in New): how many cards a tap on the stock turns over. Draw 3 is harder. Draw 1 is the default.",
+            ],
+            words: [.column, .stock, .waste, .foundation, .rank]
         )
     }
 

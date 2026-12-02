@@ -4879,142 +4879,6 @@
         }
       }
     },
-    "Move all 52 cards to the four foundations, building each up from Ace to King in one suit.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bringe alle 52 Karten auf die vier Zielstapel und baue jeden in einer Farbe vom Ass bis zum König auf."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lleva las 52 cartas a las cuatro fundaciones, construyendo cada una de As a Rey en un solo palo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déplacez les 52 cartes vers les quatre fondations, en construisant chacune de l’As au Roi dans une seule couleur."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova as 52 cartas para as quatro bases, construindo cada uma do Ás ao Rei em um único naipe."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova as 52 cartas para as quatro bases, construindo cada uma do Ás ao Rei num único naipe."
-          }
-        }
-      }
-    },
-    "Seven columns are dealt with one card in the first, two in the second, and so on. Only the top card of each column starts face up.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sieben Spalten werden ausgelegt: eine Karte in der ersten, zwei in der zweiten und so weiter. Nur die oberste Karte jeder Spalte liegt offen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se reparten siete columnas: una carta en la primera, dos en la segunda, y así sucesivamente. Solo la carta superior de cada columna empieza boca arriba."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sept colonnes sont distribuées : une carte dans la première, deux dans la deuxième, et ainsi de suite. Seule la carte du dessus de chaque colonne est face visible."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas: uma carta na primeira, duas na segunda, e assim por diante. Só a carta de cima de cada coluna começa virada para cima."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas: uma carta na primeira, duas na segunda, e assim por diante. Só a carta de cima de cada coluna começa virada para cima."
-          }
-        }
-      }
-    },
-    "Build columns down in alternating colours, for example a red 6 on a black 7.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baue die Spalten in abwechselnden Farben absteigend auf, zum Beispiel eine rote 6 auf eine schwarze 7."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construye las columnas en orden descendente y con colores alternos, por ejemplo un 6 rojo sobre un 7 negro."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construisez les colonnes en ordre décroissant et en couleurs alternées, par exemple un 6 rouge sur un 7 noir."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte as colunas em ordem decrescente e com cores alternadas, por exemplo um 6 vermelho sobre um 7 preto."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte as colunas em ordem decrescente e com cores alternadas, por exemplo um 6 vermelho sobre um 7 preto."
-          }
-        }
-      }
-    },
-    "Move a face-up card, together with every card on top of it, onto another column. Turning up a face-down card is automatic.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verschiebe eine offene Karte samt allen Karten darauf auf eine andere Spalte. Verdeckte Karten werden automatisch aufgedeckt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mueve una carta boca arriba, junto con todas las cartas que tiene encima, a otra columna. Las cartas boca abajo se voltean automáticamente."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déplacez une carte face visible, avec toutes les cartes posées dessus, sur une autre colonne. Les cartes cachées se retournent automatiquement."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova uma carta virada para cima, junto com todas as cartas sobre ela, para outra coluna. As cartas viradas para baixo são reveladas automaticamente."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova uma carta virada para cima, junto com todas as cartas sobre ela, para outra coluna. As cartas viradas para baixo são reveladas automaticamente."
-          }
-        }
-      }
-    },
     "Only a King can go into an empty column.": {
       "localizations": {
         "de": {
@@ -5045,210 +4909,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Só um Rei pode ir para uma coluna vazia."
-          }
-        }
-      }
-    },
-    "Tap the stock to turn cards onto the waste. Only the top waste card can be played. When the stock runs out, tap it to turn the waste over and go again, with no limit.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe auf den Stapel, um Karten auf den Abwurfstapel zu legen. Nur die oberste Karte des Abwurfstapels kann gespielt werden. Ist der Stapel leer, tippe darauf, um den Abwurfstapel umzudrehen und von vorn zu beginnen, beliebig oft."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca el mazo para pasar cartas al descarte. Solo se puede jugar la carta superior del descarte. Cuando el mazo se agota, tócalo para dar la vuelta al descarte y repetir, sin límite."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Touchez la pioche pour retourner des cartes sur la défausse. Seule la carte du dessus de la défausse peut être jouée. Quand la pioche est vide, touchez-la pour retourner la défausse et recommencer, sans limite."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque no monte para virar cartas para o descarte. Só a carta de cima do descarte pode ser jogada. Quando o monte acabar, toque nele para virar o descarte e recomeçar, sem limite."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque no baralho para virar cartas para o descarte. Só a carta de cima do descarte pode ser jogada. Quando o baralho acabar, toque nele para virar o descarte e recomeçar, sem limite."
-          }
-        }
-      }
-    },
-    "Deal chooses Draw 1 or Draw 3: how many cards the stock turns over at a time.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Spielmodus legt fest, ob 1 oder 3 Karten gezogen werden: wie viele Karten der Stapel auf einmal umdreht."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El modo de juego elige Robar 1 o Robar 3: cuántas cartas pasa el mazo de una vez."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le mode de jeu choisit Piocher 1 ou Piocher 3 : combien de cartes la pioche retourne à la fois."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O modo de jogo escolhe Virar 1 ou Virar 3: quantas cartas o monte vira de cada vez."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O modo de jogo escolhe Virar 1 ou Virar 3: quantas cartas o baralho vira de cada vez."
-          }
-        }
-      }
-    },
-    "Foundations start with an Ace. Add the next card up in the same suit, one card at a time.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Zielstapel beginnen mit einem Ass. Lege die nächsthöhere Karte derselben Farbe darauf, jeweils eine Karte."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las fundaciones empiezan con un As. Añade la siguiente carta del mismo palo, de una en una."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les fondations commencent par un As. Ajoutez la carte suivante de la même couleur, une à la fois."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As bases começam com um Ás. Acrescente a carta seguinte do mesmo naipe, uma de cada vez."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As bases começam com um Ás. Acrescente a carta seguinte do mesmo naipe, uma de cada vez."
-          }
-        }
-      }
-    },
-    "All cards are dealt face up into eight columns.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle Karten werden offen in acht Spalten ausgelegt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todas las cartas se reparten boca arriba en ocho columnas."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toutes les cartes sont distribuées face visible en huit colonnes."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todas as cartas são distribuídas viradas para cima em oito colunas."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todas as cartas são distribuídas viradas para cima em oito colunas."
-          }
-        }
-      }
-    },
-    "The four free cells each hold one card. Park a card there to get it out of the way, and take it back whenever it fits.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die vier freien Zellen fassen je eine Karte. Lege dort eine Karte ab, um sie aus dem Weg zu schaffen, und hole sie zurück, sobald sie passt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las cuatro celdas libres guardan una carta cada una. Deja una carta ahí para quitarla de en medio y recógela cuando encaje."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les quatre cellules libres contiennent chacune une carte. Mettez-y une carte pour la dégager, et reprenez-la dès qu'elle peut être jouée."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As quatro células livres guardam uma carta cada. Deixe uma carta ali para tirá-la do caminho e pegue-a de volta quando ela couber."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As quatro células livres guardam uma carta cada. Deixe uma carta ali para a tirar do caminho e pegue-lhe de volta quando couber."
-          }
-        }
-      }
-    },
-    "You can move several cards at once if they form a run down in alternating colours. The longer run you can move, the more free cells and empty columns you have.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du kannst mehrere Karten auf einmal bewegen, wenn sie eine absteigende Folge in abwechselnden Farben bilden. Je mehr freie Zellen und leere Spalten du hast, desto länger darf die Folge sein."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Puedes mover varias cartas a la vez si forman una secuencia descendente de colores alternos. Cuantas más celdas libres y columnas vacías tengas, más larga puede ser."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous pouvez déplacer plusieurs cartes à la fois si elles forment une suite décroissante en couleurs alternées. Plus vous avez de cellules libres et de colonnes vides, plus la suite peut être longue."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Você pode mover várias cartas de uma vez se formarem uma sequência decrescente em cores alternadas. Quanto mais células livres e colunas vazias você tiver, mais longa pode ser a sequência."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pode mover várias cartas de uma vez se formarem uma sequência decrescente em cores alternadas. Quanto mais células livres e colunas vazias tiver, mais longa pode ser a sequência."
           }
         }
       }
@@ -5287,1162 +4947,6 @@
         }
       }
     },
-    "Foundations start with an Ace. Add the next card up in the same suit, one card at a time. A card on a foundation stays there.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Zielstapel beginnen mit einem Ass. Lege die nächsthöhere Karte derselben Farbe darauf, jeweils eine Karte. Eine Karte auf einem Zielstapel bleibt dort."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las fundaciones empiezan con un As. Añade la siguiente carta del mismo palo, de una en una. Una carta en una fundación se queda ahí."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les fondations commencent par un As. Ajoutez la carte suivante de la même couleur, une à la fois. Une carte placée sur une fondation y reste."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As bases começam com um Ás. Acrescente a carta seguinte do mesmo naipe, uma de cada vez. Uma carta na base fica ali."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As bases começam com um Ás. Acrescente a carta seguinte do mesmo naipe, uma de cada vez. Uma carta na base fica lá."
-          }
-        }
-      }
-    },
-    "Seven columns are dealt, with no stock. The first holds one face-up card. Each other column holds some face-down cards, then five face-up cards.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sieben Spalten werden ausgelegt, es gibt keinen Stapel. Die erste enthält eine offene Karte. Jede andere Spalte enthält einige verdeckte Karten, dann fünf offene."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se reparten siete columnas, sin mazo. La primera tiene una carta boca arriba. Cada una de las demás tiene algunas cartas boca abajo y luego cinco boca arriba."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sept colonnes sont distribuées, sans pioche. La première contient une carte face visible. Chacune des autres contient quelques cartes cachées, puis cinq cartes visibles."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas, sem monte. A primeira tem uma carta virada para cima. Cada uma das outras tem algumas cartas viradas para baixo e depois cinco viradas para cima."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas, sem baralho de reserva. A primeira tem uma carta virada para cima. Cada uma das outras tem algumas cartas viradas para baixo e depois cinco viradas para cima."
-          }
-        }
-      }
-    },
-    "Move any face-up card, together with every card on top of it, onto a card one rank higher in the opposite colour. The cards you move do not need to form a run.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verschiebe eine beliebige offene Karte samt allen Karten darauf auf eine Karte, die einen Rang höher ist und die andere Farbe hat. Die bewegten Karten müssen keine Folge bilden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mueve cualquier carta boca arriba, junto con todas las que tiene encima, sobre una carta de un rango superior y del color opuesto. Las cartas movidas no tienen que formar una secuencia."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déplacez n'importe quelle carte face visible, avec toutes les cartes posées dessus, sur une carte d'un rang supérieur et de couleur opposée. Les cartes déplacées n'ont pas besoin de former une suite."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova qualquer carta virada para cima, junto com todas as cartas sobre ela, para uma carta de valor imediatamente superior e de cor oposta. As cartas movidas não precisam formar uma sequência."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova qualquer carta virada para cima, junto com todas as cartas sobre ela, para uma carta de valor imediatamente superior e de cor oposta. As cartas movidas não precisam de formar uma sequência."
-          }
-        }
-      }
-    },
-    "Turning up a face-down card is automatic.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verdeckte Karten werden automatisch aufgedeckt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las cartas boca abajo se voltean automáticamente."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les cartes cachées se retournent automatiquement."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As cartas viradas para baixo são reveladas automaticamente."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As cartas viradas para baixo são reveladas automaticamente."
-          }
-        }
-      }
-    },
-    "Build four complete runs from King down to Ace, each in one suit. Each finished run moves to a foundation by itself.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baue vier vollständige Folgen vom König bis zum Ass, jede in einer Farbe. Jede fertige Folge wandert von selbst auf einen Zielstapel."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Forma cuatro secuencias completas de Rey a As, cada una de un solo palo. Cada secuencia terminada pasa sola a una fundación."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construisez quatre suites complètes du Roi à l'As, chacune dans une seule couleur. Chaque suite terminée part toute seule vers une fondation."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte quatro sequências completas do Rei ao Ás, cada uma em um único naipe. Cada sequência concluída vai sozinha para uma base."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte quatro sequências completas do Rei ao Ás, cada uma num único naipe. Cada sequência concluída vai sozinha para uma base."
-          }
-        }
-      }
-    },
-    "Seven columns of seven cards are dealt. The first four have three face-down cards, and the rest start face up. Three cards stay in the reserve.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sieben Spalten mit je sieben Karten werden ausgelegt. Die ersten vier haben drei verdeckte Karten, die übrigen liegen offen. Drei Karten bleiben in der Reserve."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se reparten siete columnas de siete cartas. Las cuatro primeras tienen tres cartas boca abajo y el resto empieza boca arriba. Tres cartas quedan en la reserva."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sept colonnes de sept cartes sont distribuées. Les quatre premières ont trois cartes cachées, les autres sont toutes visibles. Trois cartes restent dans la réserve."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas de sete cartas. As quatro primeiras têm três cartas viradas para baixo e as outras começam viradas para cima. Três cartas ficam na reserva."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas de sete cartas. As quatro primeiras têm três cartas viradas para baixo e as outras começam viradas para cima. Três cartas ficam na reserva."
-          }
-        }
-      }
-    },
-    "Build columns down in the same suit, for example the 6 of hearts on the 7 of hearts.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baue Spalten in absteigender Reihenfolge und in derselben Farbe auf, zum Beispiel die Herz 6 auf die Herz 7."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construye las columnas en orden descendente y del mismo palo, por ejemplo el 6 de corazones sobre el 7 de corazones."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construisez les colonnes par ordre décroissant et dans la même couleur, par exemple le 6 de cœur sur le 7 de cœur."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construa as colunas por ordem decrescente e do mesmo naipe, por exemplo o 6 de copas sobre o 7 de copas."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construa as colunas por ordem decrescente e do mesmo naipe, por exemplo o 6 de copas sobre o 7 de copas."
-          }
-        }
-      }
-    },
-    "Move any face-up card, together with every card on top of it, onto a card one rank higher in the same suit. The cards you move do not need to form a run.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Verschiebe eine beliebige offene Karte samt allen Karten darauf auf eine Karte, die einen Rang höher ist und dieselbe Farbe hat. Die bewegten Karten müssen keine Folge bilden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mueve cualquier carta boca arriba, junto con todas las que tiene encima, sobre una carta de un rango superior y del mismo palo. Las cartas movidas no tienen que formar una secuencia."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déplacez n'importe quelle carte face visible, avec toutes les cartes posées dessus, sur une carte d'un rang supérieur et de la même couleur. Les cartes déplacées n'ont pas besoin de former une suite."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova qualquer carta virada para cima, junto com todas as cartas sobre ela, para uma carta de valor imediatamente superior e do mesmo naipe. As cartas movidas não precisam formar uma sequência."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova qualquer carta virada para cima, junto com todas as cartas sobre ela, para uma carta de valor imediatamente superior e do mesmo naipe. As cartas movidas não precisam de formar uma sequência."
-          }
-        }
-      }
-    },
-    "Tap the reserve once to deal one card face up onto each of the first three columns.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe einmal auf die Reserve, um je eine offene Karte auf die ersten drei Spalten zu legen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca la reserva una vez para colocar una carta boca arriba en cada una de las tres primeras columnas."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Touchez la réserve une fois pour poser une carte face visible sur chacune des trois premières colonnes."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque na reserva uma vez para colocar uma carta virada para cima em cada uma das três primeiras colunas."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque na reserva uma vez para colocar uma carta virada para cima em cada uma das três primeiras colunas."
-          }
-        }
-      }
-    },
-    "When a column holds a King down to an Ace in one suit, it moves to a foundation automatically. Turning up a face-down card is automatic.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Liegt in einer Spalte eine Folge vom König bis zum Ass in einer Farbe, wandert sie automatisch auf einen Zielstapel. Verdeckte Karten werden automatisch aufgedeckt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cuando una columna contiene de Rey a As de un solo palo, pasa automáticamente a una fundación. Las cartas boca abajo se voltean automáticamente."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quand une colonne contient une suite du Roi à l'As dans une seule couleur, elle part automatiquement vers une fondation. Les cartes cachées se retournent automatiquement."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quando uma coluna tem do Rei ao Ás em um único naipe, ela vai automaticamente para uma base. As cartas viradas para baixo são reveladas automaticamente."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quando uma coluna tem do Rei ao Ás num único naipe, vai automaticamente para uma base. As cartas viradas para baixo são reveladas automaticamente."
-          }
-        }
-      }
-    },
-    "All 52 cards are dealt face up into thirteen columns of four. Kings start at the bottom of their column.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alle 52 Karten werden offen auf dreizehn Spalten mit je vier Karten verteilt. Die Könige liegen ganz unten in ihrer Spalte."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las 52 cartas se reparten boca arriba en trece columnas de cuatro. Los Reyes empiezan al fondo de su columna."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les 52 cartes sont distribuées face visible en treize colonnes de quatre. Les Rois commencent au bas de leur colonne."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As 52 cartas são distribuídas viradas para cima em treze colunas de quatro. Os Reis começam no fundo da coluna."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As 52 cartas são distribuídas viradas para cima em treze colunas de quatro. Os Reis começam no fundo da coluna."
-          }
-        }
-      }
-    },
-    "Only the top card of a column can move, one card at a time.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nur die oberste Karte einer Spalte darf bewegt werden, jeweils eine Karte."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solo se puede mover la carta de arriba de una columna, de una en una."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seule la carte du dessus d’une colonne peut bouger, une carte à la fois."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só a carta de cima de uma coluna pode ser movida, uma de cada vez."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só a carta de cima de uma coluna pode ser movida, uma de cada vez."
-          }
-        }
-      }
-    },
-    "Build columns down in rank, in any suit. A 7 can go on any 8.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baue die Spalten in absteigender Reihenfolge auf, in beliebiger Farbe. Eine 7 passt auf jede 8."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construye las columnas en orden descendente, con cualquier palo. Un 7 puede ir sobre cualquier 8."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construisez les colonnes en descendant, dans n’importe quelle couleur. Un 7 peut aller sur n’importe quel 8."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte as colunas em ordem decrescente, em qualquer naipe. Um 7 pode ir sobre qualquer 8."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte as colunas em ordem decrescente, em qualquer naipe. Um 7 pode ir sobre qualquer 8."
-          }
-        }
-      }
-    },
-    "Foundations start with an Ace and build up in the same suit.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Zielstapel beginnen mit einem Ass und werden in derselben Farbe aufwärts aufgebaut."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las fundaciones empiezan con un As y se construyen hacia arriba en el mismo palo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les fondations commencent par un As et se construisent en montant, dans la même couleur."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As bases começam com um Ás e crescem em ordem crescente, no mesmo naipe."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As bases começam com um Ás e crescem em ordem crescente, no mesmo naipe."
-          }
-        }
-      }
-    },
-    "An empty column stays empty. Nothing can be placed in it.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine leere Spalte bleibt leer. Es kann nichts darauf gelegt werden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una columna vacía se queda vacía. No se puede colocar nada en ella."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Une colonne vide reste vide. On ne peut rien y placer."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma coluna vazia continua vazia. Nada pode ser colocado nela."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma coluna vazia continua vazia. Nada pode ser colocado nela."
-          }
-        }
-      }
-    },
-    "There is no stock and no redeal, so plan ahead to free the cards you need.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Es gibt keinen Stapel und kein erneutes Austeilen, also plane voraus, um die benötigten Karten freizulegen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No hay mazo ni un nuevo reparto, así que planifica para liberar las cartas que necesitas."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Il n’y a ni pioche ni nouvelle donne : anticipez pour libérer les cartes dont vous avez besoin."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Não há monte nem nova distribuição, então planeje para liberar as cartas de que precisa."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Não há baralho nem nova distribuição, por isso planeie para libertar as cartas de que precisa."
-          }
-        }
-      }
-    },
-    "Cards are dealt face up: six in each of eight columns, and four in the eight free cells.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Karten werden offen ausgeteilt: sechs in jede der acht Spalten und vier in die acht freien Zellen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las cartas se reparten boca arriba: seis en cada una de las ocho columnas y cuatro en las ocho celdas libres."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les cartes sont distribuées face visible : six dans chacune des huit colonnes et quatre dans les huit cellules libres."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As cartas são distribuídas viradas para cima: seis em cada uma das oito colunas e quatro nas oito células livres."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As cartas são distribuídas viradas para cima: seis em cada uma das oito colunas e quatro nas oito células livres."
-          }
-        }
-      }
-    },
-    "Each free cell holds one card. Park a card there to free the card beneath it.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jede freie Zelle fasst eine Karte. Lege dort eine Karte ab, um die darunterliegende freizulegen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cada celda libre guarda una carta. Deja una carta ahí para liberar la que hay debajo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Chaque cellule libre contient une carte. Placez-y une carte pour libérer celle qui est dessous."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cada célula livre guarda uma carta. Deixe uma carta ali para liberar a que está embaixo."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cada célula livre guarda uma carta. Deixe lá uma carta para libertar a que está por baixo."
-          }
-        }
-      }
-    },
-    "Build columns down in rank and in the same suit.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baue die Spalten in absteigender Reihenfolge und in derselben Farbe auf."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construye las columnas en orden descendente y en el mismo palo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Construisez les colonnes en descendant, dans la même couleur."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte as colunas em ordem decrescente e no mesmo naipe."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Monte as colunas em ordem decrescente e no mesmo naipe."
-          }
-        }
-      }
-    },
-    "You can move a run of cards in the same suit together, as far as your free cells and empty columns allow.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du kannst eine Folge von Karten derselben Farbe gemeinsam bewegen, soweit es deine freien Zellen und leeren Spalten erlauben."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Puedes mover juntas una secuencia de cartas del mismo palo, hasta donde te lo permitan las celdas libres y las columnas vacías."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous pouvez déplacer ensemble une suite de cartes de la même couleur, dans la limite des cellules libres et des colonnes vides."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Você pode mover junto uma sequência de cartas do mesmo naipe, até onde as células livres e as colunas vazias permitirem."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pode mover em conjunto uma sequência de cartas do mesmo naipe, até onde as células livres e as colunas vazias permitirem."
-          }
-        }
-      }
-    },
-    "In the Empty columns setting, Kings only lets just a King or a run led by a King into an empty column. Any card lets any card or run in.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In der Einstellung Leere Spalten erlaubt Nur Könige nur einen König oder eine Folge, die mit einem König beginnt, in einer leeren Spalte. Jede Karte erlaubt jede Karte oder Folge."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En el ajuste Columnas vacías, Solo reyes admite en una columna vacía solo un Rey o una secuencia encabezada por un Rey. Cualquier carta admite cualquier carta o secuencia."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dans le réglage Colonnes vides, Rois seulement n’accepte dans une colonne vide qu’un Roi ou une suite commençant par un Roi. N’importe quelle carte accepte n’importe quelle carte ou suite."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Na configuração Colunas vazias, Só reis aceita numa coluna vazia apenas um Rei ou uma sequência iniciada por um Rei. Qualquer carta aceita qualquer carta ou sequência."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Na definição Colunas vazias, Só reis aceita numa coluna vazia apenas um Rei ou uma sequência iniciada por um Rei. Qualquer carta aceita qualquer carta ou sequência."
-          }
-        }
-      }
-    },
-    "Clear all seven columns by moving every card to the waste.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Räume alle sieben Spalten ab, indem du jede Karte auf den Abwurfstapel legst."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despeja las siete columnas moviendo todas las cartas al descarte."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videz les sept colonnes en déplaçant chaque carte vers la défausse."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esvazie as sete colunas movendo todas as cartas para o descarte."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esvazie as sete colunas movendo todas as cartas para o descarte."
-          }
-        }
-      }
-    },
-    "Seven columns of five cards are dealt face up. One card starts the waste and the rest form the stock.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sieben Spalten mit je fünf Karten werden offen ausgeteilt. Eine Karte bildet den Anfang des Abwurfstapels, der Rest ist der Stapel."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se reparten siete columnas de cinco cartas boca arriba. Una carta inicia el descarte y el resto forma el mazo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sept colonnes de cinq cartes sont distribuées face visible. Une carte lance la défausse et les autres forment la pioche."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas de cinco cartas viradas para cima. Uma carta inicia o descarte e as restantes formam o monte."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "São distribuídas sete colunas de cinco cartas viradas para cima. Uma carta inicia o descarte e as restantes formam o baralho."
-          }
-        }
-      }
-    },
-    "Only the top card of a column can be played.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nur die oberste Karte einer Spalte darf gespielt werden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solo se puede jugar la carta de arriba de una columna."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seule la carte du dessus d’une colonne peut être jouée."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só a carta de cima de uma coluna pode ser jogada."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só a carta de cima de uma coluna pode ser jogada."
-          }
-        }
-      }
-    },
-    "Move a top card to the waste when it is one rank higher or lower than the waste’s top card. Suit does not matter.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lege eine oberste Karte auf den Abwurfstapel, wenn sie einen Rang höher oder niedriger ist als dessen oberste Karte. Die Farbe spielt keine Rolle."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mueve una carta de arriba al descarte cuando sea un valor mayor o menor que la carta superior del descarte. El palo no importa."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déplacez une carte du dessus vers la défausse si elle a un rang de plus ou de moins que la carte du dessus de la défausse. La couleur n’a pas d’importance."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova uma carta de cima para o descarte quando ela for uma posição maior ou menor que a carta do topo do descarte. O naipe não importa."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova uma carta de cima para o descarte quando for uma posição acima ou abaixo da carta do topo do descarte. O naipe não importa."
-          }
-        }
-      }
-    },
-    "When nothing fits, turn a card from the stock onto the waste.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wenn nichts passt, decke eine Karte vom Stapel auf den Abwurfstapel auf."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cuando nada encaje, pasa una carta del mazo al descarte."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quand rien ne convient, retournez une carte de la pioche sur la défausse."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quando nada servir, vire uma carta do monte para o descarte."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Quando nada servir, vire uma carta do baralho para o descarte."
-          }
-        }
-      }
-    },
-    "The stock goes through once, with no redeal. You are stuck when no card fits and the stock is empty.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Der Stapel wird nur einmal durchgespielt, ohne erneutes Austeilen. Du steckst fest, wenn keine Karte passt und der Stapel leer ist."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El mazo se recorre una sola vez, sin volver a repartir. Estás atascado cuando ninguna carta encaja y el mazo está vacío."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La pioche n’est parcourue qu’une fois, sans nouvelle donne. Vous êtes bloqué quand aucune carte ne convient et que la pioche est vide."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O monte é percorrido uma só vez, sem nova distribuição. Você fica sem jogadas quando nenhuma carta serve e o monte está vazio."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O baralho é percorrido uma só vez, sem nova distribuição. Fica sem jogadas quando nenhuma carta serve e o baralho está vazio."
-          }
-        }
-      }
-    },
-    "Wrap King and Ace is off by default. Turn it on to let a King and an Ace count as neighbours.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "König und Ass verbinden ist standardmäßig aus. Schalte es ein, damit ein König und ein Ass als Nachbarn zählen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rey y As en círculo está desactivado por defecto. Actívalo para que un Rey y un As cuenten como vecinos."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Roi et As consécutifs est désactivé par défaut. Activez-le pour qu’un Roi et un As soient considérés comme voisins."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rei e Ás em ciclo vem desativado por padrão. Ative para que um Rei e um Ás contem como vizinhos."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rei e Ás em ciclo vem desativado por predefinição. Ative-o para que um Rei e um Ás contem como vizinhos."
-          }
-        }
-      }
-    },
-    "Clear all three peaks by moving every card to the waste.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Räume alle drei Gipfel ab, indem du jede Karte auf den Abwurfstapel legst."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Despeja los tres picos moviendo todas las cartas al descarte."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Videz les trois pics en déplaçant chaque carte vers la défausse."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esvazie os três picos movendo todas as cartas para o descarte."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esvazie os três picos movendo todas as cartas para o descarte."
-          }
-        }
-      }
-    },
-    "Twenty-eight cards form three overlapping peaks. One card starts the waste and the rest form the stock.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Achtundzwanzig Karten bilden drei sich überlappende Gipfel. Eine Karte bildet den Anfang des Abwurfstapels, der Rest ist der Stapel."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Veintiocho cartas forman tres picos que se solapan. Una carta inicia el descarte y el resto forma el mazo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vingt-huit cartes forment trois pics qui se chevauchent. Une carte lance la défausse et les autres forment la pioche."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vinte e oito cartas formam três picos que se sobrepõem. Uma carta inicia o descarte e as restantes formam o monte."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vinte e oito cartas formam três picos que se sobrepõem. Uma carta inicia o descarte e as restantes formam o baralho."
-          }
-        }
-      }
-    },
-    "A card is free once no card overlaps it. Covered cards turn face up when the cards over them are gone.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine Karte ist frei, sobald keine Karte sie mehr überdeckt. Verdeckte Karten werden aufgedeckt, wenn die Karten darüber weg sind."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una carta queda libre cuando ninguna carta la tapa. Las cartas tapadas se giran boca arriba cuando desaparecen las que tienen encima."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Une carte est libre dès qu’aucune carte ne la recouvre. Les cartes couvertes se retournent quand celles qui les recouvrent ont disparu."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma carta fica livre quando nenhuma carta a cobre. As cartas cobertas viram para cima quando as cartas sobre elas saem."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma carta fica livre quando nenhuma carta a cobre. As cartas cobertas viram-se para cima quando as cartas sobre elas saem."
-          }
-        }
-      }
-    },
-    "Move a free card to the waste when it is one rank higher or lower than the waste’s top card. Suit does not matter.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lege eine freie Karte auf den Abwurfstapel, wenn sie einen Rang höher oder niedriger ist als dessen oberste Karte. Die Farbe spielt keine Rolle."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mueve una carta libre al descarte cuando sea un valor mayor o menor que la carta superior del descarte. El palo no importa."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Déplacez une carte libre vers la défausse si elle a un rang de plus ou de moins que la carte du dessus de la défausse. La couleur n’a pas d’importance."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova uma carta livre para o descarte quando ela for uma posição maior ou menor que a carta do topo do descarte. O naipe não importa."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mova uma carta livre para o descarte quando for uma posição acima ou abaixo da carta do topo do descarte. O naipe não importa."
-          }
-        }
-      }
-    },
-    "Wrap King and Ace is on by default, so a King and an Ace count as neighbours. Turn it off to stop that.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "König und Ass verbinden ist standardmäßig an, daher zählen ein König und ein Ass als Nachbarn. Schalte es aus, um das zu beenden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rey y As en círculo está activado por defecto, así que un Rey y un As cuentan como vecinos. Desactívalo para evitarlo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Roi et As consécutifs est activé par défaut : un Roi et un As sont considérés comme voisins. Désactivez-le pour l’éviter."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rei e Ás em ciclo vem ativado por padrão, então um Rei e um Ás contam como vizinhos. Desative para impedir isso."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rei e Ás em ciclo vem ativado por predefinição, por isso um Rei e um Ás contam como vizinhos. Desative-o para impedir isso."
-          }
-        }
-      }
-    },
-    "The pyramid has seven rows of face-up cards. A card is free once no card overlaps it from the row below.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Die Pyramide hat sieben Reihen aufgedeckter Karten. Eine Karte ist frei, sobald keine Karte der Reihe darunter sie mehr überdeckt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La pirámide tiene siete filas de cartas boca arriba. Una carta queda libre cuando ninguna carta de la fila de abajo la tapa."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "La pyramide compte sept rangées de cartes face visible. Une carte est libre dès qu’aucune carte de la rangée du dessous ne la recouvre."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A pirâmide tem sete fileiras de cartas viradas para cima. Uma carta fica livre quando nenhuma carta da fileira de baixo a cobre."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A pirâmide tem sete fileiras de cartas voltadas para cima. Uma carta fica livre quando nenhuma carta da fileira de baixo a tapa."
-          }
-        }
-      }
-    },
     "Cards count by rank: Ace 1, Jack 11, Queen 12 and King 13.": {
       "localizations": {
         "de": {
@@ -6473,312 +4977,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "As cartas valem pelo seu número: Ás 1, Valete 11, Dama 12 e Rei 13."
-          }
-        }
-      }
-    },
-    "Tap a free king to remove it. For any other card, drag a free card onto another free card, or onto the top card of the waste, when their ranks add up to 13.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe auf einen freien König, um ihn zu entfernen. Ziehe jede andere freie Karte auf eine andere freie Karte oder auf die oberste Karte des Abwurfstapels, wenn ihre Werte zusammen 13 ergeben."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca un rey libre para quitarlo. Con cualquier otra carta, arrastra una carta libre sobre otra carta libre, o sobre la carta de arriba del descarte, cuando sus valores sumen 13."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Touchez un roi libre pour le retirer. Pour toute autre carte, faites glisser une carte libre sur une autre carte libre, ou sur la carte du dessus de la défausse, quand leurs valeurs font 13 ensemble."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque num rei livre para o remover. Com qualquer outra carta, arraste uma carta livre para outra carta livre, ou para a carta de cima do descarte, quando os valores somarem 13."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque num rei livre para o remover. Com qualquer outra carta, arraste uma carta livre para outra carta livre, ou para a carta de cima do descarte, quando os valores somarem 13."
-          }
-        }
-      }
-    },
-    "Tap the stock to turn one card onto the waste. Only the top card of the waste can be used.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe auf den Stapel, um eine Karte auf den Abwurfstapel zu legen. Nur die oberste Karte des Abwurfstapels kann gespielt werden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca el mazo para poner una carta en el descarte. Solo se puede usar la carta de arriba del descarte."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Touchez la pioche pour retourner une carte sur la défausse. Seule la carte du dessus de la défausse peut être jouée."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque no baralho para virar uma carta para o descarte. Só se pode usar a carta de cima do descarte."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque no monte para virar uma carta para o descarte. Só se pode usar a carta de cima do descarte."
-          }
-        }
-      }
-    },
-    "Recycle the waste: when the stock is empty, the waste can be turned over to make a new stock. You can choose never, once, twice or always.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abwurfstapel wiederverwenden: Ist der Stapel leer, kann der Abwurfstapel umgedreht werden und wird zum neuen Stapel. Du kannst nie, einmal, zweimal oder immer wählen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reciclar el descarte: cuando el mazo está vacío, se puede dar la vuelta al descarte para formar un mazo nuevo. Puedes elegir nunca, una vez, dos veces o siempre."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recycler la défausse : quand la pioche est vide, on peut retourner la défausse pour former une nouvelle pioche. Vous pouvez choisir jamais, une fois, deux fois ou toujours."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reciclar o descarte: quando o baralho está vazio, o descarte pode ser virado para formar um baralho novo. Pode escolher nunca, uma vez, duas vezes ou sempre."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reciclar o descarte: quando o monte está vazio, o descarte pode ser virado para formar um monte novo. Pode escolher nunca, uma vez, duas vezes ou sempre."
-          }
-        }
-      }
-    },
-    "You win when the whole pyramid is cleared.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du gewinnst, wenn die ganze Pyramide abgeräumt ist."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganas cuando se despeja toda la pirámide."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous gagnez quand toute la pyramide est dégagée."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganha quando a pirâmide inteira ficar limpa."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganha quando a pirâmide inteira ficar limpa."
-          }
-        }
-      }
-    },
-    "The game uses two decks of cards in ten columns. Only the last card of each column starts face up.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gespielt wird mit zwei Kartensätzen in zehn Spalten. Nur die letzte Karte jeder Spalte liegt anfangs aufgedeckt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Se juega con dos barajas en diez columnas. Solo la última carta de cada columna empieza boca arriba."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On joue avec deux jeux de cartes répartis en dix colonnes. Seule la dernière carte de chaque colonne est face visible au départ."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Joga-se com dois baralhos em dez colunas. Só a última carta de cada coluna começa virada para cima."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Joga-se com dois baralhos em dez colunas. Só a última carta de cada coluna começa voltada para cima."
-          }
-        }
-      }
-    },
-    "Suits: choose 1, 2 or 4 suits. With fewer suits the game is easier. Each choice has its own statistics.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Farben: Wähle 1, 2 oder 4 Farben. Mit weniger Farben ist das Spiel leichter. Jede Auswahl hat ihre eigene Statistik."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Palos: elige 1, 2 o 4 palos. Con menos palos el juego es más fácil. Cada opción tiene sus propias estadísticas."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Couleurs : choisissez 1, 2 ou 4 couleurs. Avec moins de couleurs, le jeu est plus facile. Chaque choix a ses propres statistiques."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Naipes: escolha 1, 2 ou 4 naipes. Com menos naipes o jogo é mais fácil. Cada escolha tem as suas próprias estatísticas."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Naipes: escolha 1, 2 ou 4 naipes. Com menos naipes o jogo é mais fácil. Cada escolha tem as suas próprias estatísticas."
-          }
-        }
-      }
-    },
-    "Place a card on a card of the next higher rank, in any suit. A face-down card turns up when it is uncovered.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lege eine Karte auf eine Karte des nächsthöheren Werts, in beliebiger Farbe. Eine verdeckte Karte wird aufgedeckt, sobald sie frei liegt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Coloca una carta sobre otra de valor inmediatamente superior, de cualquier palo. Una carta boca abajo se da la vuelta cuando queda libre."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Placez une carte sur une carte de rang immédiatement supérieur, de n’importe quelle couleur. Une carte face cachée se retourne quand elle est découverte."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Coloque uma carta sobre uma carta de valor imediatamente superior, de qualquer naipe. Uma carta virada para baixo é virada quando fica livre."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Coloque uma carta sobre uma carta de valor imediatamente superior, de qualquer naipe. Uma carta voltada para baixo é virada quando fica livre."
-          }
-        }
-      }
-    },
-    "You can move several cards at once only when they are in the same suit and in order, going down.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mehrere Karten lassen sich nur dann gemeinsam bewegen, wenn sie dieselbe Farbe haben und in absteigender Reihenfolge liegen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solo puedes mover varias cartas a la vez si son del mismo palo y están en orden descendente."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "On ne peut déplacer plusieurs cartes à la fois que si elles sont de la même couleur et dans l’ordre décroissant."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só pode mover várias cartas de uma vez se forem do mesmo naipe e estiverem por ordem decrescente."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só pode mover várias cartas de uma vez se forem do mesmo naipe e estiverem por ordem decrescente."
-          }
-        }
-      }
-    },
-    "An empty column accepts any card or run. A full run of one suit from King down to Ace leaves the board by itself.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eine leere Spalte nimmt jede Karte und jede Folge auf. Eine vollständige Folge einer Farbe vom König bis zum Ass verschwindet von selbst vom Spielfeld."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Una columna vacía acepta cualquier carta o serie. Una serie completa de un palo, del Rey al As, sale sola del tablero."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Une colonne vide accepte n’importe quelle carte ou suite. Une suite complète d’une couleur, du Roi à l’As, quitte seule le plateau."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma coluna vazia aceita qualquer carta ou sequência. Uma sequência completa de um naipe, do Rei ao Ás, sai sozinha da mesa."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Uma coluna vazia aceita qualquer carta ou sequência. Uma sequência completa de um naipe, do Rei ao Ás, sai sozinha da mesa."
           }
         }
       }
@@ -6817,108 +5015,6 @@
         }
       }
     },
-    "You win when all eight runs have been removed.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du gewinnst, wenn alle acht Folgen entfernt sind."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganas cuando se han quitado las ocho series."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous gagnez quand les huit suites ont été retirées."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganha quando as oito sequências tiverem sido retiradas."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ganha quando as oito sequências tiverem sido retiradas."
-          }
-        }
-      }
-    },
-    "Ten columns start with four face-up cards each. The rest of the cards wait in the stock.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zehn Spalten beginnen mit je vier aufgedeckten Karten. Die übrigen Karten warten im Stapel."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diez columnas empiezan con cuatro cartas boca arriba cada una. El resto de las cartas espera en el mazo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dix colonnes commencent avec quatre cartes face visible chacune. Les autres cartes attendent dans la pioche."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dez colunas começam com quatro cartas viradas para cima cada uma. As restantes cartas esperam no baralho."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dez colunas começam com quatro cartas voltadas para cima cada uma. As restantes cartas esperam no monte."
-          }
-        }
-      }
-    },
-    "Only the top card of a column or of the waste can be moved. Move one card at a time.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nur die oberste Karte einer Spalte oder des Abwurfstapels kann bewegt werden. Es wird immer nur eine Karte bewegt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solo se puede mover la carta de arriba de una columna o del descarte. Se mueve una carta cada vez."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Seule la carte du dessus d’une colonne ou de la défausse peut être déplacée. On déplace une carte à la fois."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só se pode mover a carta de cima de uma coluna ou do descarte. Move-se uma carta de cada vez."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Só se pode mover a carta de cima de uma coluna ou do descarte. Move-se uma carta de cada vez."
-          }
-        }
-      }
-    },
     "An empty column accepts any card.": {
       "localizations": {
         "de": {
@@ -6953,172 +5049,2960 @@
         }
       }
     },
-    "Aces start the eight foundations. Build each one up in its suit, from Ace to King.": {
+    "Setup": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Asse beginnen die acht Zielstapel. Baue jeden in seiner Farbe aufsteigend auf, vom Ass bis zum König."
+            "value": "Aufbau"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Los ases inician las ocho fundaciones. Construye cada una en su palo, del As al Rey."
+            "value": "Preparación"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les As commencent les huit fondations. Construisez chacune dans sa couleur, de l’As au Roi."
+            "value": "Mise en place"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os ases iniciam as oito bases. Construa cada uma no seu naipe, do Ás ao Rei."
+            "value": "Preparação"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os ases iniciam as oito bases. Construa cada uma no seu naipe, do Ás ao Rei."
+            "value": "Preparação"
           }
         }
       }
     },
-    "Tap the stock to turn one card onto the waste. You go through the stock only once, so the waste is never turned over again.": {
+    "Moves": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tippe auf den Stapel, um eine Karte auf den Abwurfstapel zu legen. Der Stapel wird nur einmal durchgespielt, der Abwurfstapel wird nie wieder umgedreht."
+            "value": "Züge"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toca el mazo para poner una carta en el descarte. Solo se recorre el mazo una vez, así que el descarte nunca se vuelve a dar la vuelta."
+            "value": "Movimientos"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Touchez la pioche pour retourner une carte sur la défausse. On ne parcourt la pioche qu’une seule fois : la défausse n’est jamais retournée."
+            "value": "Coups"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toque no baralho para virar uma carta para o descarte. O baralho só é percorrido uma vez, por isso o descarte nunca volta a ser virado."
+            "value": "Jogadas"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toque no monte para virar uma carta para o descarte. O monte só é percorrido uma vez, por isso o descarte nunca volta a ser virado."
+            "value": "Movimentos"
           }
         }
       }
     },
-    "Remove all the cards from the pyramid by pairing cards that add up to 13.": {
+    "Options": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Entferne alle Karten der Pyramide, indem du Paare bildest, die zusammen 13 ergeben."
+            "value": "Optionen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quita todas las cartas de la pirámide formando parejas que sumen 13."
+            "value": "Opciones"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retirez toutes les cartes de la pyramide en formant des paires dont la somme fait 13."
+            "value": "Options"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retire todas as cartas da pirâmide formando pares que somem 13."
+            "value": "Opções"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Retire todas as cartas da pirâmide formando pares que somem 13."
+            "value": "Opções"
           }
         }
       }
     },
-    "Build ten columns down from King to Ace, and clear all eight runs of one suit.": {
+    "Words": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baue in den zehn Spalten Folgen vom König bis zum Ass und räume alle acht Folgen einer Farbe ab."
+            "value": "Begriffe"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Construye series del Rey al As en las diez columnas y despeja las ocho series de un mismo palo."
+            "value": "Vocabulario"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Construisez des suites du Roi à l’As dans les dix colonnes et retirez les huit suites d’une même couleur."
+            "value": "Mots"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monte sequências do Rei ao Ás nas dez colunas e retire as oito sequências de um mesmo naipe."
+            "value": "Vocabulário"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Monte sequências do Rei ao Ás nas dez colunas e retire as oito sequências de um mesmo naipe."
+            "value": "Vocabulário"
           }
         }
       }
     },
-    "Move all 104 cards from two decks onto the eight foundations, building each suit up from Ace to King.": {
+    "Move all 52 cards onto the four foundations at the top right, one suit on each, from Ace up to King.": {
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bringe alle 104 Karten aus zwei Kartensätzen auf die acht Zielstapel und baue jede Farbe vom Ass bis zum König auf."
+            "value": "Bringe alle 52 Karten auf die vier Zielstapel oben rechts, jeweils eine Farbe pro Stapel, vom Ass bis zum König."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lleva las 104 cartas de las dos barajas a las ocho fundaciones, construyendo cada palo del As al Rey."
+            "value": "Pasa las 52 cartas a las cuatro fundaciones de arriba a la derecha, un palo en cada una, del As al Rey."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Placez les 104 cartes des deux jeux sur les huit fondations, en construisant chaque couleur de l’As au Roi."
+            "value": "Déplacez les 52 cartes sur les quatre fondations en haut à droite, une couleur sur chacune, de l’As au Roi."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leve as 104 cartas dos dois baralhos para as oito bases, construindo cada naipe do Ás ao Rei."
+            "value": "Mova as 52 cartas para as quatro bases, no canto superior direito, um naipe em cada uma, do Ás ao Rei."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Leve as 104 cartas dos dois baralhos para as oito bases, construindo cada naipe do Ás ao Rei."
+            "value": "Mova as 52 cartas para as quatro bases, no canto superior direito, um naipe em cada uma, do Ás ao Rei."
+          }
+        }
+      }
+    },
+    "Drag a card to move it, or tap it to send it where it fits.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziehe eine Karte, um sie zu bewegen, oder tippe sie an, damit sie dorthin geht, wo sie passt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrastra una carta para moverla, o tócala para enviarla donde encaje."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faites glisser une carte pour la déplacer, ou touchez-la pour l’envoyer là où elle va."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arraste uma carta para movê-la ou toque nela para enviá-la ao lugar onde ela couber."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arraste uma carta para a mover, ou toque nela para a enviar para onde couber."
+          }
+        }
+      }
+    },
+    "A card can go on the last card of a column if it is one rank lower and the opposite colour: a red 6 on a black 7.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Karte darf auf die letzte Karte einer Spalte, wenn sie einen Wert niedriger ist und die andere Farbe hat (rot auf schwarz): eine rote 6 auf eine schwarze 7."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carta puede ir sobre la última carta de una columna si es un número menor y de color opuesto: un 6 rojo sobre un 7 negro."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une carte peut aller sur la dernière carte d’une colonne si son rang est inférieur d’un cran et si elle est rouge sur noir ou noir sur rouge : un 6 rouge sur un 7 noir."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta pode ir sobre a última carta de uma coluna se tiver valor imediatamente inferior e cor oposta: um 6 vermelho sobre um 7 preto."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta pode ir sobre a última carta de uma coluna se tiver um valor imediatamente inferior e a cor oposta: um 6 vermelho sobre um 7 preto."
+          }
+        }
+      }
+    },
+    "A card can go on the last card of a column if it is one rank lower and the same suit: the 6 of hearts on the 7 of hearts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Karte darf auf die letzte Karte einer Spalte, wenn sie einen Wert niedriger ist und dieselbe Farbe hat: die Herz 6 auf die Herz 7."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carta puede ir sobre la última carta de una columna si es un número menor y del mismo palo: el 6 de corazones sobre el 7 de corazones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une carte peut aller sur la dernière carte d’une colonne si son rang est inférieur d’un cran et si elle est de la même couleur : le 6 de cœur sur le 7 de cœur."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta pode ir sobre a última carta de uma coluna se tiver valor imediatamente inferior e for do mesmo naipe: o 6 de copas sobre o 7 de copas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta pode ir sobre a última carta de uma coluna se tiver um valor imediatamente inferior e o mesmo naipe: o 6 de copas sobre o 7 de copas."
+          }
+        }
+      }
+    },
+    "A card can go on the last card of a column if it is one rank lower, in any suit: any 6 on any 7.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Karte darf auf die letzte Karte einer Spalte, wenn sie einen Wert niedriger ist, in beliebiger Farbe: jede 6 auf jede 7."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carta puede ir sobre la última carta de una columna si es un número menor, de cualquier palo: cualquier 6 sobre cualquier 7."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une carte peut aller sur la dernière carte d’une colonne si son rang est inférieur d’un cran, quelle que soit la couleur : n’importe quel 6 sur n’importe quel 7."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta pode ir sobre a última carta de uma coluna se tiver valor imediatamente inferior, de qualquer naipe: qualquer 6 sobre qualquer 7."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta pode ir sobre a última carta de uma coluna se tiver um valor imediatamente inferior, de qualquer naipe: qualquer 6 sobre qualquer 7."
+          }
+        }
+      }
+    },
+    "Aces start the foundations. Each foundation then takes the next card up in its suit: the 2 of hearts on the Ace of hearts, then the 3, and so on up to the King.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asse beginnen die Zielstapel. Jeder Zielstapel nimmt dann die nächsthöhere Karte seiner Farbe auf: die Herz 2 auf das Herz-Ass, dann die 3 und so weiter bis zum König."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los ases inician las fundaciones. Cada fundación admite después la siguiente carta de su palo: el 2 de corazones sobre el As de corazones, luego el 3, y así hasta el Rey."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les As commencent les fondations. Chaque fondation reçoit ensuite la carte suivante de sa couleur : le 2 de cœur sur l’As de cœur, puis le 3, et ainsi de suite jusqu’au Roi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os Ases iniciam as bases. Cada base recebe então a carta seguinte do seu naipe: o 2 de copas sobre o Ás de copas, depois o 3, e assim por diante até o Rei."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os Ases iniciam as bases. Cada base recebe depois a carta seguinte do seu naipe: o 2 de copas sobre o Ás de copas, depois o 3, e assim por diante até ao Rei."
+          }
+        }
+      }
+    },
+    "Only the last card of a column can move, one card at a time.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur die letzte Karte einer Spalte kann bewegt werden, jeweils eine Karte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo se puede mover la última carta de una columna, de una en una."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seule la dernière carte d’une colonne peut bouger, une carte à la fois."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só a última carta de uma coluna pode ser movida, uma de cada vez."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só a última carta de uma coluna pode ser movida, uma de cada vez."
+          }
+        }
+      }
+    },
+    "You can move any face-up card together with all the cards below it, even if they are not in order.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst jede offene Karte zusammen mit allen Karten darunter bewegen, auch wenn sie nicht in Reihenfolge liegen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes mover cualquier carta boca arriba junto con todas las que tiene debajo, aunque no estén en orden."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez déplacer n’importe quelle carte face visible avec toutes les cartes situées en dessous, même si elles ne sont pas dans l’ordre."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mover qualquer carta virada para cima junto com todas as cartas abaixo dela, mesmo que não estejam em ordem."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pode mover qualquer carta virada para cima em conjunto com todas as cartas que estão abaixo dela, mesmo que não estejam por ordem."
+          }
+        }
+      }
+    },
+    "Put the last card of a column in an empty free cell to get it out of the way. Move it back to a column or a foundation when it fits.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lege die letzte Karte einer Spalte in eine leere freie Zelle, um sie aus dem Weg zu schaffen. Bring sie zurück auf eine Spalte oder einen Zielstapel, sobald sie passt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pon la última carta de una columna en una celda libre vacía para quitarla de en medio. Devuélvela a una columna o a una fundación cuando encaje."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Placez la dernière carte d’une colonne dans une cellule libre vide pour la mettre de côté. Remettez-la sur une colonne ou une fondation quand elle peut y aller."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coloque a última carta de uma coluna em uma célula livre vazia para tirá-la do caminho. Leve-a de volta a uma coluna ou a uma base quando ela couber."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coloque a última carta de uma coluna numa célula livre vazia para a tirar do caminho. Volte a movê-la para uma coluna ou para uma base quando couber."
+          }
+        }
+      }
+    },
+    "When you uncover a face-down card, it turns face up by itself.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn du eine verdeckte Karte freilegst, wird sie von selbst aufgedeckt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando destapas una carta boca abajo, se gira boca arriba sola."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand vous découvrez une carte face cachée, elle se retourne toute seule."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando você descobre uma carta virada para baixo, ela é virada para cima automaticamente."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando descobre uma carta virada para baixo, ela vira-se para cima automaticamente."
+          }
+        }
+      }
+    },
+    "A card fits on the waste if it is one rank above or below the card on top, in any suit: a 7 or a 9 on an 8.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Karte passt auf den Abwurfstapel, wenn sie einen Wert höher oder niedriger ist als die oberste Karte, in beliebiger Farbe: eine 7 oder eine 9 auf eine 8."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carta encaja en el descarte si es un número mayor o menor que la carta de arriba, de cualquier palo: un 7 o un 9 sobre un 8."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une carte va sur la défausse si son rang est d’un cran au-dessus ou en dessous de la carte du dessus, quelle que soit la couleur : un 7 ou un 9 sur un 8."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta cabe no descarte se tiver valor uma posição acima ou abaixo da carta de cima, de qualquer naipe: um 7 ou um 9 sobre um 8."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta cabe no descarte se tiver um valor imediatamente acima ou abaixo da carta que está por cima, de qualquer naipe: um 7 ou um 9 sobre um 8."
+          }
+        }
+      }
+    },
+    "When no card fits, tap the stock to turn its next card onto the waste.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn keine Karte passt, tippe auf den Stapel, um dessen nächste Karte auf den Abwurfstapel zu legen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cuando no encaja ninguna carta, toca el mazo para pasar su siguiente carta al descarte."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand aucune carte ne convient, touchez la pioche pour retourner sa carte suivante sur la défausse."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando nenhuma carta couber, toque no monte para virar a próxima carta para o descarte."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quando nenhuma carta couber, toque no baralho para virar a carta seguinte para o descarte."
+          }
+        }
+      }
+    },
+    "The stock goes through only once. When it is empty and no card fits, the game is over.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Stapel wird nur einmal durchgegangen. Ist er leer und keine Karte passt, ist das Spiel vorbei."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El mazo se recorre una sola vez. Cuando se vacía y no encaja ninguna carta, la partida termina."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pioche ne se parcourt qu’une seule fois. Quand elle est vide et qu’aucune carte ne convient, la partie est terminée."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O monte é percorrido apenas uma vez. Quando ele esvazia e nenhuma carta cabe, o jogo termina."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O baralho só passa uma vez. Quando fica vazio e nenhuma carta couber, o jogo termina."
+          }
+        }
+      }
+    },
+    "Column": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spalte"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Columna"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colonne"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coluna"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coluna"
+          }
+        }
+      }
+    },
+    "A pile of cards fanned down the screen. Its last card, at the bottom, is uncovered and fully visible.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Kartenstapel, der sich nach unten über den Bildschirm auffächert. Seine letzte Karte unten liegt frei und ist ganz sichtbar."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un montón de cartas en abanico hacia abajo en la pantalla. Su última carta, la de más abajo, está descubierta y se ve entera."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une pile de cartes étalées vers le bas de l’écran. Sa dernière carte, en bas, est découverte et entièrement visible."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma pilha de cartas em leque, descendo pela tela. A última carta, embaixo, fica livre e totalmente visível."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma pilha de cartas em leque ao longo do ecrã. A última carta, em baixo, está descoberta e totalmente visível."
+          }
+        }
+      }
+    },
+    "Rank": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rang"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor"
+          }
+        }
+      }
+    },
+    "A card's value. From low to high: Ace, 2 to 10, Jack, Queen, King.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Wert einer Karte. Von niedrig bis hoch: Ass, 2 bis 10, Bube, Dame, König."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El valor de una carta. De menor a mayor: As, del 2 al 10, Jota, Reina, Rey."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La valeur d’une carte. Du plus bas au plus haut : As, 2 à 10, Valet, Dame, Roi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor de uma carta. Do menor ao maior: Ás, de 2 a 10, Valete, Dama, Rei."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor de uma carta. Do mais baixo ao mais alto: Ás, 2 a 10, Valete, Dama, Rei."
+          }
+        }
+      }
+    },
+    "Run": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folge"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Secuencia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suite"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequência"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequência"
+          }
+        }
+      }
+    },
+    "Cards in a column that go down one rank at a time, such as 9, 8, 7.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karten in einer Spalte, die jeweils um einen Wert absteigen, zum Beispiel 9, 8, 7."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartas de una columna que bajan de una en una, como 9, 8, 7."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des cartes d’une colonne qui descendent d’un rang à la fois, comme 9, 8, 7."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartas de uma coluna que descem um valor por vez, como 9, 8, 7."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartas de uma coluna que descem um valor de cada vez, como 9, 8, 7."
+          }
+        }
+      }
+    },
+    "A pile where you collect one suit in order, from Ace up to King.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Stapel, auf dem du eine Farbe der Reihe nach sammelst, vom Ass bis zum König."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un montón donde reúnes un palo en orden, del As al Rey."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une pile où vous rangez une couleur dans l’ordre, de l’As au Roi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma pilha onde você reúne um naipe em ordem, do Ás ao Rei."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma pilha onde junta um naipe por ordem, do Ás ao Rei."
+          }
+        }
+      }
+    },
+    "A space where a finished run from King down to Ace, in one suit, is put. The app moves it there for you.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Platz, auf den eine fertige Folge vom König bis zum Ass in einer Farbe gelegt wird. Die App bewegt sie für dich dorthin."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un espacio donde se coloca una secuencia terminada del Rey al As, de un solo palo. La app la lleva allí por ti."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un emplacement où l’on range une suite terminée, du Roi à l’As, dans une seule couleur. L’application l’y place pour vous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um espaço onde se coloca uma sequência completa do Rei ao Ás, em um só naipe. O app move a sequência para lá por você."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um espaço onde é colocada uma sequência completa do Rei ao Ás, num só naipe. A aplicação move-a para lá por si."
+          }
+        }
+      }
+    },
+    "The face-down pile of cards not yet in play. Tap it to turn cards onto the waste.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der verdeckte Stapel mit Karten, die noch nicht im Spiel sind. Tippe darauf, um Karten auf den Abwurfstapel zu legen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El montón de cartas boca abajo que aún no están en juego. Tócalo para pasar cartas al descarte."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pile de cartes face cachée qui ne sont pas encore en jeu. Touchez-la pour retourner des cartes sur la défausse."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para baixo que ainda não entraram em jogo. Toque nela para virar cartas para o descarte."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para baixo que ainda não estão em jogo. Toque nela para virar cartas para o descarte."
+          }
+        }
+      }
+    },
+    "The face-up pile where cards from the stock land. Only the card on top, the one you can fully see, can be played.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der offene Stapel, auf dem Karten vom Stapel landen. Nur die oberste Karte, die du ganz sehen kannst, kann gespielt werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El montón boca arriba donde caen las cartas del mazo. Solo se puede jugar la carta de arriba, la que se ve entera."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pile face visible où arrivent les cartes de la pioche. Seule la carte du dessus, celle que vous voyez en entier, peut être jouée."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para cima onde caem as cartas do monte. Só a carta de cima, a que você vê por inteiro, pode ser jogada."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para cima onde ficam as cartas vindas do baralho. Só se pode jogar a carta de cima, a que está totalmente visível."
+          }
+        }
+      }
+    },
+    "The face-up pile you move cards onto to clear them. The card on top decides what fits next.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der offene Stapel, auf den du Karten legst, um sie abzuräumen. Die oberste Karte bestimmt, was als Nächstes passt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El montón boca arriba al que pasas cartas para despejarlas. La carta de arriba decide qué encaja después."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pile face visible sur laquelle vous déplacez des cartes pour les écarter. La carte du dessus décide de ce qui peut venir ensuite."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para cima para onde você move cartas para eliminá-las. A carta de cima decide qual cabe em seguida."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para cima onde coloca as cartas para as eliminar. A carta de cima determina o que cabe a seguir."
+          }
+        }
+      }
+    },
+    "Free cell": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freie Zelle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Celda libre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cellule libre"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Célula livre"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Célula livre"
+          }
+        }
+      }
+    },
+    "A space that holds any one card, to keep it out of the way.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Platz, der eine beliebige Karte aufnimmt, damit sie nicht im Weg ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un espacio que guarda una carta cualquiera para quitarla de en medio."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un emplacement qui peut contenir une carte, pour la mettre de côté."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um espaço que guarda qualquer carta, para deixá-la fora do caminho."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um espaço que guarda uma carta qualquer, para a tirar do caminho."
+          }
+        }
+      }
+    },
+    "Free card": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freie Karte"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carta libre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carte libre"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carta livre"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carta livre"
+          }
+        }
+      }
+    },
+    "A card that no other card overlaps. Only free cards can be played.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Karte, die von keiner anderen Karte überdeckt wird. Nur freie Karten können gespielt werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carta que no está tapada por ninguna otra. Solo se pueden jugar las cartas libres."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une carte qu’aucune autre carte ne recouvre. Seules les cartes libres peuvent être jouées."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta que nenhuma outra carta cobre. Só as cartas livres podem ser jogadas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta que nenhuma outra carta cobre. Só se podem jogar cartas livres."
+          }
+        }
+      }
+    },
+    "Move all 52 cards onto the four foundations at the top, one suit on each, from Ace up to King.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bringe alle 52 Karten auf die vier Zielstapel oben, jeweils eine Farbe pro Stapel, vom Ass bis zum König."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasa las 52 cartas a las cuatro fundaciones de arriba, un palo en cada una, del As al Rey."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacez les 52 cartes sur les quatre fondations en haut, une couleur sur chacune, de l’As au Roi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mova as 52 cartas para as quatro bases, na parte de cima, um naipe em cada uma, do Ás ao Rei."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mova as 52 cartas para as quatro bases, na parte superior, um naipe em cada uma, do Ás ao Rei."
+          }
+        }
+      }
+    },
+    "All 52 cards are dealt face up into thirteen columns of four: seven columns in the upper row and six in the lower row.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle 52 Karten werden offen auf dreizehn Spalten mit je vier Karten verteilt: sieben Spalten in der oberen Reihe und sechs in der unteren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las 52 cartas se reparten boca arriba en trece columnas de cuatro: siete columnas en la fila de arriba y seis en la de abajo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 52 cartes sont distribuées face visible en treize colonnes de quatre : sept colonnes sur la rangée du haut et six sur celle du bas."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As 52 cartas são distribuídas viradas para cima em treze colunas de quatro: sete colunas na fileira de cima e seis na fileira de baixo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As 52 cartas são distribuídas viradas para cima em treze colunas de quatro: sete colunas na fila de cima e seis na fila de baixo."
+          }
+        }
+      }
+    },
+    "Kings are always dealt first in their column, so they never cover another card.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Könige werden immer zuerst in ihrer Spalte ausgelegt, daher decken sie nie eine andere Karte zu."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los reyes siempre se reparten primero en su columna, así que nunca tapan otra carta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les Rois sont toujours distribués en premier dans leur colonne, donc ils ne recouvrent jamais d’autre carte."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os Reis são sempre distribuídos primeiro em sua coluna, por isso nunca cobrem outra carta."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os Reis são sempre distribuídos primeiro na sua coluna, por isso nunca cobrem outra carta."
+          }
+        }
+      }
+    },
+    "An empty column stays empty: no card can go into it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine leere Spalte bleibt leer: Es kann keine Karte hineingelegt werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una columna vacía se queda vacía: no se puede poner ninguna carta en ella."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une colonne vide reste vide : aucune carte ne peut y aller."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma coluna vazia continua vazia: nenhuma carta pode ser colocada nela."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma coluna vazia continua vazia: nenhuma carta pode ir para ela."
+          }
+        }
+      }
+    },
+    "There is no stock, so plan ahead to free the cards you need.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es gibt keinen Stapel, also plane voraus, um die benötigten Karten freizulegen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay mazo, así que planifica con antelación para liberar las cartas que necesitas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il n’y a pas de pioche : anticipez pour libérer les cartes dont vous avez besoin."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não há monte, então planeje com antecedência para liberar as cartas de que você precisa."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não há baralho, por isso planeie com antecedência para libertar as cartas de que precisa."
+          }
+        }
+      }
+    },
+    "Move all 52 cards onto the four foundations below the free cells, one suit on each, from Ace up to King.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bringe alle 52 Karten auf die vier Zielstapel unterhalb der freien Zellen, jeweils eine Farbe pro Stapel, vom Ass bis zum König."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasa las 52 cartas a las cuatro fundaciones situadas debajo de las celdas libres, un palo en cada una, del As al Rey."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacez les 52 cartes sur les quatre fondations sous les cellules libres, une couleur sur chacune, de l’As au Roi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mova as 52 cartas para as quatro bases abaixo das células livres, um naipe em cada uma, do Ás ao Rei."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mova as 52 cartas para as quatro bases, por baixo das células livres, um naipe em cada uma, do Ás ao Rei."
+          }
+        }
+      }
+    },
+    "All 52 cards are dealt face up: six to each of the eight columns, and one to each of the first four free cells.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle 52 Karten werden offen ausgeteilt: sechs in jede der acht Spalten und eine in jede der ersten vier freien Zellen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las 52 cartas se reparten boca arriba: seis en cada una de las ocho columnas y una en cada una de las cuatro primeras celdas libres."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 52 cartes sont distribuées face visible : six dans chacune des huit colonnes, et une dans chacune des quatre premières cellules libres."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As 52 cartas são distribuídas viradas para cima: seis em cada uma das oito colunas e uma em cada uma das quatro primeiras células livres."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As 52 cartas são distribuídas viradas para cima: seis em cada uma das oito colunas e uma em cada uma das quatro primeiras células livres."
+          }
+        }
+      }
+    },
+    "The eight free cells run along the top, above the foundations.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die acht freien Zellen verlaufen oben, über den Zielstapeln."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las ocho celdas libres están a lo largo de la parte de arriba, sobre las fundaciones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les huit cellules libres sont alignées en haut, au-dessus des fondations."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As oito células livres ficam ao longo da parte de cima, acima das bases."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As oito células livres ficam ao longo da parte superior, acima das bases."
+          }
+        }
+      }
+    },
+    "You can move a run in one suit together. The more empty free cells and columns you have, the longer the run can be.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst eine Folge in einer Farbe gemeinsam bewegen. Je mehr leere freie Zellen und Spalten du hast, desto länger darf die Folge sein."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes mover juntas una secuencia de un mismo palo. Cuantas más celdas libres y columnas vacías tengas, más larga puede ser la secuencia."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez déplacer ensemble une suite d’une seule couleur. Plus vous avez de cellules libres et de colonnes vides, plus la suite peut être longue."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mover juntas uma sequência de um só naipe. Quanto mais células livres e colunas vazias você tiver, maior pode ser a sequência."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pode mover em conjunto uma sequência de um só naipe. Quantas mais células livres vazias e colunas vazias tiver, mais comprida pode ser a sequência."
+          }
+        }
+      }
+    },
+    "By default, only a King, or a run that starts with a King, can go into an empty column.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardmäßig darf nur ein König oder eine Folge, die mit einem König beginnt, in eine leere Spalte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por defecto, solo un Rey, o una secuencia que empiece por un Rey, puede entrar en una columna vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par défaut, seul un Roi, ou une suite qui commence par un Roi, peut aller dans une colonne vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por padrão, só um Rei, ou uma sequência que começa com um Rei, pode ir para uma coluna vazia."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por predefinição, só um Rei, ou uma sequência que comece com um Rei, pode ir para uma coluna vazia."
+          }
+        }
+      }
+    },
+    "Empty columns (in Settings): Kings only, the default, or Any card, which lets any card or run into an empty column.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leere Spalten (in den Einstellungen): Nur Könige (Standard) oder Jede Karte, wodurch jede Karte und jede Folge in eine leere Spalte darf."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Columnas vacías (en Ajustes): Solo reyes, la opción por defecto, o Cualquier carta, que permite que entre cualquier carta o secuencia en una columna vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colonnes vides (dans Réglages) : Rois seulement, le choix par défaut, ou N’importe quelle carte, qui permet à n’importe quelle carte ou suite d’aller dans une colonne vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colunas vazias (em Ajustes): Só reis, o padrão, ou Qualquer carta, que permite colocar qualquer carta ou sequência em uma coluna vazia."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colunas vazias (em Definições): Só reis, a predefinição, ou Qualquer carta, que permite que qualquer carta ou sequência vá para uma coluna vazia."
+          }
+        }
+      }
+    },
+    "Move all 104 cards onto the eight foundations at the top right, from Ace up to King. Each suit has two foundations.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bringe alle 104 Karten auf die acht Zielstapel oben rechts, vom Ass bis zum König. Jede Farbe hat zwei Zielstapel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasa las 104 cartas a las ocho fundaciones de arriba a la derecha, del As al Rey. Cada palo tiene dos fundaciones."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacez les 104 cartes sur les huit fondations en haut à droite, de l’As au Roi. Chaque couleur a deux fondations."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mova as 104 cartas para as oito bases, no canto superior direito, do Ás ao Rei. Cada naipe tem duas bases."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mova as 104 cartas para as oito bases, no canto superior direito, do Ás ao Rei. Cada naipe tem duas bases."
+          }
+        }
+      }
+    },
+    "Two decks, 104 cards. Ten columns of four cards, all face up.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwei Kartensätze, 104 Karten. Zehn Spalten mit je vier Karten, alle offen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dos barajas, 104 cartas. Diez columnas de cuatro cartas, todas boca arriba."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deux jeux, 104 cartes. Dix colonnes de quatre cartes, toutes face visible."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dois baralhos, 104 cartas. Dez colunas de quatro cartas, todas viradas para cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dois baralhos, 104 cartas. Dez colunas de quatro cartas, todas viradas para cima."
+          }
+        }
+      }
+    },
+    "The other 64 cards wait face down in the stock at the top left, next to the waste.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die anderen 64 Karten warten verdeckt im Stapel oben links, neben dem Abwurfstapel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las otras 64 cartas esperan boca abajo en el mazo de arriba a la izquierda, junto al descarte."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 64 autres cartes attendent face cachée dans la pioche en haut à gauche, à côté de la défausse."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 64 cartas esperam viradas para baixo no monte, no canto superior esquerdo, ao lado do descarte."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 64 cartas esperam viradas para baixo no baralho, no canto superior esquerdo, junto ao descarte."
+          }
+        }
+      }
+    },
+    "Tap the stock to turn one card onto the waste. The stock goes through only once.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf den Stapel, um eine Karte auf den Abwurfstapel zu legen. Der Stapel wird nur einmal durchgegangen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca el mazo para pasar una carta al descarte. El mazo se recorre una sola vez."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez la pioche pour retourner une carte sur la défausse. La pioche ne se parcourt qu’une seule fois."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque no monte para virar uma carta para o descarte. O monte é percorrido apenas uma vez."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque no baralho para virar uma carta para o descarte. O baralho só passa uma vez."
+          }
+        }
+      }
+    },
+    "All 52 cards are dealt face up into eight columns: four of seven cards and four of six.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle 52 Karten werden offen auf acht Spalten verteilt: vier mit sieben Karten und vier mit sechs."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las 52 cartas se reparten boca arriba en ocho columnas: cuatro de siete cartas y cuatro de seis."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 52 cartes sont distribuées face visible en huit colonnes : quatre de sept cartes et quatre de six."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As 52 cartas são distribuídas viradas para cima em oito colunas: quatro com sete cartas e quatro com seis."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As 52 cartas são distribuídas viradas para cima em oito colunas: quatro de sete cartas e quatro de seis."
+          }
+        }
+      }
+    },
+    "The four free cells at the top left start empty.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die vier freien Zellen oben links sind zu Beginn leer."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las cuatro celdas libres de arriba a la izquierda empiezan vacías."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les quatre cellules libres en haut à gauche sont vides au départ."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As quatro células livres, no canto superior esquerdo, começam vazias."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As quatro células livres, no canto superior esquerdo, começam vazias."
+          }
+        }
+      }
+    },
+    "You can move a run in alternating colours together. The more empty free cells and columns you have, the longer the run can be.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst eine Folge in abwechselnden Farben gemeinsam bewegen. Je mehr leere freie Zellen und Spalten du hast, desto länger darf die Folge sein."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes mover juntas una secuencia de colores alternos. Cuantas más celdas libres y columnas vacías tengas, más larga puede ser la secuencia."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez déplacer ensemble une suite qui alterne rouge et noir. Plus vous avez de cellules libres et de colonnes vides, plus la suite peut être longue."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mover juntas uma sequência de cores alternadas. Quanto mais células livres e colunas vazias você tiver, maior pode ser a sequência."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pode mover em conjunto uma sequência de cores alternadas. Quantas mais células livres vazias e colunas vazias tiver, mais comprida pode ser a sequência."
+          }
+        }
+      }
+    },
+    "Clear all seven columns by moving every card onto the waste, below them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Räume alle sieben Spalten ab, indem du jede Karte auf den Abwurfstapel darunter legst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Despeja las siete columnas pasando todas las cartas al descarte, que está debajo de ellas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videz les sept colonnes en déplaçant chaque carte sur la défausse, située en dessous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpe as sete colunas movendo todas as cartas para o descarte, abaixo delas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esvazie as sete colunas movendo todas as cartas para o descarte, que fica por baixo delas."
+          }
+        }
+      }
+    },
+    "Seven columns of five cards, all face up, across the top.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sieben Spalten mit je fünf Karten, alle offen, oben nebeneinander."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siete columnas de cinco cartas, todas boca arriba, en la parte de arriba."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sept colonnes de cinq cartes, toutes face visible, en haut."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas de cinco cartas, todas viradas para cima, na parte de cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas de cinco cartas, todas viradas para cima, na parte superior."
+          }
+        }
+      }
+    },
+    "Below them, in the middle, are the stock, with the other 16 cards face down, and the waste, which starts with one card.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darunter in der Mitte liegen der Stapel mit den anderen 16 Karten verdeckt und der Abwurfstapel, der mit einer Karte beginnt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debajo, en el centro, están el mazo, con las otras 16 cartas boca abajo, y el descarte, que empieza con una carta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En dessous, au milieu, se trouvent la pioche, avec les 16 autres cartes face cachée, et la défausse, qui commence avec une carte."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abaixo delas, no meio, ficam o monte, com as outras 16 cartas viradas para baixo, e o descarte, que começa com uma carta."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por baixo, ao meio, ficam o baralho, com as outras 16 cartas viradas para baixo, e o descarte, que começa com uma carta."
+          }
+        }
+      }
+    },
+    "Tap the last card of a column to move it onto the waste.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf die letzte Karte einer Spalte, um sie auf den Abwurfstapel zu legen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca la última carta de una columna para pasarla al descarte."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez la dernière carte d’une colonne pour la déplacer sur la défausse."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na última carta de uma coluna para movê-la para o descarte."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na última carta de uma coluna para a mover para o descarte."
+          }
+        }
+      }
+    },
+    "Wrap King and Ace (in Settings): when on, a King and an Ace count as neighbours, so either can go on the other. Off by default.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "König und Ass verbinden (in den Einstellungen): Wenn aktiv, zählen ein König und ein Ass als Nachbarn, sodass jeder auf den anderen gelegt werden kann. Standardmäßig aus."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rey y As en círculo (en Ajustes): si está activado, un Rey y un As cuentan como vecinos, así que cualquiera de los dos puede ir sobre el otro. Desactivado por defecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roi et As consécutifs (dans Réglages) : si l’option est activée, un Roi et un As sont voisins, donc l’un peut aller sur l’autre. Désactivée par défaut."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rei e Ás em ciclo (em Ajustes): quando ativado, um Rei e um Ás contam como vizinhos, e qualquer um pode ir sobre o outro. Desativado por padrão."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rei e Ás em ciclo (em Definições): quando ativo, um Rei e um Ás contam como vizinhos, por isso qualquer um pode ir sobre o outro. Desativado por predefinição."
+          }
+        }
+      }
+    },
+    "Seven columns: the first has one card, the second two, and so on up to seven. Only the last card of each column is face up.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sieben Spalten: Die erste hat eine Karte, die zweite zwei und so weiter bis sieben. Nur die letzte Karte jeder Spalte ist offen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siete columnas: la primera tiene una carta, la segunda dos, y así hasta siete. Solo la última carta de cada columna está boca arriba."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sept colonnes : la première a une carte, la deuxième deux, et ainsi de suite jusqu’à sept. Seule la dernière carte de chaque colonne est face visible."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas: a primeira tem uma carta, a segunda duas, e assim por diante até sete. Só a última carta de cada coluna fica virada para cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas: a primeira tem uma carta, a segunda duas, e assim por diante até sete. Só a última carta de cada coluna está virada para cima."
+          }
+        }
+      }
+    },
+    "The other 24 cards wait face down in the stock at the top left. The waste is next to it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die anderen 24 Karten warten verdeckt im Stapel oben links. Der Abwurfstapel liegt daneben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las otras 24 cartas esperan boca abajo en el mazo de arriba a la izquierda. El descarte está a su lado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 24 autres cartes attendent face cachée dans la pioche en haut à gauche. La défausse est à côté."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 24 cartas esperam viradas para baixo no monte, no canto superior esquerdo. O descarte fica ao lado dele."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 24 cartas esperam viradas para baixo no baralho, no canto superior esquerdo. O descarte fica ao lado."
+          }
+        }
+      }
+    },
+    "You can move a face-up card together with all the cards below it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst eine offene Karte zusammen mit allen Karten darunter bewegen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes mover una carta boca arriba junto con todas las que tiene debajo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez déplacer une carte face visible avec toutes les cartes situées en dessous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mover uma carta virada para cima junto com todas as cartas abaixo dela."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pode mover uma carta virada para cima em conjunto com todas as cartas que estão abaixo dela."
+          }
+        }
+      }
+    },
+    "Tap the stock to turn cards onto the waste. When the stock is empty, tap it to turn the waste back over and go through again, as often as you like.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf den Stapel, um Karten auf den Abwurfstapel zu legen. Ist der Stapel leer, tippe darauf, um den Abwurfstapel umzudrehen und noch einmal durchzugehen, so oft du willst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca el mazo para pasar cartas al descarte. Cuando el mazo se vacía, tócalo para dar la vuelta al descarte y recorrerlo de nuevo, tantas veces como quieras."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez la pioche pour retourner des cartes sur la défausse. Quand la pioche est vide, touchez-la pour retourner la défausse et recommencer, autant de fois que vous voulez."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque no monte para virar cartas para o descarte. Quando o monte esvaziar, toque nele para virar o descarte de volta e percorrer de novo, quantas vezes quiser."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque no baralho para virar cartas para o descarte. Quando o baralho estiver vazio, toque nele para virar o descarte ao contrário e passar de novo, as vezes que quiser."
+          }
+        }
+      }
+    },
+    "Draw 1 or Draw 3 (in New): how many cards a tap on the stock turns over. Draw 3 is harder. Draw 1 is the default.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Karte ziehen oder 3 Karten ziehen (in Neu): wie viele Karten ein Tipp auf den Stapel umdreht. 3 Karten ziehen ist schwerer. 1 Karte ziehen ist der Standard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Robar 1 o Robar 3 (en Nueva): cuántas cartas se pasan al tocar el mazo. Robar 3 es más difícil. Robar 1 es la opción por defecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Piocher 1 ou Piocher 3 (dans Nouvelle) : combien de cartes un toucher sur la pioche retourne. Piocher 3 est plus difficile. Piocher 1 est le choix par défaut."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virar 1 ou Virar 3 (em Novo): quantas cartas um toque no monte vira. Virar 3 é mais difícil. Virar 1 é o padrão."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Virar 1 ou Virar 3 (em Novo): quantas cartas um toque no baralho vira. Virar 3 é mais difícil. Virar 1 é a predefinição."
+          }
+        }
+      }
+    },
+    "Clear the pyramid by removing cards in pairs that add up to 13. A King is worth 13, so it goes on its own.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Räume die Pyramide ab, indem du Kartenpaare entfernst, deren Werte zusammen 13 ergeben. Ein König zählt 13 und wird daher allein entfernt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Despeja la pirámide quitando cartas por parejas que sumen 13. Un Rey vale 13, así que se quita solo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videz la pyramide en retirant les cartes par paires dont la somme fait 13. Un Roi vaut 13, donc il part seul."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpe a pirâmide removendo cartas em pares que somem 13. Um Rei vale 13, então sai sozinho."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpe a pirâmide retirando cartas em pares que somem 13. Um Rei vale 13, por isso sai sozinho."
+          }
+        }
+      }
+    },
+    "Twenty-eight cards are dealt face up in a pyramid of seven rows. Each card is partly covered by two cards of the row below.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achtundzwanzig Karten liegen offen in einer Pyramide aus sieben Reihen. Jede Karte wird teilweise von zwei Karten der Reihe darunter überdeckt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veintiocho cartas se reparten boca arriba en una pirámide de siete filas. Cada carta está parcialmente tapada por dos cartas de la fila de abajo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vingt-huit cartes sont distribuées face visible en une pyramide de sept rangées. Chaque carte est en partie recouverte par deux cartes de la rangée du dessous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinte e oito cartas são distribuídas viradas para cima em uma pirâmide de sete fileiras. Cada carta é parcialmente coberta por duas cartas da fileira de baixo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinte e oito cartas são distribuídas viradas para cima numa pirâmide de sete fileiras. Cada carta está parcialmente tapada por duas cartas da fileira de baixo."
+          }
+        }
+      }
+    },
+    "The other 24 cards wait face down in the stock at the bottom left, next to the waste. Removed cards go to the pile at the bottom right.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die anderen 24 Karten warten verdeckt im Stapel unten links, neben dem Abwurfstapel. Entfernte Karten kommen auf den Stapel unten rechts."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las otras 24 cartas esperan boca abajo en el mazo de abajo a la izquierda, junto al descarte. Las cartas quitadas van al montón de abajo a la derecha."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 24 autres cartes attendent face cachée dans la pioche en bas à gauche, à côté de la défausse. Les cartes retirées vont dans la pile en bas à droite."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 24 cartas esperam viradas para baixo no monte, no canto inferior esquerdo, ao lado do descarte. As cartas removidas vão para a pilha no canto inferior direito."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 24 cartas esperam viradas para baixo no baralho, no canto inferior esquerdo, junto ao descarte. As cartas retiradas vão para a pilha no canto inferior direito."
+          }
+        }
+      }
+    },
+    "Tap two free cards that add up to 13 to remove them: a 6 and a 7, or a Jack and a 2. You can also drag one onto the other.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf zwei freie Karten, die zusammen 13 ergeben, um sie zu entfernen: eine 6 und eine 7 oder ein Bube und eine 2. Du kannst auch eine auf die andere ziehen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca dos cartas libres que sumen 13 para quitarlas: un 6 y un 7, o una Jota y un 2. También puedes arrastrar una sobre la otra."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez deux cartes libres dont la somme fait 13 pour les retirer : un 6 et un 7, ou un Valet et un 2. Vous pouvez aussi faire glisser l’une sur l’autre."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque em duas cartas livres que somem 13 para removê-las: um 6 e um 7, ou um Valete e um 2. Você também pode arrastar uma sobre a outra."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque em duas cartas livres que somem 13 para as retirar: um 6 e um 7, ou um Valete e um 2. Também pode arrastar uma sobre a outra."
+          }
+        }
+      }
+    },
+    "Tap a free King to remove it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf einen freien König, um ihn zu entfernen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca un Rey libre para quitarlo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez un Roi libre pour le retirer."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque em um Rei livre para removê-lo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque num Rei livre para o retirar."
+          }
+        }
+      }
+    },
+    "Tap the stock to turn a card onto the waste. The card on top of the waste can pair with a free card.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf den Stapel, um eine Karte auf den Abwurfstapel zu legen. Die oberste Karte des Abwurfstapels kann mit einer freien Karte ein Paar bilden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca el mazo para pasar una carta al descarte. La carta de arriba del descarte puede emparejarse con una carta libre."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez la pioche pour retourner une carte sur la défausse. La carte du dessus de la défausse peut former une paire avec une carte libre."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque no monte para virar uma carta para o descarte. A carta de cima do descarte pode formar par com uma carta livre."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque no baralho para virar uma carta para o descarte. A carta de cima do descarte pode fazer par com uma carta livre."
+          }
+        }
+      }
+    },
+    "Recycle the waste (in Settings): how many times you can turn the waste back over into a new stock once the stock is empty: Never, Once, Twice or Always. Twice is the default.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abwurfstapel wiederverwenden (in den Einstellungen): wie oft du den Abwurfstapel wieder zu einem neuen Stapel umdrehen kannst, sobald der Stapel leer ist: Nie, Einmal, Zweimal oder Immer. Zweimal ist der Standard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reciclar el descarte (en Ajustes): cuántas veces puedes dar la vuelta al descarte para formar un nuevo mazo cuando el mazo se vacía: Nunca, Una vez, Dos veces o Siempre. Dos veces es la opción por defecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recycler la défausse (dans Réglages) : combien de fois vous pouvez retourner la défausse pour former une nouvelle pioche une fois la pioche vide : Jamais, Une fois, Deux fois ou Toujours. Deux fois est le choix par défaut."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reciclar o descarte (em Ajustes): quantas vezes você pode virar o descarte de volta para formar um novo monte quando o monte esvaziar: Nunca, Uma vez, Duas vezes ou Sempre. Duas vezes é o padrão."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reciclar o descarte (em Definições): quantas vezes pode virar o descarte ao contrário para formar um novo baralho quando o baralho estiver vazio: Nunca, Uma vez, Duas vezes ou Sempre. Duas vezes é a predefinição."
+          }
+        }
+      }
+    },
+    "Build four complete runs, each from King down to Ace in one suit. Each finished run moves to a foundation at the top right by itself.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baue vier vollständige Folgen auf, jeweils vom König bis zum Ass in einer Farbe. Jede fertige Folge wandert von selbst auf einen Zielstapel oben rechts."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forma cuatro secuencias completas, cada una del Rey al As en un solo palo. Cada secuencia terminada pasa sola a una fundación de arriba a la derecha."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Construisez quatre suites complètes, chacune du Roi à l’As dans une seule couleur. Chaque suite terminée part toute seule vers une fondation en haut à droite."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forme quatro sequências completas, cada uma do Rei ao Ás em um só naipe. Cada sequência concluída vai sozinha para uma base no canto superior direito."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monte quatro sequências completas, cada uma do Rei ao Ás num só naipe. Cada sequência concluída vai sozinha para uma base no canto superior direito."
+          }
+        }
+      }
+    },
+    "Seven columns of seven cards. In the first four columns, the first three cards are face down. All the other cards are face up.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sieben Spalten mit je sieben Karten. In den ersten vier Spalten sind die ersten drei Karten verdeckt. Alle anderen Karten sind offen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siete columnas de siete cartas. En las cuatro primeras columnas, las tres primeras cartas están boca abajo. Todas las demás están boca arriba."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sept colonnes de sept cartes. Dans les quatre premières colonnes, les trois premières cartes sont face cachée. Toutes les autres cartes sont face visible."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas de sete cartas. Nas quatro primeiras colunas, as três primeiras cartas ficam viradas para baixo. Todas as outras ficam viradas para cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas de sete cartas. Nas primeiras quatro colunas, as três primeiras cartas estão viradas para baixo. Todas as outras cartas estão viradas para cima."
+          }
+        }
+      }
+    },
+    "The last three cards wait face down in the reserve at the top left.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die letzten drei Karten warten verdeckt in der Reserve oben links."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las últimas tres cartas esperan boca abajo en la reserva de arriba a la izquierda."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les trois dernières cartes attendent face cachée dans la réserve en haut à gauche."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As últimas três cartas esperam viradas para baixo na reserva, no canto superior esquerdo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As últimas três cartas esperam viradas para baixo na reserva, no canto superior esquerdo."
+          }
+        }
+      }
+    },
+    "Tap the reserve to deal its three cards face up, one onto each of the first three columns.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf die Reserve, um ihre drei Karten offen auszuteilen, je eine auf eine der ersten drei Spalten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca la reserva para repartir sus tres cartas boca arriba, una en cada una de las tres primeras columnas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez la réserve pour distribuer ses trois cartes face visible, une sur chacune des trois premières colonnes."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na reserva para distribuir suas três cartas viradas para cima, uma em cada uma das três primeiras colunas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na reserva para distribuir as suas três cartas viradas para cima, uma em cada uma das três primeiras colunas."
+          }
+        }
+      }
+    },
+    "Reserve": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reserve"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reserva"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réserve"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reserva"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reserva"
+          }
+        }
+      }
+    },
+    "Cards kept aside face down at the start, to be dealt later.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Karten, die zu Beginn verdeckt beiseitegelegt und später ausgeteilt werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartas apartadas boca abajo al empezar, para repartirlas más tarde."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des cartes mises de côté face cachée au départ, pour être distribuées plus tard."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartas guardadas de lado, viradas para baixo, no início, para serem distribuídas depois."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartas postas de lado, viradas para baixo, no início, para serem distribuídas mais tarde."
+          }
+        }
+      }
+    },
+    "Build eight complete runs, each from King down to Ace in one suit. Each finished run moves to a foundation at the top right by itself.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baue acht vollständige Folgen auf, jeweils vom König bis zum Ass in einer Farbe. Jede fertige Folge wandert von selbst auf einen Zielstapel oben rechts."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forma ocho secuencias completas, cada una del Rey al As en un solo palo. Cada secuencia terminada pasa sola a una fundación de arriba a la derecha."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Construisez huit suites complètes, chacune du Roi à l’As dans une seule couleur. Chaque suite terminée part toute seule vers une fondation en haut à droite."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forme oito sequências completas, cada uma do Rei ao Ás em um só naipe. Cada sequência concluída vai sozinha para uma base no canto superior direito."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monte oito sequências completas, cada uma do Rei ao Ás num só naipe. Cada sequência concluída vai sozinha para uma base no canto superior direito."
+          }
+        }
+      }
+    },
+    "Two decks, 104 cards, in ten columns: six cards in each of the first four, five in the others. Only the last card of each column is face up.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwei Kartensätze, 104 Karten, in zehn Spalten: sechs Karten in jeder der ersten vier, fünf in den anderen. Nur die letzte Karte jeder Spalte ist offen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dos barajas, 104 cartas, en diez columnas: seis cartas en cada una de las cuatro primeras y cinco en las demás. Solo la última carta de cada columna está boca arriba."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deux jeux, 104 cartes, en dix colonnes : six cartes dans chacune des quatre premières, cinq dans les autres. Seule la dernière carte de chaque colonne est face visible."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dois baralhos, 104 cartas, em dez colunas: seis cartas em cada uma das quatro primeiras e cinco nas outras. Só a última carta de cada coluna fica virada para cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dois baralhos, 104 cartas, em dez colunas: seis cartas em cada uma das primeiras quatro, cinco nas outras. Só a última carta de cada coluna está virada para cima."
+          }
+        }
+      }
+    },
+    "The other 50 cards wait face down in the stock at the top left.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die anderen 50 Karten warten verdeckt im Stapel oben links."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las otras 50 cartas esperan boca abajo en el mazo de arriba a la izquierda."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les 50 autres cartes attendent face cachée dans la pioche en haut à gauche."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 50 cartas esperam viradas para baixo no monte, no canto superior esquerdo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As outras 50 cartas esperam viradas para baixo no baralho, no canto superior esquerdo."
+          }
+        }
+      }
+    },
+    "You can move several cards together only if they form a run in one suit: the 8, 7 and 6 of spades.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst mehrere Karten nur gemeinsam bewegen, wenn sie eine Folge in einer Farbe bilden: die Pik 8, 7 und 6."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solo puedes mover varias cartas juntas si forman una secuencia de un mismo palo: el 8, el 7 y el 6 de picas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous ne pouvez déplacer plusieurs cartes ensemble que si elles forment une suite d’une seule couleur : le 8, le 7 et le 6 de pique."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você só pode mover várias cartas juntas se formarem uma sequência de um só naipe: o 8, o 7 e o 6 de espadas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só pode mover várias cartas em conjunto se formarem uma sequência de um só naipe: o 8, o 7 e o 6 de espadas."
+          }
+        }
+      }
+    },
+    "1 suit, 2 suits or 4 suits (in New): how many suits the cards come in. 1 suit is all spades, 2 suits are spades and hearts. More suits are harder. 1 suit is the default.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 Farbe, 2 Farben oder 4 Farben (in Neu): in wie vielen Farben die Karten vorkommen. 1 Farbe ist nur Pik, 2 Farben sind Pik und Herz. Mehr Farben sind schwerer. 1 Farbe ist der Standard."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 palo, 2 palos o 4 palos (en Nueva): cuántos palos tienen las cartas. 1 palo es todo picas, 2 palos son picas y corazones. Más palos es más difícil. 1 palo es la opción por defecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 couleur, 2 couleurs ou 4 couleurs (dans Nouvelle) : le nombre de couleurs du jeu. 1 couleur, ce sont tous des piques ; 2 couleurs, des piques et des cœurs. Plus il y a de couleurs, plus c’est difficile. 1 couleur est le choix par défaut."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 naipe, 2 naipes ou 4 naipes (em Novo): quantos naipes as cartas têm. 1 naipe é só espadas, 2 naipes são espadas e copas. Mais naipes é mais difícil. 1 naipe é o padrão."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 naipe, 2 naipes ou 4 naipes (em Novo): quantos naipes tem o jogo. 1 naipe são só espadas, 2 naipes são espadas e copas. Mais naipes é mais difícil. 1 naipe é a predefinição."
+          }
+        }
+      }
+    },
+    "The face-down pile of cards not yet in play. Tap it to deal a new row, one card onto every column.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der verdeckte Stapel mit Karten, die noch nicht im Spiel sind. Tippe darauf, um eine neue Reihe auszuteilen, eine Karte auf jede Spalte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El montón de cartas boca abajo que aún no están en juego. Tócalo para repartir una fila nueva, una carta en cada columna."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pile de cartes face cachée qui ne sont pas encore en jeu. Touchez-la pour distribuer une nouvelle rangée, une carte sur chaque colonne."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para baixo que ainda não entraram em jogo. Toque nela para distribuir uma nova fileira, uma carta em cada coluna."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pilha de cartas viradas para baixo que ainda não estão em jogo. Toque nela para distribuir uma nova fila, uma carta em cada coluna."
+          }
+        }
+      }
+    },
+    "Clear all three peaks by moving every card onto the waste, below them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Räume alle drei Gipfel ab, indem du jede Karte auf den Abwurfstapel darunter legst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Despeja los tres picos pasando todas las cartas al descarte, que está debajo de ellos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videz les trois sommets en déplaçant chaque carte sur la défausse, située en dessous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpe os três picos movendo todas as cartas para o descarte, abaixo deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esvazie os três picos movendo todas as cartas para o descarte, que fica por baixo deles."
+          }
+        }
+      }
+    },
+    "Twenty-eight cards form three overlapping peaks across the top. Only the bottom row starts face up.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achtundzwanzig Karten bilden oben drei sich überlappende Gipfel. Nur die unterste Reihe beginnt offen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veintiocho cartas forman tres picos que se solapan en la parte de arriba. Solo la fila de abajo empieza boca arriba."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vingt-huit cartes forment trois sommets qui se chevauchent, en haut. Seule la rangée du bas est face visible au départ."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinte e oito cartas formam três picos sobrepostos na parte de cima. Só a fileira de baixo começa virada para cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinte e oito cartas formam três picos que se sobrepõem, na parte superior. Só a fila de baixo começa virada para cima."
+          }
+        }
+      }
+    },
+    "Below them, in the middle, are the stock, with the other 23 cards face down, and the waste, which starts with one card.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darunter in der Mitte liegen der Stapel mit den anderen 23 Karten verdeckt und der Abwurfstapel, der mit einer Karte beginnt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debajo, en el centro, están el mazo, con las otras 23 cartas boca abajo, y el descarte, que empieza con una carta."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En dessous, au milieu, se trouvent la pioche, avec les 23 autres cartes face cachée, et la défausse, qui commence avec une carte."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abaixo deles, no meio, ficam o monte, com as outras 23 cartas viradas para baixo, e o descarte, que começa com uma carta."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por baixo, ao meio, ficam o baralho, com as outras 23 cartas viradas para baixo, e o descarte, que começa com uma carta."
+          }
+        }
+      }
+    },
+    "Tap a free card to move it onto the waste.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf eine freie Karte, um sie auf den Abwurfstapel zu legen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca una carta libre para pasarla al descarte."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez une carte libre pour la déplacer sur la défausse."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque em uma carta livre para movê-la para o descarte."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque numa carta livre para a mover para o descarte."
+          }
+        }
+      }
+    },
+    "A face-down card turns face up by itself once no card overlaps it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine verdeckte Karte wird von selbst aufgedeckt, sobald keine Karte sie mehr überdeckt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Una carta boca abajo se gira boca arriba sola cuando ninguna carta la tapa."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une carte face cachée se retourne toute seule dès qu’aucune carte ne la recouvre."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta virada para baixo é virada para cima automaticamente quando nenhuma carta a cobre."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma carta virada para baixo vira-se para cima automaticamente quando nenhuma carta a cobre."
+          }
+        }
+      }
+    },
+    "Wrap King and Ace (in Settings): when on, a King and an Ace count as neighbours, so either can go on the other. On by default.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "König und Ass verbinden (in den Einstellungen): Wenn aktiv, zählen ein König und ein Ass als Nachbarn, sodass jeder auf den anderen gelegt werden kann. Standardmäßig an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rey y As en círculo (en Ajustes): si está activado, un Rey y un As cuentan como vecinos, así que cualquiera de los dos puede ir sobre el otro. Activado por defecto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roi et As consécutifs (dans Réglages) : si l’option est activée, un Roi et un As sont voisins, donc l’un peut aller sur l’autre. Activée par défaut."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rei e Ás em ciclo (em Ajustes): quando ativado, um Rei e um Ás contam como vizinhos, e qualquer um pode ir sobre o outro. Ativado por padrão."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rei e Ás em ciclo (em Definições): quando ativo, um Rei e um Ás contam como vizinhos, por isso qualquer um pode ir sobre o outro. Ativado por predefinição."
+          }
+        }
+      }
+    },
+    "Seven columns hold all 52 cards. There is no stock.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sieben Spalten enthalten alle 52 Karten. Es gibt keinen Stapel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Siete columnas contienen las 52 cartas. No hay mazo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sept colonnes contiennent les 52 cartes. Il n’y a pas de pioche."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas reúnem as 52 cartas. Não há monte."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sete colunas contêm as 52 cartas. Não há baralho."
+          }
+        }
+      }
+    },
+    "The first column has one card, face up. The others have one to six face-down cards, then five face-up cards below them.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die erste Spalte hat eine offene Karte. Die anderen haben ein bis sechs verdeckte Karten, darunter fünf offene Karten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La primera columna tiene una carta, boca arriba. Las demás tienen de una a seis cartas boca abajo, y luego cinco cartas boca arriba debajo de ellas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La première colonne a une carte, face visible. Les autres ont de une à six cartes face cachée, puis cinq cartes face visible en dessous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A primeira coluna tem uma carta, virada para cima. As outras têm de uma a seis cartas viradas para baixo e, depois delas, cinco cartas viradas para cima."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A primeira coluna tem uma carta, virada para cima. As outras têm de uma a seis cartas viradas para baixo, e depois cinco cartas viradas para cima por baixo delas."
           }
         }
       }

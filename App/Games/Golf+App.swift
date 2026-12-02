@@ -6,15 +6,21 @@ extension Golf: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Clear all seven columns by moving every card to the waste.",
-            rules: [
-                "Seven columns of five cards are dealt face up. One card starts the waste and the rest form the stock.",
-                "Only the top card of a column can be played.",
-                "Move a top card to the waste when it is one rank higher or lower than the waste’s top card. Suit does not matter.",
-                "When nothing fits, turn a card from the stock onto the waste.",
-                "The stock goes through once, with no redeal. You are stuck when no card fits and the stock is empty.",
-                "Wrap King and Ace is off by default. Turn it on to let a King and an Ace count as neighbours.",
-            ]
+            goal: "Clear all seven columns by moving every card onto the waste, below them.",
+            layout: [
+                "Seven columns of five cards, all face up, across the top.",
+                "Below them, in the middle, are the stock, with the other 16 cards face down, and the waste, which starts with one card.",
+            ],
+            moves: [
+                "Tap the last card of a column to move it onto the waste.",
+                HowToPlay.fitsOnWaste,
+                HowToPlay.drawWhenStuck,
+                HowToPlay.stockOnce,
+            ],
+            options: [
+                "Wrap King and Ace (in Settings): when on, a King and an Ace count as neighbours, so either can go on the other. Off by default.",
+            ],
+            words: [.column, .stock, .clearingWaste, .rank]
         )
     }
 

@@ -35,9 +35,17 @@ struct HowToPlayView: View {
                 Section("Goal") {
                     Text(howToPlay.goal)
                 }
-                Section("How to play") {
-                    ForEach(Array(howToPlay.rules.enumerated()), id: \.offset) { _, rule in
-                        Text(rule)
+                lines("Setup", howToPlay.layout)
+                lines("Moves", howToPlay.moves)
+                if !howToPlay.options.isEmpty {
+                    lines("Options", howToPlay.options)
+                }
+                Section("Words") {
+                    ForEach(Array(howToPlay.words.enumerated()), id: \.offset) { _, word in
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(word.term).font(.headline)
+                            Text(word.meaning).foregroundStyle(.secondary)
+                        }
                     }
                 }
             }
@@ -47,6 +55,14 @@ struct HowToPlayView: View {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") { dismiss() }.accessibilityIdentifier("done")
                 }
+            }
+        }
+    }
+
+    private func lines(_ title: LocalizedStringKey, _ lines: [LocalizedStringResource]) -> some View {
+        Section(title) {
+            ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
+                Text(line)
             }
         }
     }

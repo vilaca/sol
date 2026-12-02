@@ -6,15 +6,20 @@ extension FreeCell: PlayableGame {
 
     static var howToPlay: HowToPlay {
         HowToPlay(
-            goal: "Move all 52 cards to the four foundations, building each up from Ace to King in one suit.",
-            rules: [
-                "All cards are dealt face up into eight columns.",
-                "Build columns down in alternating colours, for example a red 6 on a black 7.",
-                "The four free cells each hold one card. Park a card there to get it out of the way, and take it back whenever it fits.",
-                "You can move several cards at once if they form a run down in alternating colours. The longer run you can move, the more free cells and empty columns you have.",
-                "Any card or run can go into an empty column.",
-                "Foundations start with an Ace. Add the next card up in the same suit, one card at a time. A card on a foundation stays there.",
-            ]
+            goal: HowToPlay.goalFoundationsTopRight,
+            layout: [
+                "All 52 cards are dealt face up into eight columns: four of seven cards and four of six.",
+                "The four free cells at the top left start empty.",
+            ],
+            moves: [
+                HowToPlay.dragOrTap,
+                HowToPlay.alternatingColours,
+                HowToPlay.parkInFreeCell,
+                "You can move a run in alternating colours together. The more empty free cells and columns you have, the longer the run can be.",
+                HowToPlay.anyCardOrRun,
+                HowToPlay.aceToKing,
+            ],
+            words: [.column, .freeCell, .run, .foundation, .rank]
         )
     }
 
