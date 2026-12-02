@@ -6443,40 +6443,6 @@
         }
       }
     },
-    "You can move a run in one suit together. The more empty free cells and columns you have, the longer the run can be.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Du kannst eine Folge in einer Farbe gemeinsam bewegen. Je mehr leere freie Zellen und Spalten du hast, desto länger darf die Folge sein."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Puedes mover juntas una secuencia de un mismo palo. Cuantas más celdas libres y columnas vacías tengas, más larga puede ser la secuencia."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vous pouvez déplacer ensemble une suite d’une seule couleur. Plus vous avez de cellules libres et de colonnes vides, plus la suite peut être longue."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Você pode mover juntas uma sequência de um só naipe. Quanto mais células livres e colunas vazias você tiver, maior pode ser a sequência."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pode mover em conjunto uma sequência de um só naipe. Quantas mais células livres vazias e colunas vazias tiver, mais comprida pode ser a sequência."
-          }
-        }
-      }
-    },
     "By default, only a King, or a run that starts with a King, can go into an empty column.": {
       "localizations": {
         "de": {
@@ -7157,40 +7123,6 @@
         }
       }
     },
-    "Twenty-eight cards are dealt face up in a pyramid of seven rows. Each card is partly covered by two cards of the row below.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Achtundzwanzig Karten liegen offen in einer Pyramide aus sieben Reihen. Jede Karte wird teilweise von zwei Karten der Reihe darunter überdeckt."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Veintiocho cartas se reparten boca arriba en una pirámide de siete filas. Cada carta está parcialmente tapada por dos cartas de la fila de abajo."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vingt-huit cartes sont distribuées face visible en une pyramide de sept rangées. Chaque carte est en partie recouverte par deux cartes de la rangée du dessous."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vinte e oito cartas são distribuídas viradas para cima em uma pirâmide de sete fileiras. Cada carta é parcialmente coberta por duas cartas da fileira de baixo."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vinte e oito cartas são distribuídas viradas para cima numa pirâmide de sete fileiras. Cada carta está parcialmente tapada por duas cartas da fileira de baixo."
-          }
-        }
-      }
-    },
     "The other 24 cards wait face down in the stock at the bottom left, next to the waste. Removed cards go to the pile at the bottom right.": {
       "localizations": {
         "de": {
@@ -7459,40 +7391,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "As últimas três cartas esperam viradas para baixo na reserva, no canto superior esquerdo."
-          }
-        }
-      }
-    },
-    "Tap the reserve to deal its three cards face up, one onto each of the first three columns.": {
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tippe auf die Reserve, um ihre drei Karten offen auszuteilen, je eine auf eine der ersten drei Spalten."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toca la reserva para repartir sus tres cartas boca arriba, una en cada una de las tres primeras columnas."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Touchez la réserve pour distribuer ses trois cartes face visible, une sur chacune des trois premières colonnes."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque na reserva para distribuir suas três cartas viradas para cima, uma em cada uma das três primeiras colunas."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Toque na reserva para distribuir as suas três cartas viradas para cima, uma em cada uma das três primeiras colunas."
           }
         }
       }
@@ -8037,6 +7935,142 @@
           "stringUnit": {
             "state": "translated",
             "value": "A primeira coluna tem uma carta, virada para cima. As outras têm de uma a seis cartas viradas para baixo, e depois cinco cartas viradas para cima por baixo delas."
+          }
+        }
+      }
+    },
+    "You can move a run in one suit together. It can have one more card than you have empty free cells. With Any card, empty columns let it be longer still.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du kannst eine Folge in einer Farbe gemeinsam bewegen. Sie darf eine Karte mehr haben, als du leere freie Zellen hast. Mit „Jede Karte“ machen leere Spalten sie noch länger."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puedes mover juntas una secuencia de un mismo palo. Puede tener una carta más que celdas libres vacías tengas. Con «Cualquier carta», las columnas vacías la hacen aún más larga."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez déplacer ensemble une suite d’une seule couleur. Elle peut avoir une carte de plus que vous n’avez de cellules libres. Avec « N’importe quelle carte », les colonnes vides l’allongent encore."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você pode mover juntas uma sequência de um só naipe. Ela pode ter uma carta a mais do que você tem de células livres. Com “Qualquer carta”, as colunas vazias deixam a sequência ainda maior."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pode mover em conjunto uma sequência de um só naipe. Ela pode ter mais uma carta do que as células livres vazias que tiver. Com “Qualquer carta”, as colunas vazias permitem uma sequência ainda mais comprida."
+          }
+        }
+      }
+    },
+    "Twenty-eight cards are dealt face up in a pyramid of seven rows. Each card above the bottom row is partly covered by two cards of the row below.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achtundzwanzig Karten liegen offen in einer Pyramide aus sieben Reihen. Jede Karte oberhalb der untersten Reihe wird teilweise von zwei Karten der Reihe darunter überdeckt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veintiocho cartas se reparten boca arriba en una pirámide de siete filas. Cada carta por encima de la fila inferior está parcialmente tapada por dos cartas de la fila de abajo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vingt-huit cartes sont distribuées face visible en une pyramide de sept rangées. Chaque carte située au-dessus de la rangée du bas est en partie recouverte par deux cartes de la rangée du dessous."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinte e oito cartas são distribuídas viradas para cima em uma pirâmide de sete fileiras. Cada carta acima da fileira de baixo é parcialmente coberta por duas cartas da fileira de baixo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vinte e oito cartas são distribuídas viradas para cima numa pirâmide de sete fileiras. Cada carta acima da fila de baixo está parcialmente tapada por duas cartas da fila de baixo."
+          }
+        }
+      }
+    },
+    "Any card, or any run in one suit, can go into an empty column.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jede Karte und jede Folge in einer Farbe darf in eine leere Spalte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cualquier carta, o cualquier secuencia de un mismo palo, puede ir a una columna vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "N’importe quelle carte, ou n’importe quelle suite d’une seule couleur, peut être placée dans une colonne vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qualquer carta, ou qualquer sequência de um só naipe, pode ir para uma coluna vazia."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qualquer carta, ou qualquer sequência de um só naipe, pode ir para uma coluna vazia."
+          }
+        }
+      }
+    },
+    "Tap the reserve to deal its three cards face up, one onto each of the first three columns, even an empty one.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippe auf die Reserve, um ihre drei Karten offen auszuteilen, je eine auf eine der ersten drei Spalten, auch auf eine leere."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toca la reserva para repartir sus tres cartas boca arriba, una en cada una de las tres primeras columnas, aunque esté vacía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez la réserve pour distribuer ses trois cartes face visible, une sur chacune des trois premières colonnes, même vide."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na reserva para distribuir suas três cartas viradas para cima, uma em cada uma das três primeiras colunas, mesmo vazia."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na reserva para distribuir as suas três cartas viradas para cima, uma em cada uma das três primeiras colunas, mesmo vazia."
           }
         }
       }

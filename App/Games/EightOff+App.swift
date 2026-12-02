@@ -15,7 +15,7 @@ extension EightOff: PlayableGame {
                 HowToPlay.dragOrTap,
                 HowToPlay.sameSuit,
                 HowToPlay.parkInFreeCell,
-                "You can move a run in one suit together. The more empty free cells and columns you have, the longer the run can be.",
+                "You can move a run in one suit together. It can have one more card than you have empty free cells. With Any card, empty columns let it be longer still.",
                 "By default, only a King, or a run that starts with a King, can go into an empty column.",
                 HowToPlay.aceToKing,
             ],

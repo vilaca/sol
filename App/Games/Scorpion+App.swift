@@ -16,7 +16,7 @@ extension Scorpion: PlayableGame {
                 HowToPlay.sameSuit,
                 HowToPlay.withCardsBelow,
                 HowToPlay.kingsOnly,
-                "Tap the reserve to deal its three cards face up, one onto each of the first three columns.",
+                "Tap the reserve to deal its three cards face up, one onto each of the first three columns, even an empty one.",
                 HowToPlay.turnsFaceUp,
             ],
             words: [

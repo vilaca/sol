@@ -15,7 +15,7 @@ extension Spider: PlayableGame {
                 HowToPlay.dragOrTap,
                 HowToPlay.anySuit,
                 "You can move several cards together only if they form a run in one suit: the 8, 7 and 6 of spades.",
-                HowToPlay.anyCardOrRun,
+                "Any card, or any run in one suit, can go into an empty column.",
                 "Tap the stock to deal one card face up onto every column. You cannot deal while a column is empty.",
                 HowToPlay.turnsFaceUp,
             ],

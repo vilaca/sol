@@ -8,7 +8,7 @@ extension Pyramid: PlayableGame {
         HowToPlay(
             goal: "Clear the pyramid by removing cards in pairs that add up to 13. A King is worth 13, so it goes on its own.",
             layout: [
-                "Twenty-eight cards are dealt face up in a pyramid of seven rows. Each card is partly covered by two cards of the row below.",
+                "Twenty-eight cards are dealt face up in a pyramid of seven rows. Each card above the bottom row is partly covered by two cards of the row below.",
                 "The other 24 cards wait face down in the stock at the bottom left, next to the waste. Removed cards go to the pile at the bottom right.",
             ],
             moves: [
