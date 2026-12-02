@@ -21,6 +21,10 @@ public protocol QuickHinting: SolitaireGame {
     /// What trying one move costs the search, against its budget (`lookaheadBudget`), for a game whose
     /// `canMove` is slower than most. Default: 1.
     static var costOfTryingAMove: Int { get }
+
+    /// How good the position looks to the long search behind `deepSuggestion`: higher is better. Games score
+    /// what they know makes a win closer (see `Planner.swift` for the default, which counts only `Progress`).
+    var positionScore: Int { get }
 }
 
 extension QuickHinting {
