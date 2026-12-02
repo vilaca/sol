@@ -165,16 +165,19 @@ public struct EightOff: SolitaireGame {
 
 // MARK: - Hint
 
-extension EightOff {
-    public var hint: Hint? {
+extension EightOff: QuickHinting {
+    /// `canMove` counts the free cells and empty columns each time.
+    public static let costOfTryingAMove = 4
+
+    public var quickHint: Hint? {
         usefulMoves.first.map(Hint.move)
     }
 
     /// Moves that make progress, best first: foundation moves, then moves that free a card the foundations
     /// need or empty a column, then moves into free cells, then moves that tidy up. A run that already sits
-    /// on the card it continues stays put, so with no useful move left the game is stuck. A free-cell card
-    /// goes onto a column that buries a needed card only when every cell is full: with a cell to spare, the
-    /// hint would take it straight back.
+    /// on the card it continues stays put. A free-cell card goes onto a column that buries a needed card only
+    /// when every cell is full: with a cell to spare, the hint would take it straight back. (When a move left out
+    /// is the only way on, `hint` finds it by searching: see `QuickHinting`.)
     public var usefulMoves: [Move] {
         var moves: [Move] = []
         func add(_ source: Pile, _ index: Int, to destination: Pile) {

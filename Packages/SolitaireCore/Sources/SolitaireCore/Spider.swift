@@ -163,12 +163,12 @@ public struct Spider: SolitaireGame {
 
 // MARK: - Hint
 
-extension Spider {
+extension Spider: QuickHinting {
     /// The best move; `.draw` when only the stock can help; `nil` when nothing helps.
     ///
     /// With a column empty, dealing is blocked, so the hint is to fill it (with a card that isn't the column's
     /// only one). That is the only time a hint puts a card into an empty column without uncovering something.
-    public var hint: Hint? {
+    public var quickHint: Hint? {
         if let move = usefulMoves.first { return .move(move) }
         if stock.isEmpty { return nil }
         if canDeal { return .draw }

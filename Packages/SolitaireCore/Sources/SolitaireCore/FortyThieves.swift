@@ -135,10 +135,10 @@ public struct FortyThieves: SolitaireGame {
 
 // MARK: - Hint
 
-extension FortyThieves {
+extension FortyThieves: QuickHinting {
     /// The best move; `.draw` when only the stock can help; with the stock empty, the waste card onto an empty
     /// column as a last resort; `nil` when nothing helps.
-    public var hint: Hint? {
+    public var quickHint: Hint? {
         if let move = usefulMoves.first { return .move(move) }
         if !stock.isEmpty { return .draw }
         let columns = (0..<Self.tableauCount).map(Pile.tableau)

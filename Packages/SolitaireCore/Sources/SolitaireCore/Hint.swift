@@ -5,9 +5,12 @@ public enum Hint: Hashable, Sendable {
     case draw
 }
 
-extension Klondike {
-    /// The most useful move; `.draw` when only the stock can help; `nil` when nothing helps and the game is stuck.
-    public var hint: Hint? {
+extension Klondike: QuickHinting {
+    /// A card on a foundation can come back down onto a column.
+    public static let foundationCardsComeBack = true
+
+    /// The most useful move; `.draw` when only the stock can help; `nil` when neither helps.
+    public var quickHint: Hint? {
         if let move = usefulMoves.first { return .move(move) }
         return stockCanHelp ? .draw : nil
     }

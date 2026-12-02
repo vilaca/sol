@@ -171,15 +171,18 @@ public struct FreeCell: SolitaireGame {
 
 // MARK: - Hint
 
-extension FreeCell {
-    public var hint: Hint? {
+extension FreeCell: QuickHinting {
+    /// `canMove` counts the free cells and empty columns each time.
+    public static let costOfTryingAMove = 3
+
+    public var quickHint: Hint? {
         usefulMoves.first.map(Hint.move)
     }
 
     /// Moves that make progress, best first: foundation moves, then moves that free a card the foundations
     /// need or empty a column, then moves into free cells, then moves that tidy up. Splitting a run to move
     /// part of it onto a card like the one it sits on is left out: it is legal, but it never gets the game
-    /// closer to a win. So with no useful move left, the game is stuck.
+    /// closer to a win, though now and then it is the only way on: `hint` searches for those (`QuickHinting`).
     public var usefulMoves: [Move] {
         var moves: [Move] = []
         func add(_ source: Pile, _ index: Int, to destination: Pile) {

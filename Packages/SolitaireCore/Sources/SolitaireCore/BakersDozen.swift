@@ -118,8 +118,8 @@ public struct BakersDozen: SolitaireGame {
 
 // MARK: - Hint
 
-extension BakersDozen {
-    public var hint: Hint? {
+extension BakersDozen: QuickHinting {
+    public var quickHint: Hint? {
         usefulMoves.first.map(Hint.move)
     }
 

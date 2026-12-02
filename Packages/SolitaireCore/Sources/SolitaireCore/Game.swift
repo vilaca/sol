@@ -113,8 +113,10 @@ public protocol SolitaireGame: Codable, Equatable, Sendable {
     mutating func draw() -> Bool
 
     /// The most useful move, `.draw` when only the stock can help, or `nil` when nothing helps.
+    /// A game whose hint is a rule of thumb that leaves legal moves out gets this from `QuickHinting`.
     var hint: Hint? { get }
-    /// The game can't be won from here, so the app offers to undo or deal again. Default: no hint.
+    /// The game can't be won from here, so the app offers to undo or deal again. Default: no hint, which is right
+    /// only when the hint considers every move that could help; `QuickHinting` searches instead.
     var isStuck: Bool { get }
 }
 

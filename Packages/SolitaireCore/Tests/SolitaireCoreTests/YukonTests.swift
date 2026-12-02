@@ -183,7 +183,8 @@ private func suit(_ suit: Suit, upTo rank: Int) -> [Card] {
         for seed in UInt64(0)..<20 {
             var game = Yukon(seed: seed)
             var steps = 0
-            while case .move(let move)? = game.hint, !game.isWon, steps < 500 {
+            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+            while case .move(let move)? = game.hint, !game.isWon, !game.hintIsAGuess, steps < 500 {
                 let applied = game.apply(move)
                 #expect(applied)
                 steps += 1

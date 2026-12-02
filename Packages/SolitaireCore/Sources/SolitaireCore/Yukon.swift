@@ -130,16 +130,19 @@ public struct Yukon: SolitaireGame {
 
 // MARK: - Hint
 
-extension Yukon {
-    public var hint: Hint? {
+extension Yukon: QuickHinting {
+    /// A card on a foundation can come back down onto a column.
+    public static let foundationCardsComeBack = true
+
+    public var quickHint: Hint? {
         usefulMoves.first.map(Hint.move)
     }
 
     /// Moves that make progress, best first: a card onto a foundation (lowest first); a move that turns up a
     /// face-down card (the column with most hidden cards first); the cards over a card the foundations need;
     /// a whole column onto another, which empties it; anything else that joins cards. A move that only splits
-    /// a card from the card it already sits on is left out, so the hint never shuffles back and forth, and with
-    /// no useful move left the game is stuck.
+    /// a card from the card it already sits on is left out, so the hint never shuffles back and forth. (Taking a
+    /// card back off a foundation is left out too; when that is the only way on, `hint` finds it by searching.)
     public var usefulMoves: [Move] {
         var moves: [Move] = []
         func add(_ source: Pile, _ index: Int, to destination: Pile) {

@@ -86,7 +86,7 @@ public struct Golf: SolitaireGame {
     }
     @discardableResult
     public mutating func draw() -> Bool { … moveCount += 1 … }  // only if the game has a stock
-    public var hint: Hint? { … }
+    public var hint: Hint? { … }   // or `quickHint`, with `QuickHinting` (see Rules notes)
 }
 ```
 
@@ -99,7 +99,7 @@ Requirements with a default in `Game.swift` (override only when the rule differs
 | `bestDestination(from:at:)` | foundation, then a non-empty column, then a free cell, then an empty column (not for a card already at the bottom of a column) |
 | `nextAutoMove()` | the lowest-rank top card (any pile but stock and foundations) that has a foundation |
 | `draw()` | does nothing (`false`) |
-| `isStuck` | `!isWon && hint == nil` |
+| `isStuck` | `!isWon && hint == nil`; with `QuickHinting`, a search over every legal move (see Rules notes) |
 | `canApply`, `apply`, `pileByCard`, `isEqual(to:)`, `decodeSaved(from:)` | done; don't reimplement |
 
 Rules notes:
@@ -117,9 +117,14 @@ Rules notes:
 - **Free cells and runs**: reuse `FreeCell.maxMovableRun(freeCells:emptyColumns:)` and `FreeCell.isRun(_:)`
   (alternating colours) or write the same-suit check next to it.
 - **Hint**: a list of useful moves, best first, like `FreeCell.usefulMoves` or `Klondike.usefulMoves`
-  (`Hint.swift`). Leave out moves that only shuffle cards back and forth, or the hint loops and the game is
-  never "stuck". Return `.draw` when only the stock can help (`Klondike.stockCanHelp` shows how).
-- **Stuck**: override `isStuck` only when "no hint" isn't the same as "can't win from here".
+  (`Hint.swift`). Leave out moves that only shuffle cards back and forth, or the hint loops. Return `.draw`
+  when only the stock can help (`Klondike.stockCanHelp` shows how).
+- **Stuck**: a hint that leaves legal moves out (most do) can have nothing to say while the game can still be
+  won, so don't let "no hint" mean stuck. Conform to `QuickHinting` (`Lookahead.swift`) and name your hint
+  `quickHint`: `hint` and `isStuck` then search every legal move when the quick hint gets nowhere, and the game
+  is stuck only when nothing reachable makes progress. Set `foundationCardsComeBack` if cards can come back off
+  the foundations, and `columnsAreInterchangeable` to `false` if it matters which column holds what. Override
+  `isStuck` yourself only for a game whose own check is exact (Golf, TriPeaks, Pyramid).
 
 ## 2. Core tests
 
@@ -128,7 +133,8 @@ Rules notes:
 - deal: pile counts, face up/down, 52 (or 104) distinct `id`s, same seed same deal;
 - legal and illegal moves, including an illegal move changing nothing and a bad pile index not trapping;
 - win (and `canAutoComplete` / `nextAutoMove` if the game finishes itself);
-- hint priorities, one test each; a stuck position (`hint == nil`, `isStuck`); `freshDealsHaveMoves` over 50 seeds;
+- hint priorities, one test each; a stuck position (`hint == nil`, `isStuck`), and one the quick hint gives up on
+  that can still be won (`LookaheadTests.swift`); `freshDealsHaveMoves` over 50 seeds;
 - each rule option: one test showing the rule changes with it;
 - Codable round trip with `decodeSaved(from:)`, using a large seed (`.max`).
 

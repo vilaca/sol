@@ -191,14 +191,17 @@ private func eightOff(
         #expect(allFull.hint == .move(Move(from: .cell(3), index: 0, to: .tableau(0))))
         cells[7] = []
         let oneSpare = eightOff(cells: cells, columns: columns)
-        #expect(oneSpare.hint == nil, "a spare cell would only take the 4 back")
+        #expect(oneSpare.quickHint == nil, "a spare cell would only take the 4 back")
+        // The search finds what the quick hint leaves out: the 5 into the spare cell frees the ace.
+        #expect(oneSpare.hint == .move(Move(from: .tableau(0), index: 1, to: .cell(7))))
     }
 
     @Test func followingTheHintNeverRunsInCircles() {
         for seed in UInt64(0)..<30 {
             var game = EightOff(seed: seed)
             var steps = 0
-            while let hint = game.hint, case .move(let move) = hint, steps < 600 {
+            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+            while let hint = game.hint, case .move(let move) = hint, !game.hintIsAGuess, steps < 600 {
                 game.apply(move)
                 steps += 1
             }

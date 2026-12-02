@@ -215,7 +215,8 @@ private func fullSuit(_ suit: Suit, upTo top: Int = 13) -> [Card] { (1...top).ma
         for seed in UInt64(0)..<30 {
             var game = FortyThieves(seed: seed)
             var steps = 0
-            while let hint = game.hint, !game.isWon, steps < 1500 {
+            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+            while let hint = game.hint, !game.isWon, !game.hintIsAGuess, steps < 1500 {
                 switch hint {
                 case .move(let move):
                     let applied = game.apply(move)

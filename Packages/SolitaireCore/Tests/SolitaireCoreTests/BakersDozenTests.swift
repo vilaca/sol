@@ -146,7 +146,8 @@ private func bakers(foundations: [[Card]] = [[], [], [], []], columns: [[Card]])
         for seed in UInt64(0)..<30 {
             var game = BakersDozen(seed: seed)
             var steps = 0
-            while let hint = game.hint, case .move(let move) = hint, steps < 400 {
+            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+            while let hint = game.hint, case .move(let move) = hint, !game.hintIsAGuess, steps < 400 {
                 game.apply(move)
                 steps += 1
             }

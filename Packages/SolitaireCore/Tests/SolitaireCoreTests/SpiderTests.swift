@@ -317,7 +317,8 @@ private func row(_ rank: Int = 2) -> [Card] { Array(repeating: down(.hearts, ran
             for seed in UInt64(0)..<20 {
                 var game = Spider(seed: seed, options: options)
                 var steps = 0
-                while let hint = game.hint, !game.isWon, steps < 1500 {
+                // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+                while let hint = game.hint, !game.isWon, !game.hintIsAGuess, steps < 1500 {
                     switch hint {
                     case .move(let move):
                         let applied = game.apply(move)
@@ -338,7 +339,8 @@ private func row(_ rank: Int = 2) -> [Card] { Array(repeating: down(.hearts, ran
         for seed in UInt64(0)..<20 {
             var game = Spider(seed: seed)
             var steps = 0
-            while let hint = game.hint, !game.isWon, steps < 1500 {
+            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+            while let hint = game.hint, !game.isWon, !game.hintIsAGuess, steps < 1500 {
                 switch hint {
                 case .move(let move): game.apply(move)
                 case .draw: game.draw()

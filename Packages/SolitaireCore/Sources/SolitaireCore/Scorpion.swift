@@ -130,9 +130,12 @@ public struct Scorpion: SolitaireGame {
 
 // MARK: - Hint
 
-extension Scorpion {
+extension Scorpion: QuickHinting {
+    /// The reserve is dealt onto the first three columns only.
+    public var columnsAreInterchangeable: Bool { stock.isEmpty }
+
     /// The best move; `.draw` when only the reserve can help; `nil` when nothing helps.
-    public var hint: Hint? {
+    public var quickHint: Hint? {
         usefulMoves.first.map(Hint.move) ?? (stock.isEmpty ? nil : .draw)
     }
 

@@ -207,7 +207,8 @@ private func fullSuit(_ suit: Suit) -> [Card] { (1...13).map { up(suit, $0) } }
         for seed in UInt64(0)..<20 {
             var game = Scorpion(seed: seed)
             var steps = 0
-            while let hint = game.hint, !game.isWon, steps < 500 {
+            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
+            while let hint = game.hint, !game.isWon, !game.hintIsAGuess, steps < 500 {
                 switch hint {
                 case .move(let move):
                     let applied = game.apply(move)
