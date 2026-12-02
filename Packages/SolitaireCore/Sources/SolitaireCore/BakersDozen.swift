@@ -173,3 +173,35 @@ extension BakersDozen: QuickHinting {
         return moves
     }
 }
+
+// MARK: - Position score
+
+extension BakersDozen {
+    /// Cards on the foundations count most. Against that: cards sitting on a lower card they will have to be moved
+    /// off, and cards on top of the ones the foundations need next. For: cards laid on the next rank up, and top
+    /// cards that can move onto another top card (a column with nothing to move onto is how a deal gets stuck).
+    public var positionScore: Int {
+        var heights = [0, 0, 0, 0]
+        var score = 0
+        for foundation in foundations {
+            score += foundation.count * 100
+            if let top = foundation.last { heights[top.suit.rawValue] = foundation.count }
+        }
+        var topsOfRank = [Int](repeating: 0, count: 15)
+        for column in tableau {
+            var lowest = Int.max
+            for (index, card) in column.enumerated() {
+                if card.rank > lowest { score -= 80 }
+                lowest = min(lowest, card.rank)
+                let wanted = card.rank - heights[card.suit.rawValue]
+                if wanted <= 3 { score -= (column.count - 1 - index) * (4 - wanted) * 8 }
+                if index > 0, card.rank == column[index - 1].rank - 1 { score += 5 }
+            }
+            if let top = column.last { topsOfRank[top.rank] += 1 }
+        }
+        for column in tableau {
+            if let top = column.last, topsOfRank[top.rank + 1] > 0 { score += 25 }
+        }
+        return score
+    }
+}

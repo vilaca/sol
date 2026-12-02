@@ -251,3 +251,35 @@ extension EightOff: QuickHinting {
         return moves
     }
 }
+
+// MARK: - Position score
+
+extension EightOff {
+    /// Cards on the foundations count most. Against that: cards sitting on a lower card they will have to be moved
+    /// off, cards on top of the ones the foundations need next, and free cells in use. For: cards laid on the next
+    /// card down of their suit, and empty columns.
+    public var positionScore: Int {
+        var heights = [0, 0, 0, 0]
+        var score = 0
+        for foundation in foundations {
+            score += foundation.count * 100
+            if let top = foundation.last { heights[top.suit.rawValue] = foundation.count }
+        }
+        for column in tableau {
+            if column.isEmpty { score += 60 }
+            var lowest = Int.max
+            for (index, card) in column.enumerated() {
+                if card.rank > lowest { score -= 80 }
+                lowest = min(lowest, card.rank)
+                let wanted = card.rank - heights[card.suit.rawValue]
+                if wanted <= 3 { score -= (column.count - 1 - index) * (4 - wanted) * 8 }
+                if index > 0 {
+                    let below = column[index - 1]
+                    if card.rank == below.rank - 1, card.suit == below.suit { score += 5 }
+                }
+            }
+        }
+        score -= cells.filter { !$0.isEmpty }.count * 60
+        return score
+    }
+}
