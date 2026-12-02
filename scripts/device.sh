@@ -15,10 +15,11 @@ source "$(dirname "$0")/common.sh"
 
 pick_device() {
     if [ -n "${DEVICE_ID:-}" ]; then echo "$DEVICE_ID"; return; fi
-    # Physical devices are listed before "== Simulators ==", as "Name (iOS version) (UDID)".
+    # Physical devices are listed before "== Simulators ==", as "Name (iOS version) (UDID)". A paired
+    # iPhone often shows under "== Devices Offline ==" even though devicectl can install on it.
     local devices
     devices="$(xcrun xctrace list devices 2>/dev/null \
-        | awk '/^== Devices ==/{on=1; next} /^== /{on=0} on && /\([0-9.]+\) \(/' || true)"
+        | awk '/^== Devices( Offline)? ==/{on=1; next} /^== /{on=0} on && /\([0-9.]+\) \(/' || true)"
     [ -n "$devices" ] || die "no iPhone found. Connect it, unlock it and trust this Mac."
     if [ "$(echo "$devices" | wc -l | tr -d ' ')" = "1" ]; then
         echo "$devices" | sed -E 's/.*\(([^)]+)\)$/\1/'
