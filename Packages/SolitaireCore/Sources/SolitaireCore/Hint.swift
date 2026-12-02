@@ -5,6 +5,22 @@ public enum Hint: Hashable, Sendable {
     case draw
 }
 
+/// What the hint button has to say: a move, or why there is none.
+public enum Suggestion: Hashable, Sendable {
+    /// This move or draw helps.
+    case hint(Hint)
+    /// There are still moves, but the hint found none that clearly helps: its search gave up first, every way on
+    /// goes back to a position the player has already been in, or cards can still move but never to any avail.
+    case noUsefulMove
+    /// Nothing can help: the game can't be won from here (`isStuck`). A won game has nothing to suggest either.
+    case stuck
+
+    /// The move or draw, if there is one.
+    public var hint: Hint? {
+        if case .hint(let hint) = self { hint } else { nil }
+    }
+}
+
 extension Klondike: QuickHinting {
     /// A card on a foundation can come back down onto a column.
     public static let foundationCardsComeBack = true

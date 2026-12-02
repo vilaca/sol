@@ -162,7 +162,7 @@ private func suit(_ suit: Suit, upTo rank: Int) -> [Card] {
 
     @Test func aWholeColumnMovesOntoAnotherToEmptyIt() {
         let game = yukon(columns: [[up(.hearts, 7), up(.clubs, 6)], [up(.spades, 8)]])
-        #expect(game.hint == .move(Move(from: .tableau(0), index: 0, to: .tableau(1))))
+        #expect(game.quickHint == .move(Move(from: .tableau(0), index: 0, to: .tableau(1))))
     }
 
     @Test func aKingGoesToAnEmptyColumnOnlyToUncover() {
@@ -183,8 +183,8 @@ private func suit(_ suit: Suit, upTo rank: Int) -> [Card] {
         for seed in UInt64(0)..<20 {
             var game = Yukon(seed: seed)
             var steps = 0
-            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
-            while case .move(let move)? = game.hint, !game.isWon, !game.hintIsAGuess, steps < 500 {
+            // Up to a position where the hint finds no useful move, if the search gives up there.
+            while case .move(let move)? = game.hint, !game.isWon, steps < 500 {
                 let applied = game.apply(move)
                 #expect(applied)
                 steps += 1

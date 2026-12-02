@@ -28,6 +28,8 @@ struct GameView: View {
     /// The first card of a pair (Pyramid), waiting for its partner.
     @State private var selected: PlacedCard?
     @State private var showsNoMoves = false
+    /// The hint button found moves, but none that clearly helps.
+    @State private var showsNoUsefulMove = false
     /// "No moves left" was shown for the current dead end; asked again only after a way out appeared.
     @State private var warnedNoMoves = false
     @AppStorage(PreferenceKey.showTimer) private var showTimer = true
@@ -82,17 +84,27 @@ struct GameView: View {
         }
         .onAppear { warnIfStuck(model.game) }
         .alert(Text("No moves left"), isPresented: $showsNoMoves) {
-            Button("New Game", role: .destructive) {
-                Sounds.deal()
-                withAnimation { model.newGame() }
-            }
-            if model.canUndo {
-                Button("Undo") { withAnimation(.easeInOut(duration: 0.2)) { model.undo() } }
-            }
-            Button("Keep Playing", role: .cancel) {}
+            newGameOrUndo
         } message: {
             Text("Undo, or deal a new game. A new game counts as a loss.")
         }
+        .alert(Text("No useful move found"), isPresented: $showsNoUsefulMove) {
+            newGameOrUndo
+        } message: {
+            Text("There are still moves, but none that clearly helps. Try Undo, or deal a new game. A new game counts as a loss.")
+        }
+    }
+
+    /// The choices of the "No moves left" and "No useful move found" alerts.
+    @ViewBuilder private var newGameOrUndo: some View {
+        Button("New Game", role: .destructive) {
+            Sounds.deal()
+            withAnimation { model.newGame() }
+        }
+        if model.canUndo {
+            Button("Undo") { withAnimation(.easeInOut(duration: 0.2)) { model.undo() } }
+        }
+        Button("Keep Playing", role: .cancel) {}
     }
 
     /// The clock runs only while the game is on screen.
@@ -196,7 +208,15 @@ struct GameView: View {
 
     private func showHint() {
         guard !model.isAutoCompleting, !model.game.isWon else { return }
-        guard let next = model.game.hint else {
+        let next: Hint
+        switch model.suggestion {
+        case .hint(let hint):
+            next = hint
+        case .noUsefulMove:
+            showsNoUsefulMove = true
+            Speech.announce(Speech.noUsefulMove)
+            return
+        case .stuck:
             showsNoMoves = true
             Speech.announce(Speech.noMovesLeft)
             return

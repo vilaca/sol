@@ -15,16 +15,6 @@ private func run(_ suit: Suit, from high: Int = 13, to low: Int) -> [Card] {
     stride(from: high, through: low, by: -1).map { up(suit, $0) }
 }
 
-extension QuickHinting {
-    /// The quick hint gets nowhere and the search gave up, so the hint is only a legal move. Tests that follow
-    /// the hint to check that it doesn't go round in circles stop here.
-    var hintIsAGuess: Bool {
-        guard !isWon, quickHint == nil || !quickHintMakesHeadway else { return false }
-        if case .undecided = lookahead() { return true }
-        return false
-    }
-}
-
 // MARK: - An independent solver, to check the search against
 
 /// Every position one legal move or draw away, found the plain way: every card that can be picked up, onto
@@ -56,20 +46,27 @@ private func canWin<G: QuickHinting>(_ start: G, budget: Int = 100_000) -> Bool?
     return false
 }
 
-/// Plays the hint (and Finish, once it is offered) until the game is won or the hint has nothing.
-private func followingTheHintWins<G: QuickHinting>(_ start: G, limit: Int = 300) -> Bool {
-    var game = start
-    for _ in 0..<limit {
-        if game.isWon { return true }
+/// Plays the hint as the app does, giving it every position played before, and Finish once it is offered. Stops
+/// when the game is won, the hint has no move, or after `limit` moves. Returns the positions played through, the
+/// start first, and the suggestion that had no move, if one stopped it.
+private func followTheHint<G: QuickHinting>(_ start: G, limit: Int = 1000) -> (positions: [G], end: Suggestion?) {
+    var positions = [start]
+    while positions.count <= limit, var game = positions.last, !game.isWon {
         if game.canAutoComplete, let move = game.nextAutoMove() {
             game.apply(move)
-        } else if let hint = game.hint, let next = game.after(hint) {
-            game = next
-        } else {
-            return false
+            positions.append(game)
+            continue
         }
+        let suggestion = game.suggestion(avoiding: Array(positions.dropLast()))
+        guard let hint = suggestion.hint, let next = game.after(hint) else { return (positions, suggestion) }
+        positions.append(next)
     }
-    return game.isWon
+    return (positions, nil)
+}
+
+/// Plays the hint (and Finish, once it is offered) until the game is won or the hint has nothing.
+private func followingTheHintWins<G: QuickHinting>(_ start: G, limit: Int = 300) -> Bool {
+    followTheHint(start, limit: limit).positions.last?.isWon == true
 }
 
 /// Follows the quick hint from a deal until it has nothing more to say.
@@ -86,7 +83,7 @@ private func playQuickHint<G: QuickHinting>(_ start: G) -> G {
 private func expectWayOn<G: QuickHinting>(_ game: G, sourceLocation: SourceLocation = #_sourceLocation) {
     #expect(game.quickHint == nil, "the quick hint misses the way on", sourceLocation: sourceLocation)
     #expect(!game.isStuck, sourceLocation: sourceLocation)
-    #expect(game.hint != nil, sourceLocation: sourceLocation)
+    #expect(game.suggestion(avoiding: []).hint != nil, sourceLocation: sourceLocation)
     #expect(followingTheHintWins(game), "the hint leads to the win", sourceLocation: sourceLocation)
 }
 
@@ -96,14 +93,14 @@ private func expectWayOnAfterQuickHints<G: QuickHinting>(_ deal: G, sourceLocati
     #expect(!game.isWon, sourceLocation: sourceLocation)
     #expect(game.quickHint == nil, sourceLocation: sourceLocation)
     #expect(!game.isStuck, "seed \(deal.seed)", sourceLocation: sourceLocation)
-    #expect(game.hint != nil, "seed \(deal.seed)", sourceLocation: sourceLocation)
+    #expect(game.suggestion(avoiding: []).hint != nil, "seed \(deal.seed)", sourceLocation: sourceLocation)
 }
 
 /// A position that really is lost.
 private func expectDeadEnd<G: QuickHinting>(_ game: G, sourceLocation: SourceLocation = #_sourceLocation) {
     #expect(canWin(game) == false, "the position really is lost", sourceLocation: sourceLocation)
     #expect(game.isStuck, sourceLocation: sourceLocation)
-    #expect(game.hint == nil, sourceLocation: sourceLocation)
+    #expect(game.suggestion(avoiding: []) == .stuck, sourceLocation: sourceLocation)
 }
 
 private func allCards<G: SolitaireGame>(_ game: G) -> [Card] { game.piles.flatMap { game.cards(in: $0) } }
@@ -161,8 +158,9 @@ private let isReleaseBuild = true
         expectWayOn(game)
     }
 
+    /// Seed 2 too, but its way on is further than the search looks (`SuggestionTests`).
     @Test func eightOffDealsWhereOnlyTheLastCellHelps() {
-        for seed: UInt64 in [1, 2, 3] { expectWayOnAfterQuickHints(EightOff(seed: seed)) }
+        for seed: UInt64 in [1, 3] { expectWayOnAfterQuickHints(EightOff(seed: seed)) }
     }
 
     @Test func bakersDozenSettledCardMovesToTheOtherSix() {
@@ -356,21 +354,130 @@ private let isReleaseBuild = true
     }
 }
 
+// MARK: - What the hint button says
+
+@Suite struct SuggestionTests {
+    /// The deals the quick hint, followed from the start, gives up on: the search finds the way on.
+    @Test func auditPositionsHaveAMove() {
+        for seed: UInt64 in [22, 37, 46] {
+            #expect(playQuickHint(FreeCell(seed: seed)).suggestion(avoiding: []).hint != nil, "FreeCell seed \(seed)")
+        }
+        for seed: UInt64 in [1, 3] {
+            #expect(playQuickHint(EightOff(seed: seed)).suggestion(avoiding: []).hint != nil, "Eight Off seed \(seed)")
+        }
+        for seed: UInt64 in [23, 40] {
+            #expect(playQuickHint(BakersDozen(seed: seed)).suggestion(avoiding: []).hint != nil, "Baker's Dozen seed \(seed)")
+        }
+    }
+
+    /// Eight Off seed 2, played by the quick hint: the way on is further than the search looks. The hint has no
+    /// useful move, and the game isn't stuck.
+    @Test func searchThatGivesUpHasNoUsefulMove() {
+        let game = playQuickHint(EightOff(seed: 2))
+        #expect(game.quickHint == nil)
+        #expect(game.lookahead() == .undecided)
+        #expect(game.suggestion(avoiding: []) == .noUsefulMove)
+        #expect(!game.isStuck)
+        #expect(game.lookahead(budget: 10 * lookaheadBudget) != .deadEnd, "a longer search finds the way on")
+    }
+
+    /// With every position one move away to avoid, a game that can still be won has no useful move, and a dead
+    /// end is still stuck.
+    @Test func everyWayOnGoesBack() {
+        let wayOn = Klondike(stock: [], waste: [], foundations: [suit(.spades), suit(.hearts, upTo: 6), suit(.diamonds), suit(.clubs, upTo: 3)],
+                             tableau: [[down(.hearts, 7), down(.clubs, 6), down(.clubs, 4), up(.clubs, 5)],
+                                       [up(.clubs, 13), up(.hearts, 12), up(.clubs, 11), up(.hearts, 10), up(.clubs, 9), up(.hearts, 8), up(.clubs, 7)],
+                                       [up(.hearts, 13), up(.clubs, 12), up(.hearts, 11), up(.clubs, 10), up(.hearts, 9), up(.clubs, 8)],
+                                       [], [], [], []])
+        #expect(wayOn.suggestion(avoiding: []).hint != nil)
+        #expect(wayOn.suggestion(avoiding: legalSteps(wayOn)) == .noUsefulMove)
+        #expect(!wayOn.isStuck)
+
+        let deadEnd = Klondike(seed: 1510, drawCount: 3)
+        #expect(deadEnd.suggestion(avoiding: legalSteps(deadEnd)) == .stuck)
+    }
+
+    /// FreeCell deals where the hint, played without history, comes to put a card straight back where the last
+    /// move took it from. Told where the game has been, it doesn't.
+    @Test func neverTakesBackTheLastMove() throws {
+        for seed: UInt64 in [1, 3, 10, 18, 19, 29] {
+            var positions = [FreeCell(seed: seed)]
+            func goesBack(_ hint: Hint?) -> Bool {
+                positions.count >= 2 && hint.flatMap(positions[positions.count - 1].after)?.stateKey == positions[positions.count - 2].stateKey
+            }
+            while positions.count < 100, let hint = positions.last?.suggestion(avoiding: []).hint, !goesBack(hint) {
+                positions.append(try #require(positions.last?.after(hint)))
+            }
+            let game = try #require(positions.last)
+            #expect(goesBack(game.suggestion(avoiding: []).hint), "seed \(seed): without history the hint goes back")
+            #expect(!goesBack(game.suggestion(avoiding: Array(positions.dropLast())).hint), "seed \(seed)")
+        }
+    }
+}
+
+/// Following the hint as the app does never comes back to a position: not by taking back a move, nor round a
+/// longer circle. Prints how the runs end.
+@Suite struct FollowingTheHintTests {
+    private func expectNoRepeats<G: QuickHinting>(_ name: String, _ deals: [G], sourceLocation: SourceLocation = #_sourceLocation) {
+        var won = 0, noUsefulMove = 0, stuck = 0, stillGoing = 0, moves = 0
+        for deal in deals {
+            let (positions, end) = followTheHint(deal)
+            moves += positions.count - 1
+            var seen = Set<[UInt8]>()
+            let repeated = positions.firstIndex { !seen.insert($0.stateKey).inserted }
+            #expect(repeated == nil, "\(name) seed \(deal.seed) comes back to a position at move \(repeated ?? 0)", sourceLocation: sourceLocation)
+            switch end {
+            case .noUsefulMove: noUsefulMove += 1
+            case .stuck: stuck += 1
+            case .hint, nil: if positions.last?.isWon == true { won += 1 } else { stillGoing += 1 }
+            }
+        }
+        print("Following the hint, \(name): \(deals.count) deals, \(moves) moves; won \(won), no useful move \(noUsefulMove), stuck \(stuck), still going \(stillGoing)")
+    }
+
+    @Test func klondike() {
+        expectNoRepeats("Klondike", (0..<20).map { Klondike(seed: $0) })
+        expectNoRepeats("Klondike draw 3", (0..<20).map { Klondike(seed: $0, drawCount: 3) })
+    }
+
+    /// Thirty deals, thirteen of which the quick hint alone plays round in circles (a card between a free cell
+    /// and a column, …).
+    @Test func freeCell() { expectNoRepeats("FreeCell", (0..<30).map { FreeCell(seed: $0) }) }
+    @Test func eightOff() { expectNoRepeats("Eight Off", (0..<20).map { EightOff(seed: $0) }) }
+    @Test func bakersDozen() { expectNoRepeats("Baker's Dozen", (0..<20).map { BakersDozen(seed: $0) }) }
+    @Test func yukon() { expectNoRepeats("Yukon", (0..<20).map { Yukon(seed: $0) }) }
+    @Test func scorpion() { expectNoRepeats("Scorpion", (0..<20).map { Scorpion(seed: $0) }) }
+    @Test func spider() {
+        var fourSuits = SpiderOptions()
+        fourSuits.suits = 4
+        expectNoRepeats("Spider", (0..<6).map { Spider(seed: $0) })
+        expectNoRepeats("Spider 4 suits", (0..<10).map { Spider(seed: $0, options: fourSuits) })
+    }
+    @Test func fortyThieves() { expectNoRepeats("Forty Thieves", (0..<20).map { FortyThieves(seed: $0) }) }
+}
+
 // MARK: - Soundness and consistency over many positions
 
 @Suite struct LookaheadPropertyTests {
     /// Plays random legal moves from a few deals. Wherever the game says it is stuck, a full search must agree
-    /// that it can't be won; and the hint has a move exactly when the game isn't stuck.
+    /// that it can't be won; the suggestion is `.stuck` exactly when the game is; and its move, given the
+    /// positions played so far, never leads back to one of them.
     private func check<G: QuickHinting>(_ make: (UInt64) -> G, seeds: Range<UInt64> = 0..<6, moves: Int = 80) {
         var rng = SplitMix64(seed: 7)
         for seed in seeds {
             var game = make(seed)
+            var earlier: [G] = []
             for _ in 0..<moves where !game.isWon {
                 let stuck = game.isStuck
-                #expect(stuck == (game.hint == nil), "\(G.kind) seed \(seed)")
+                let suggestion = game.suggestion(avoiding: earlier)
+                #expect(stuck == (suggestion == .stuck), "\(G.kind) seed \(seed)")
                 if stuck { #expect(canWin(game, budget: 20_000) != true, "\(G.kind) seed \(seed) is stuck but can be won") }
+                if case .move(let move)? = suggestion.hint, let next = game.after(.move(move)) {
+                    #expect(!earlier.contains { $0.stateKey == next.stateKey }, "\(G.kind) seed \(seed): the hint goes back")
+                }
                 let next = legalSteps(game)
                 guard !next.isEmpty else { break }
+                earlier.append(game)
                 game = next[Int(rng.next() % UInt64(next.count))]
             }
         }
@@ -404,21 +511,27 @@ private let isReleaseBuild = true
     }
 
     /// The slowest `isStuck` along a game played by the hint, and the time of a search that uses its whole budget.
+    /// The slowest hint, given the positions played so far, is printed too.
     private func measure<G: QuickHinting>(_ name: String, _ deals: [G]) {
         var slowest = 0.0
         var fullSearch = 0.0
+        var slowestHint = 0.0
         for deal in deals {
             var game = deal
+            var earlier: [G] = []
             for _ in 0..<150 where !game.isWon {
                 slowest = max(slowest, milliseconds { _ = game.isStuck })
                 if game.quickHint == nil, case .undecided = game.lookahead() {
                     fullSearch = max(fullSearch, milliseconds { _ = game.lookahead() })
                 }
-                guard let hint = game.hint, let next = game.after(hint) else { break }
+                var suggestion = Suggestion.stuck
+                slowestHint = max(slowestHint, milliseconds { suggestion = game.suggestion(avoiding: earlier) })
+                guard let hint = suggestion.hint, let next = game.after(hint) else { break }
+                earlier.append(game)
                 game = next
             }
         }
-        print("isStuck timing, \(name): slowest \(String(format: "%.1f", slowest)) ms; full search \(String(format: "%.1f", fullSearch)) ms")
+        print("isStuck timing, \(name): slowest \(String(format: "%.1f", slowest)) ms; full search \(String(format: "%.1f", fullSearch)) ms; slowest hint \(String(format: "%.1f", slowestHint)) ms")
         #if !DEBUG
         #expect(slowest < 200, "\(name)")
         #endif

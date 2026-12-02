@@ -73,7 +73,8 @@ final class SpeechTests: XCTestCase {
         XCTAssertEqual(Speech.hint(.move(Move(from: .waste, index: 0, to: .foundation(0))), in: game), "Hint: move Ace of hearts to foundation")
         XCTAssertEqual(Speech.hint(.move(Move(from: .tableau(1), index: 1, to: .tableau(0))), in: game), "Hint: move 6 of clubs to Column 1")
         XCTAssertEqual(Speech.hint(.draw, in: game), "Hint: draw a card")
-        XCTAssertEqual(Speech.hint(nil, in: game), "No moves left")
+        XCTAssertEqual(Speech.noMovesLeft, "No moves left")
+        XCTAssertEqual(Speech.noUsefulMove, "No useful move found")
     }
 
     func testDrawAnnouncement() {

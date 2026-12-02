@@ -137,6 +137,25 @@ final class SolUITests: XCTestCase {
         XCTAssertEqual(moves.label, "Moves: 0")
     }
 
+    /// Seed 212 deals Eight Off with the 8 of spades (card 7) in a free cell. Tapped, it goes onto a column. The
+    /// hint won't just put it back, and the search finds nothing else that helps in time, so it says so.
+    func testHintSaysWhenNoMoveClearlyHelps() {
+        app.terminate()
+        app.launchArguments = ["-seed", "212", "-reset", "-game", "eightoff"]
+        app.launch()
+        let eight = app.buttons["card-7"]
+        XCTAssertTrue(eight.waitForExistence(timeout: 5))
+        eight.tap()
+        XCTAssertEqual(moves.label, "Moves: 1")
+        XCTAssertFalse(app.alerts["No moves left"].waitForExistence(timeout: 1), "the game isn't stuck")
+
+        app.buttons["hint"].tap()
+        let alert = app.alerts["No useful move found"]
+        XCTAssertTrue(alert.waitForExistence(timeout: 5))
+        alert.buttons["Undo"].tap()
+        XCTAssertEqual(moves.label, "Moves: 0")
+    }
+
     func testAboutSaysItIsFreeAndLinksToTheCode() {
         openMenu("about")
         XCTAssertTrue(app.staticTexts["100% free: no pay to play, no pay to win"].waitForExistence(timeout: 2))

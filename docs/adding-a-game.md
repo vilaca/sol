@@ -17,8 +17,10 @@ What the shared code does with your game, so you know what to implement:
 - **Tap** on a card that `canPickUp(from:at:)` allows: moves it to `bestDestination(from:at:)`, or shakes.
   **Drag**: drops on the pile `BoardLayout.pile(at:)` finds and calls `move(from:at:to:)`.
 - **Tap on the stock** (a card or the empty `.stock` slot) calls `draw()`.
-- **Hint button** shows `hint`: `.move(m)` outlines the cards and the destination, `.draw` outlines the stock.
-  After every change, if `isStuck`, the "No moves left" alert offers Undo / New Game (once per dead end).
+- **Hint button** shows `suggestion(avoiding:)`, given the undo history: `.hint(.move(m))` outlines the cards and
+  the destination, `.hint(.draw)` outlines the stock, `.noUsefulMove` shows the "No useful move found" alert and
+  `.stuck` the "No moves left" one. After every change, if `isStuck`, the "No moves left" alert offers Undo /
+  New Game (once per dead end).
 - **Finish** replaces Hint while `canAutoComplete`; it plays `nextAutoMove()` until `isWon`.
 - **Saves**: one saved game per `GameKind` (`savedGame.<rawValue>`), restored when the player comes back to it.
 - **Statistics**: one bucket per game and option combination, key `<rawValue>.<setting>-<choice>…`, e.g.
@@ -121,10 +123,13 @@ Rules notes:
   when only the stock can help (`Klondike.stockCanHelp` shows how).
 - **Stuck**: a hint that leaves legal moves out (most do) can have nothing to say while the game can still be
   won, so don't let "no hint" mean stuck. Conform to `QuickHinting` (`Lookahead.swift`) and name your hint
-  `quickHint`: `hint` and `isStuck` then search every legal move when the quick hint gets nowhere, and the game
-  is stuck only when nothing reachable makes progress. Set `foundationCardsComeBack` if cards can come back off
-  the foundations, and `columnsAreInterchangeable` to `false` if it matters which column holds what. Override
-  `isStuck` yourself only for a game whose own check is exact (Golf, TriPeaks, Pyramid).
+  `quickHint`: `hint`, `suggestion(avoiding:)` and `isStuck` then search every legal move when the quick hint
+  gets nowhere, and the game is stuck only when nothing reachable makes progress. The suggestion never leads
+  back to a position in the history, and is `.noUsefulMove` rather than a guess when neither the quick hint nor
+  the search has a move. Set `foundationCardsComeBack` if cards can come back off the foundations, and
+  `columnsAreInterchangeable` to `false` if it matters which column holds what. Override
+  `isStuck` yourself only for a game whose own check is exact and whose moves can't be taken back (Golf,
+  TriPeaks, Pyramid): its suggestion is then `hint`, or `.stuck`.
 
 ## 2. Core tests
 
@@ -133,8 +138,8 @@ Rules notes:
 - deal: pile counts, face up/down, 52 (or 104) distinct `id`s, same seed same deal;
 - legal and illegal moves, including an illegal move changing nothing and a bad pile index not trapping;
 - win (and `canAutoComplete` / `nextAutoMove` if the game finishes itself);
-- hint priorities, one test each; a stuck position (`hint == nil`, `isStuck`), and one the quick hint gives up on
-  that can still be won (`LookaheadTests.swift`); `freshDealsHaveMoves` over 50 seeds;
+- hint priorities, one test each; a stuck position (`suggestion(avoiding: []) == .stuck`, `isStuck`), and one
+  the quick hint gives up on that can still be won (`LookaheadTests.swift`); `freshDealsHaveMoves` over 50 seeds;
 - each rule option: one test showing the rule changes with it;
 - Codable round trip with `decodeSaved(from:)`, using a large seed (`.max`).
 

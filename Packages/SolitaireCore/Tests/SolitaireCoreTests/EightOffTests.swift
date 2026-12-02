@@ -188,7 +188,7 @@ private func eightOff(
         var cells = (0..<8).map { _ in [up(.diamonds, 13)] }
         cells[3] = [up(.hearts, 4)]
         let allFull = eightOff(cells: cells, columns: columns)
-        #expect(allFull.hint == .move(Move(from: .cell(3), index: 0, to: .tableau(0))))
+        #expect(allFull.quickHint == .move(Move(from: .cell(3), index: 0, to: .tableau(0))))
         cells[7] = []
         let oneSpare = eightOff(cells: cells, columns: columns)
         #expect(oneSpare.quickHint == nil, "a spare cell would only take the 4 back")
@@ -200,8 +200,8 @@ private func eightOff(
         for seed in UInt64(0)..<30 {
             var game = EightOff(seed: seed)
             var steps = 0
-            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
-            while let hint = game.hint, case .move(let move) = hint, !game.hintIsAGuess, steps < 600 {
+            // Up to a position where the hint finds no useful move, if the search gives up there.
+            while let hint = game.hint, case .move(let move) = hint, steps < 600 {
                 game.apply(move)
                 steps += 1
             }

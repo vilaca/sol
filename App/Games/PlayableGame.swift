@@ -283,9 +283,17 @@ struct AnyGame: Equatable {
     var moveCount: Int { base.moveCount }
     var isWon: Bool { base.isWon }
     var canAutoComplete: Bool { base.canAutoComplete }
-    var hint: Hint? { base.hint }
     var isStuck: Bool { base.isStuck }
     var pileByCard: [Int: Pile] { base.pileByCard }
+
+    /// What the hint button says, never leading back to a position in `earlier` (positions of this game).
+    func suggestion(avoiding earlier: [AnyGame]) -> Suggestion {
+        Self.suggestion(base, avoiding: earlier)
+    }
+
+    private static func suggestion<G: PlayableGame>(_ game: G, avoiding earlier: [AnyGame]) -> Suggestion {
+        game.suggestion(avoiding: earlier.compactMap { $0.base as? G })
+    }
 
     func cards(in pile: Pile) -> [Card] { base.cards(in: pile) }
     func canPickUp(from pile: Pile, at index: Int) -> Bool { base.canPickUp(from: pile, at: index) }

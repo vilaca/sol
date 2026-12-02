@@ -109,6 +109,10 @@ final class GameModel: ObservableObject {
     /// Started and not yet won: dealing again now counts as a loss.
     var isInProgress: Bool { clock.isStarted && !game.isWon }
 
+    /// What the hint button says. It never suggests going back to a position this game has been in (the undo
+    /// history), so it doesn't take back the last move or lead round in circles.
+    var suggestion: Suggestion { game.suggestion(avoiding: history) }
+
     /// Play time so far.
     func elapsed(at date: Date? = nil) -> TimeInterval {
         clock.accumulated + (runningSince.map { (date ?? now()).timeIntervalSince($0) } ?? 0)

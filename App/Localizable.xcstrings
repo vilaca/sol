@@ -8074,6 +8074,74 @@
           }
         }
       }
+    },
+    "No useful move found": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein sinnvoller Zug gefunden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontró ningún movimiento útil"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun coup utile trouvé"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum movimento útil encontrado"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma jogada útil encontrada"
+          }
+        }
+      }
+    },
+    "There are still moves, but none that clearly helps. Try Undo, or deal a new game. A new game counts as a loss.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es gibt noch Züge, aber keiner hilft erkennbar weiter. Mach Züge rückgängig oder starte ein neues Spiel. Ein neues Spiel zählt als Niederlage."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún quedan movimientos, pero ninguno ayuda claramente. Prueba a deshacer movimientos o reparte una partida nueva. Una partida nueva cuenta como derrota."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il reste des coups, mais aucun n’aide vraiment. Essayez d’annuler des coups ou lancez une nouvelle partie. Une nouvelle partie compte comme une défaite."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda há movimentos, mas nenhum ajuda claramente. Tente desfazer movimentos ou comece um novo jogo. Um novo jogo conta como derrota."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda há jogadas, mas nenhuma ajuda claramente. Experimente anular jogadas ou comece um novo jogo. Um novo jogo conta como derrota."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

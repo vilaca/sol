@@ -175,8 +175,8 @@ enum Speech {
         }
     }
 
-    /// "Hint: move 7 of clubs to column 5", or "No moves left".
-    static func hint(_ hint: Hint?, in game: some PlayableGame) -> String {
+    /// "Hint: move 7 of clubs to column 5".
+    static func hint(_ hint: Hint, in game: some PlayableGame) -> String {
         switch hint {
         case .move(let move):
             let card = game.cards(in: move.from)[move.index]
@@ -185,8 +185,6 @@ enum Speech {
             if type(of: game).kind == .spider { return String(localized: "Hint: deal a row") }
             if !game.piles.contains(.waste) { return String(localized: "Hint: deal the reserve") }
             return game.cards(in: .stock).isEmpty ? String(localized: "Hint: turn the waste over") : String(localized: "Hint: draw a card")
-        case nil:
-            return noMovesLeft
         }
     }
 
@@ -195,6 +193,7 @@ enum Speech {
     }
 
     static var noMovesLeft: String { String(localized: "No moves left") }
+    static var noUsefulMove: String { String(localized: "No useful move found") }
     static var notAllowed: String { String(localized: "Not allowed") }
     static var won: String { String(localized: "You won!") }
 

@@ -190,7 +190,7 @@ private func suit(_ suit: Suit, upTo rank: Int) -> [Card] {
 
     @Test func emptiesAColumn() {
         let game = freeCell(columns: [[up(.clubs, 13), up(.diamonds, 10)], [up(.spades, 9)], [up(.clubs, 13), up(.hearts, 3)]])
-        #expect(game.hint == .move(Move(from: .tableau(1), index: 0, to: .tableau(0))))
+        #expect(game.quickHint == .move(Move(from: .tableau(1), index: 0, to: .tableau(0))))
     }
 
     @Test func usesAFreeCellWhenNoColumnTakesTheCard() {

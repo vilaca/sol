@@ -118,6 +118,13 @@ public protocol SolitaireGame: Codable, Equatable, Sendable {
     /// The game can't be won from here, so the app offers to undo or deal again. Default: no hint, which is right
     /// only when the hint considers every move that could help; `QuickHinting` searches instead.
     var isStuck: Bool { get }
+
+    /// What the hint button says, given the positions the game has been in (oldest first, as undo keeps them):
+    /// a move that doesn't lead back to any of them, `.noUsefulMove` when there are moves but none clearly helps,
+    /// or `.stuck` exactly when `isStuck`. A draw may lead back, as the stock comes round again by design.
+    /// Default: `hint`, ignoring `earlier`, which suits a game whose moves can't be taken back (Golf, TriPeaks,
+    /// Pyramid); `QuickHinting` searches instead.
+    func suggestion(avoiding earlier: [Self]) -> Suggestion
 }
 
 extension SolitaireGame {
@@ -176,6 +183,11 @@ extension SolitaireGame {
     public mutating func draw() -> Bool { false }
 
     public var isStuck: Bool { !isWon && hint == nil }
+
+    public func suggestion(avoiding earlier: [Self]) -> Suggestion {
+        if let hint { return .hint(hint) }
+        return isWon || isStuck ? .stuck : .noUsefulMove
+    }
 
     /// Which pile each card is in, keyed by `Card.id`.
     public var pileByCard: [Int: Pile] {

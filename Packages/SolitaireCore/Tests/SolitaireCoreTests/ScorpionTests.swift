@@ -178,7 +178,7 @@ private func fullSuit(_ suit: Suit) -> [Card] { (1...13).map { up(suit, $0) } }
 
     @Test func doesNotSplitCardsThatAlreadyFit() {
         let game = scorpion(columns: [[up(.hearts, 8), up(.hearts, 7)], [up(.hearts, 9)]])
-        #expect(game.hint == .move(Move(from: .tableau(0), index: 0, to: .tableau(1))), "only the whole column moves")
+        #expect(game.quickHint == .move(Move(from: .tableau(0), index: 0, to: .tableau(1))), "only the whole column moves")
         let joined = scorpion(columns: [[up(.hearts, 9), up(.hearts, 8), up(.hearts, 7)]])
         #expect(joined.hint == nil)
     }
@@ -207,8 +207,8 @@ private func fullSuit(_ suit: Suit) -> [Card] { (1...13).map { up(suit, $0) } }
         for seed in UInt64(0)..<20 {
             var game = Scorpion(seed: seed)
             var steps = 0
-            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
-            while let hint = game.hint, !game.isWon, !game.hintIsAGuess, steps < 500 {
+            // Up to a position where the hint finds no useful move, if the search gives up there.
+            while let hint = game.hint, !game.isWon, steps < 500 {
                 switch hint {
                 case .move(let move):
                     let applied = game.apply(move)

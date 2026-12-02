@@ -130,7 +130,7 @@ private func bakers(foundations: [[Card]] = [[], [], [], []], columns: [[Card]])
     @Test func doesNotBuryANeededCardWhenThereIsAChoice() {
         // The 6 can go on the 7 over the ace of spades, or on the 7 of hearts.
         let game = bakers(columns: [[up(.clubs, 9), up(.diamonds, 6)], [up(.spades, 1), up(.spades, 7)], [up(.hearts, 7)]])
-        #expect(game.hint == .move(Move(from: .tableau(0), index: 1, to: .tableau(2))))
+        #expect(game.quickHint == .move(Move(from: .tableau(0), index: 1, to: .tableau(2))))
     }
 
     @Test func aCardAlreadyOnTheNextRankUpStays() {
@@ -146,8 +146,8 @@ private func bakers(foundations: [[Card]] = [[], [], [], []], columns: [[Card]])
         for seed in UInt64(0)..<30 {
             var game = BakersDozen(seed: seed)
             var steps = 0
-            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
-            while let hint = game.hint, case .move(let move) = hint, !game.hintIsAGuess, steps < 400 {
+            // Up to a position where the hint finds no useful move, if the search gives up there.
+            while let hint = game.hint, case .move(let move) = hint, steps < 400 {
                 game.apply(move)
                 steps += 1
             }

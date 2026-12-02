@@ -60,6 +60,26 @@ final class GameModelTests: XCTestCase {
         XCTAssertFalse(model.canUndo)
     }
 
+    /// FreeCell seed 10, played by the hint: after some 26 moves, a hint that didn't know where the game has been
+    /// would put a card straight back where the last move took it from. The model's hint never does.
+    func testHintNeverTakesBackTheLastMove() {
+        let model = GameModel(launch: LaunchOptions(seed: 10, game: .freeCell), defaults: defaults, now: { [clock] in clock.now })
+        var withoutHistoryGoesBack = false
+        for _ in 0..<40 {
+            guard case .move(let move)? = model.suggestion.hint else { break }
+            let before = model.game.pileByCard
+            XCTAssertTrue(model.move(from: move.from, at: move.index, to: move.to))
+            func leadsBack(_ suggestion: Suggestion) -> Bool {
+                var next = model.game
+                guard case .move(let move)? = suggestion.hint, next.apply(move) else { return false }
+                return next.pileByCard == before
+            }
+            if leadsBack(model.game.suggestion(avoiding: [])) { withoutHistoryGoesBack = true }
+            XCTAssertFalse(leadsBack(model.suggestion))
+        }
+        XCTAssertTrue(withoutHistoryGoesBack, "the deal still tests what it is meant to")
+    }
+
     func testGameIsRestoredOnNextLaunch() {
         let first = makeModel(seed: 7)
         first.draw()

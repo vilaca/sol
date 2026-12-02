@@ -184,7 +184,7 @@ private func fullSuit(_ suit: Suit, upTo top: Int = 13) -> [Card] { (1...top).ma
 
     @Test func aLoneCardJoinsBeforeACardFromALongerColumn() {
         let game = thieves(columns: [[up(.clubs, 9), up(.hearts, 7)], [up(.hearts, 8)], [up(.spades, 7)], [up(.spades, 8)]])
-        #expect(game.hint == .move(Move(from: .tableau(2), index: 0, to: .tableau(3))), "empties a column")
+        #expect(game.quickHint == .move(Move(from: .tableau(2), index: 0, to: .tableau(3))), "empties a column")
     }
 
     @Test func aCardNeverLeavesTheCardOfItsSuitItSitsOn() {
@@ -215,8 +215,8 @@ private func fullSuit(_ suit: Suit, upTo top: Int = 13) -> [Card] { (1...top).ma
         for seed in UInt64(0)..<30 {
             var game = FortyThieves(seed: seed)
             var steps = 0
-            // Up to a position where the search gives up: the hint there is only a legal move, and may go back and forth.
-            while let hint = game.hint, !game.isWon, !game.hintIsAGuess, steps < 1500 {
+            // Up to a position where the hint finds no useful move, if the search gives up there.
+            while let hint = game.hint, !game.isWon, steps < 1500 {
                 switch hint {
                 case .move(let move):
                     let applied = game.apply(move)
