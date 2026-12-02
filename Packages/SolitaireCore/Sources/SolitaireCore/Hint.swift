@@ -102,3 +102,36 @@ extension Klondike: QuickHinting {
         }
     }
 }
+
+// MARK: - Position score
+
+extension Klondike {
+    /// What the search counts by default (`Progress`: foundation cards, face-down cards, cards still in the stock
+    /// and waste), plus a bonus for each column whose face-down cards can be reached by one move: its lowest
+    /// face-up card fits on the top card of another column, or is a king and a column is empty. That gives the
+    /// search a slope towards turning cards over, which is most of the game.
+    public var positionScore: Int {
+        var heights = [0, 0, 0, 0]
+        for foundation in foundations {
+            if let top = foundation.last { heights[top.suit.rawValue] = foundation.count }
+        }
+        var score = Progress.settled(heights) * 100 - (stock.count + waste.count) * 10
+        var hasEmptyColumn = false
+        for column in tableau where column.isEmpty { hasEmptyColumn = true }
+        for column in tableau {
+            guard let first = column.firstIndex(where: \.isFaceUp) else { continue }
+            score -= first * 40
+            guard first > 0 else { continue }
+            let card = column[first]
+            if card.rank == 13 && hasEmptyColumn {
+                score += 30
+            } else if tableau.contains(where: { other in
+                guard let top = other.last else { return false }
+                return card.rank == top.rank - 1 && card.suit.isRed != top.suit.isRed
+            }) {
+                score += 30
+            }
+        }
+        return score
+    }
+}

@@ -205,3 +205,43 @@ extension FortyThieves: QuickHinting {
         foundations.contains { Self.fits(card, onFoundation: $0) }
     }
 }
+// MARK: - Position score
+
+extension FortyThieves {
+    /// Cards on the foundations count most. Against that: cards in the stock and, more, in the waste (a card
+    /// drawn and not played is buried, and the stock only goes through once), and cards sitting on top of one the
+    /// foundations need within the next few ranks, in a column or in the waste. For: empty columns.
+    ///
+    /// Cards in the same suit running down, cards sitting on a lower card and moves that are available all
+    /// scored worse than leaving them out: the search finds those by itself.
+    public var positionScore: Int {
+        var next = [Int](repeating: 14, count: 4)
+        var started = [Int](repeating: 0, count: 4)
+        var score = 0
+        for foundation in foundations {
+            score += foundation.count * 100
+            if let top = foundation.last {
+                next[top.suit.rawValue] = min(next[top.suit.rawValue], top.rank + 1)
+                started[top.suit.rawValue] += 1
+            }
+        }
+        // Until both foundations of a suit have been started, its aces are still wanted.
+        for suit in 0..<4 where started[suit] < 2 { next[suit] = 1 }
+
+        func buried(_ pile: [Card]) -> Int {
+            var penalty = 0
+            for (index, card) in pile.enumerated() {
+                let wanted = card.rank - next[card.suit.rawValue]
+                if wanted <= 3 { penalty += (pile.count - 1 - index) * (4 - wanted) * 4 }
+            }
+            return penalty
+        }
+        for column in tableau {
+            if column.isEmpty { score += 120 }
+            score -= buried(column)
+        }
+        score -= buried(waste)
+        score -= stock.count * 10 + waste.count * 35
+        return score
+    }
+}
