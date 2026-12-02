@@ -164,7 +164,8 @@ struct BoardLayout {
     private func downOffsets(_ column: [Card], from spot: PileSpot) -> [CGFloat] {
         let steps = column.dropLast().map { $0.isFaceUp ? cardSize.height * 0.31 : cardSize.height * 0.12 }
         let total = steps.reduce(0, +)
-        let below = board.spots.filter { abs($0.x - spot.x) < 0.5 && $0.y > spot.y }.map { top(row: $0.y) - spacing }.min()
+        // Any pile below that overlaps this column sideways, such as Baker's Dozen's second row, set half a card in.
+        let below = board.spots.filter { abs($0.x - spot.x) < 1 && $0.y > spot.y }.map { top(row: $0.y) - spacing }.min()
         let available = max(0, (below ?? size.height) - top(row: spot.y) - cardSize.height - spacing)
         let scale = total > available ? available / total : 1
         var offsets: [CGFloat] = []
