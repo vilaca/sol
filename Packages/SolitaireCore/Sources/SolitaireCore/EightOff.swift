@@ -107,7 +107,8 @@ public struct EightOff: SolitaireGame {
         case .cell(let c):
             return movingCount == 1 && cells[c].isEmpty
         case .tableau(let t):
-            let emptyColumns = tableau.filter(\.isEmpty).count - (tableau[t].isEmpty ? 1 : 0)
+            // Empty columns only help a run along when any card may be parked in them.
+            let emptyColumns = options.anyCardInEmptyColumn ? tableau.filter(\.isEmpty).count - (tableau[t].isEmpty ? 1 : 0) : 0
             let freeCells = cells.filter(\.isEmpty).count
             guard movingCount <= FreeCell.maxMovableRun(freeCells: freeCells, emptyColumns: emptyColumns) else { return false }
             guard let top = tableau[t].last else { return options.anyCardInEmptyColumn || card.rank == 13 }

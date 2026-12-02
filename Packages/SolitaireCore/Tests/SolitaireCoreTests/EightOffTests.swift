@@ -102,6 +102,27 @@ private func eightOff(
         #expect(!kingsOnly.canMove(from: .tableau(0), at: 1, to: .tableau(5)))
     }
 
+    private var fullCells: [[Card]] { (1...8).map { [up(.diamonds, $0)] } }
+    private var anyCard: EightOffOptions {
+        var options = EightOffOptions()
+        options.anyCardInEmptyColumn = true
+        return options
+    }
+
+    @Test func kingsOnlyEmptyColumnDoesNotLengthenARun() {
+        let columns = [[up(.clubs, 7)], [up(.hearts, 9), up(.clubs, 6), up(.clubs, 5)]] + (0..<5).map { [up(.spades, $0 + 1)] }
+        let kingsOnly = eightOff(cells: fullCells, columns: columns)
+        #expect(!kingsOnly.canMove(from: .tableau(1), at: 1, to: .tableau(0)), "no free cell, and an empty column cannot hold a 6")
+        #expect(eightOff(cells: fullCells, columns: columns, options: anyCard).canMove(from: .tableau(1), at: 1, to: .tableau(0)))
+    }
+
+    @Test func kingsOnlyTwoEmptyColumnsDoNotMoveAKingRun() {
+        let columns = [[up(.spades, 13), up(.spades, 12)]] + (0..<5).map { [up(.hearts, $0 + 1)] }
+        let kingsOnly = eightOff(cells: fullCells, columns: columns)
+        #expect(!kingsOnly.canMove(from: .tableau(0), at: 0, to: .tableau(6)))
+        #expect(eightOff(cells: fullCells, columns: columns, options: anyCard).canMove(from: .tableau(0), at: 0, to: .tableau(6)))
+    }
+
     @Test func freeCellsHoldOneCardEach() {
         var game = eightOff(columns: [[up(.spades, 8), up(.hearts, 4)], [up(.clubs, 2), up(.diamonds, 9)]])
         let moved = game.move(from: .tableau(0), at: 1, to: .cell(0))
