@@ -25,12 +25,17 @@ public protocol QuickHinting: SolitaireGame {
     /// How good the position looks to the long search behind `deepSuggestion`: higher is better. Games score
     /// what they know makes a win closer (see `Planner.swift` for the default, which counts only `Progress`).
     var positionScore: Int { get }
+
+    /// How much work the long search may do for this game (see `deepLookaheadBudget`): a game whose positions
+    /// are big (Spider) gets less, as the search keeps every position it has not looked at. Default: `deepLookaheadBudget`.
+    static var longSearchBudget: Int { get }
 }
 
 extension QuickHinting {
     public static var foundationCardsComeBack: Bool { false }
     public var columnsAreInterchangeable: Bool { true }
     public static var costOfTryingAMove: Int { 1 }
+    public static var longSearchBudget: Int { deepLookaheadBudget }
 
     /// The hint with no earlier positions to avoid: `suggestion(avoiding: [])`, when it is a move.
     public var hint: Hint? { suggestion(avoiding: []).hint }

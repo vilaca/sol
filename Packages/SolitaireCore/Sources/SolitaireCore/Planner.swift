@@ -23,7 +23,8 @@ public struct HintPlan: Sendable {
     }
 }
 
-/// How much work the long search may do: about 20 times `lookaheadBudget`.
+/// How much work the long search may do by default: 20 times `lookaheadBudget`, which takes up to half a second
+/// in a release build and under 100 MB for most games.
 public let deepLookaheadBudget = 6_000_000
 
 extension QuickHinting {
@@ -34,13 +35,13 @@ extension QuickHinting {
     ///
     /// Like `suggestion`, it never leads back to a position in `earlier` (bar a draw).
     public func deepSuggestion(avoiding earlier: [Self], cached: HintPlan?, deadline: Date?) -> (suggestion: Suggestion, plan: HintPlan?) {
-        deepSuggestion(avoiding: earlier, cached: cached, budget: deepLookaheadBudget, deadline: deadline)
+        deepSuggestion(avoiding: earlier, cached: cached, budget: Self.longSearchBudget, deadline: deadline)
     }
 
     func deepSuggestion(
         avoiding earlier: [Self],
         cached: HintPlan? = nil,
-        budget: Int = deepLookaheadBudget,
+        budget: Int = Self.longSearchBudget,
         deadline: Date? = nil
     ) -> (suggestion: Suggestion, plan: HintPlan?) {
         guard !isWon, !canAutoComplete else { return (suggestion(avoiding: earlier), nil) }
@@ -56,7 +57,7 @@ extension QuickHinting {
     /// `positionScore` likes best. Returns the moves to a position where the game wins or plays itself out, or when
     /// the budget (or `deadline`) runs out first, to the best-scoring position seen, if that beats the start.
     /// Moves (not draws) back to a position in `earlier` (`stateKey`s) are left out.
-    func plan(avoiding earlier: Set<[UInt8]> = [], budget: Int = deepLookaheadBudget, deadline: Date? = nil) -> HintPlan? {
+    func plan(avoiding earlier: Set<[UInt8]> = [], budget: Int = Self.longSearchBudget, deadline: Date? = nil) -> HintPlan? {
         var nodes = [PlanNode(game: self, parent: -1, step: nil, depth: 0, score: positionScore)]
         var seen: Set<[UInt8]> = [stateKey]
         var heap = PlanHeap()

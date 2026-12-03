@@ -164,6 +164,10 @@ public struct Spider: SolitaireGame {
 // MARK: - Hint
 
 extension Spider: QuickHinting {
+    /// Its positions are big (104 cards), and the long search keeps every one it has not looked at: 2 million
+    /// finds about as much as 6 million, in a third of the memory (some 300 MB instead of 750).
+    public static let longSearchBudget = 2_000_000
+
     /// The best move; `.draw` when only the stock can help; `nil` when nothing helps.
     ///
     /// With a column empty, dealing is blocked, so the hint is to fill it (with a card that isn't the column's
