@@ -125,6 +125,11 @@ public protocol SolitaireGame: Codable, Equatable, Sendable {
     /// Default: `hint`, ignoring `earlier`, which suits a game whose moves can't be taken back (Golf, TriPeaks,
     /// Pyramid); `QuickHinting` searches instead.
     func suggestion(avoiding earlier: [Self]) -> Suggestion
+
+    /// What the hint button says when it may search for a while (see `QuickHinting.deepSuggestion`): the same
+    /// answer as `suggestion(avoiding:)`, usually a better move, and a plan to hand back in as `cached` on the next
+    /// tap while the player follows it. Slow: call it off the main thread. Default: `suggestion`, with no plan.
+    func deepSuggestion(avoiding earlier: [Self], cached: HintPlan?, deadline: Date?) -> (suggestion: Suggestion, plan: HintPlan?)
 }
 
 extension SolitaireGame {
@@ -187,6 +192,10 @@ extension SolitaireGame {
     public func suggestion(avoiding earlier: [Self]) -> Suggestion {
         if let hint { return .hint(hint) }
         return isWon || isStuck ? .stuck : .noUsefulMove
+    }
+
+    public func deepSuggestion(avoiding earlier: [Self], cached: HintPlan?, deadline: Date?) -> (suggestion: Suggestion, plan: HintPlan?) {
+        (suggestion(avoiding: earlier), nil)
     }
 
     /// Which pile each card is in, keyed by `Card.id`.

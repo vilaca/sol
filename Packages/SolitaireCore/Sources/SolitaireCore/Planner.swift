@@ -33,7 +33,11 @@ extension QuickHinting {
     /// `.stuck`: this search never decides that, as it gives up on positions it has not looked at.
     ///
     /// Like `suggestion`, it never leads back to a position in `earlier` (bar a draw).
-    public func deepSuggestion(
+    public func deepSuggestion(avoiding earlier: [Self], cached: HintPlan?, deadline: Date?) -> (suggestion: Suggestion, plan: HintPlan?) {
+        deepSuggestion(avoiding: earlier, cached: cached, budget: deepLookaheadBudget, deadline: deadline)
+    }
+
+    func deepSuggestion(
         avoiding earlier: [Self],
         cached: HintPlan? = nil,
         budget: Int = deepLookaheadBudget,

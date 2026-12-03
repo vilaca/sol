@@ -32,6 +32,9 @@ struct GameView: View {
     @State private var showsNoUsefulMove = false
     /// "No moves left" was shown for the current dead end; asked again only after a way out appeared.
     @State private var warnedNoMoves = false
+    /// The hint button is searching for a way on; the spinner shows once that takes a moment.
+    @State private var isSearchingHint = false
+    @State private var showsHintSpinner = false
     @AppStorage(PreferenceKey.showTimer) private var showTimer = true
     @AppStorage(PreferenceKey.hasSeenWelcome) private var hasSeenWelcome = false
     @Environment(\.scenePhase) private var scenePhase
@@ -207,9 +210,25 @@ struct GameView: View {
     }
 
     private func showHint() {
+        guard !isSearchingHint, !model.isAutoCompleting, !model.game.isWon else { return }
+        isSearchingHint = true
+        let spinner = Task { @MainActor in
+            try? await Task.sleep(nanoseconds: 250_000_000)
+            if !Task.isCancelled { showsHintSpinner = true }
+        }
+        Task { @MainActor in
+            let suggestion = await model.deepSuggestion()
+            spinner.cancel()
+            isSearchingHint = false
+            showsHintSpinner = false
+            present(suggestion)
+        }
+    }
+
+    private func present(_ suggestion: Suggestion) {
         guard !model.isAutoCompleting, !model.game.isWon else { return }
         let next: Hint
-        switch model.suggestion {
+        switch suggestion {
         case .hint(let hint):
             next = hint
         case .noUsefulMove:
@@ -405,9 +424,14 @@ struct GameView: View {
                 .accessibilityIdentifier("finish")
             } else {
                 Button(action: showHint) {
-                    Label("Hint", systemImage: "lightbulb").toolbarHitArea()
+                    if showsHintSpinner {
+                        ProgressView().toolbarHitArea()
+                    } else {
+                        Label("Hint", systemImage: "lightbulb").toolbarHitArea()
+                    }
                 }
-                .disabled(model.isAutoCompleting || model.game.isWon)
+                .accessibilityLabel(Text("Hint"))
+                .disabled(model.isAutoCompleting || model.game.isWon || isSearchingHint)
                 .accessibilityIdentifier("hint")
             }
 

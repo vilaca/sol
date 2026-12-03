@@ -80,6 +80,21 @@ final class GameModelTests: XCTestCase {
         XCTAssertTrue(withoutHistoryGoesBack, "the deal still tests what it is meant to")
     }
 
+    /// Following the deep hint, one tap at a time, wins a FreeCell deal the cheap hint can't (it ends in "No useful
+    /// move found" on seed 0), and the taps after the first reuse the plan.
+    func testDeepHintWinsAFreeCellDeal() async {
+        let model = GameModel(launch: LaunchOptions(seed: 0, game: .freeCell), defaults: defaults, now: { [clock] in clock.now })
+        for _ in 0..<400 where !model.game.isWon {
+            if model.game.canAutoComplete {
+                await model.autoComplete()
+                break
+            }
+            guard case .move(let move) = await model.deepSuggestion().hint else { break }
+            XCTAssertTrue(model.move(from: move.from, at: move.index, to: move.to))
+        }
+        XCTAssertTrue(model.game.isWon)
+    }
+
     func testGameIsRestoredOnNextLaunch() {
         let first = makeModel(seed: 7)
         first.draw()

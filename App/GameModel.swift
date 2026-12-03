@@ -113,6 +113,26 @@ final class GameModel: ObservableObject {
     /// history), so it doesn't take back the last move or lead round in circles.
     var suggestion: Suggestion { game.suggestion(avoiding: history) }
 
+    /// The plan the last `deepSuggestion` found, followed while the player is on it so the next taps need no search.
+    private var hintPlan: HintPlan?
+
+    /// How long the hint may search.
+    static let hintSearchTime: TimeInterval = 3
+
+    /// What the hint button says after searching for up to `hintSearchTime` seconds, off the main thread. Like
+    /// `suggestion`, it never leads back to a position this game has been in.
+    func deepSuggestion() async -> Suggestion {
+        let game = game, history = history, cached = hintPlan
+        let deadline = Date().addingTimeInterval(Self.hintSearchTime)
+        let result = await Task.detached(priority: .userInitiated) {
+            game.deepSuggestion(avoiding: history, cached: cached, deadline: deadline)
+        }.value
+        // The player moved on while it searched: the answer is for a position that's gone.
+        guard game == self.game else { return self.suggestion }
+        hintPlan = result.plan
+        return result.suggestion
+    }
+
     /// Play time so far.
     func elapsed(at date: Date? = nil) -> TimeInterval {
         clock.accumulated + (runningSince.map { (date ?? now()).timeIntervalSince($0) } ?? 0)
@@ -215,6 +235,7 @@ final class GameModel: ObservableObject {
     private func start(_ newGame: AnyGame, clock: GameClock) {
         deal += 1
         history = []
+        hintPlan = nil
         movedCards = []
         lastWin = nil
         self.clock = clock

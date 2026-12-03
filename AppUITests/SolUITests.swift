@@ -137,9 +137,10 @@ final class SolUITests: XCTestCase {
         XCTAssertEqual(moves.label, "Moves: 0")
     }
 
-    /// Seed 212 deals Eight Off with the 8 of spades (card 7) in a free cell. Tapped, it goes onto a column. The
-    /// hint won't just put it back, and the search finds nothing else that helps in time, so it says so.
-    func testHintSaysWhenNoMoveClearlyHelps() {
+    /// Seed 212 deals Eight Off with the 8 of spades (card 7) in a free cell. Tapped, it goes onto a column, and
+    /// from there the quick hint has nothing clearly helpful. The long search the Hint button runs finds a way on,
+    /// so it neither says "No useful move found" nor leaves the game.
+    func testHintFindsAWayOnWhereTheQuickHintHasNone() {
         app.terminate()
         app.launchArguments = ["-seed", "212", "-reset", "-game", "eightoff"]
         app.launch()
@@ -149,11 +150,14 @@ final class SolUITests: XCTestCase {
         XCTAssertEqual(moves.label, "Moves: 1")
         XCTAssertFalse(app.alerts["No moves left"].waitForExistence(timeout: 1), "the game isn't stuck")
 
-        app.buttons["hint"].tap()
-        let alert = app.alerts["No useful move found"]
-        XCTAssertTrue(alert.waitForExistence(timeout: 5))
-        alert.buttons["Undo"].tap()
-        XCTAssertEqual(moves.label, "Moves: 0")
+        let hint = app.buttons["hint"]
+        hint.tap()
+        // It searches for up to a few seconds, with the button disabled while it does.
+        let finished = expectation(for: NSPredicate(format: "isEnabled == true"), evaluatedWith: hint)
+        wait(for: [finished], timeout: 8)
+        XCTAssertFalse(app.alerts["No useful move found"].exists)
+        XCTAssertFalse(app.alerts["No moves left"].exists)
+        XCTAssertEqual(moves.label, "Moves: 1", "the hint only shows a move")
     }
 
     func testAboutSaysItIsFreeAndLinksToTheCode() {

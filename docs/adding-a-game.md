@@ -130,6 +130,14 @@ Rules notes:
   `columnsAreInterchangeable` to `false` if it matters which column holds what. Override
   `isStuck` yourself only for a game whose own check is exact and whose moves can't be taken back (Golf,
   TriPeaks, Pyramid): its suggestion is then `hint`, or `.stuck`.
+- **Long search**: the Hint button runs `deepSuggestion` (`Planner.swift`) off the main thread for up to 3 s: a
+  best-first search that always goes on from the position `positionScore` likes best, and hands back a plan the
+  player follows without searching again. Give a `QuickHinting` game a `positionScore` (higher is better; see
+  the one at the bottom of `FreeCell.swift`): what puts cards on the foundations, what buries them, empty
+  columns and cells. The default counts only `Progress`. Tune it with the benchmark:
+  `SOL_BENCHMARK=1 SOL_BENCHMARK_ONLY=<game> swift test -c release -Xswiftc -enable-testing --package-path
+  Packages/SolitaireCore --filter HintBenchmark` (add a row in `HintBenchmarkTests.swift`). `isStuck` stays the
+  cheap exact check: the long search never decides that a game is stuck.
 
 ## 2. Core tests
 

@@ -295,6 +295,18 @@ struct AnyGame: Equatable {
         game.suggestion(avoiding: earlier.compactMap { $0.base as? G })
     }
 
+    /// What the hint button says when it may search for a while: slow, so not on the main thread. `cached` is the
+    /// plan the last answer came with.
+    func deepSuggestion(avoiding earlier: [AnyGame], cached: HintPlan?, deadline: Date?) -> (suggestion: Suggestion, plan: HintPlan?) {
+        Self.deepSuggestion(base, avoiding: earlier, cached: cached, deadline: deadline)
+    }
+
+    private static func deepSuggestion<G: PlayableGame>(
+        _ game: G, avoiding earlier: [AnyGame], cached: HintPlan?, deadline: Date?
+    ) -> (suggestion: Suggestion, plan: HintPlan?) {
+        game.deepSuggestion(avoiding: earlier.compactMap { $0.base as? G }, cached: cached, deadline: deadline)
+    }
+
     func cards(in pile: Pile) -> [Card] { base.cards(in: pile) }
     func canPickUp(from pile: Pile, at index: Int) -> Bool { base.canPickUp(from: pile, at: index) }
     func bestDestination(from pile: Pile, at index: Int) -> Pile? { base.bestDestination(from: pile, at: index) }
