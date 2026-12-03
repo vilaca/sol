@@ -177,3 +177,40 @@ extension Scorpion: QuickHinting {
             .map(\.element)
     }
 }
+
+// MARK: - Position score
+
+extension Scorpion {
+    /// Completed runs count most, and a run that grows counts more with each card. Against that: face-down cards,
+    /// runs broken into pieces (heavily over face-down cards, as every piece has to move before they turn up),
+    /// and cards sitting on a lower one they will have to move off. For: empty columns, a king at the bottom of a
+    /// column, and the reserve not yet dealt.
+    public var positionScore: Int {
+        var score = foundations.reduce(0) { $0 + ($1.isEmpty ? 0 : 3000) }
+        if !stock.isEmpty { score += 100 }
+        for column in tableau {
+            if column.isEmpty { score += 30; continue }
+            var lowest = Int.max
+            var previous: Card?
+            var runLength = 1
+            var pieces = 0
+            var hidden = 0
+            for (index, card) in column.enumerated() {
+                if !card.isFaceUp { hidden += 1; previous = nil; continue }
+                if card.rank > lowest { score -= 10 }
+                lowest = min(lowest, card.rank)
+                if let below = previous, Self.connects(card, onto: below) {
+                    runLength += 1
+                    score += 12 + 20 * (runLength - 1)
+                } else {
+                    pieces += 1
+                    runLength = 1
+                    if index == 0, card.rank == 13 { score += 15 }
+                }
+                previous = card
+            }
+            score -= hidden * 60 + pieces * (hidden > 0 ? 80 : 40)
+        }
+        return score
+    }
+}
